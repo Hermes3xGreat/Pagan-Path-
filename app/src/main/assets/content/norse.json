@@ -1,0 +1,110 @@
+{
+  "id": "norse",
+  "name": "Norse & Germanic",
+  "subtitle": "Heathenry · Ásatrú · Forn Sed",
+  "region": "Scandinavia, Iceland, Germany, the Low Countries and Anglo-Saxon England",
+  "accent": "#6E8FA8",
+  "summary": "The religion of the Germanic-speaking peoples, from the Iron Age tribes described by Roman writers to the Viking Age Norse. It centred on honouring the gods (the Æsir and Vanir), the land-spirits and the ancestors through gifts, feasts and oaths, and on living with honour within one's kin and community.",
+  "evidence": "Almost everything we know was written down by Christians, often centuries after conversion: Snorri Sturluson's Prose Edda (c. 1220), the Poetic Edda (Codex Regius, c. 1270), the sagas, Tacitus' Germania (98 CE), Adam of Bremen (c. 1075) and Ibn Fadlan (922). Archaeology (votive bogs, temple halls such as Uppåkra, rune stones) fills in some gaps. Modern Heathen rituals such as the blót and sumbel are careful reconstructions: the shape is attested, but exact words and sequences are mostly modern.",
+  "history": [
+    {"title": "Origins", "body": "Germanic religion grew out of older Indo-European roots shared with the Celts, Romans, Greeks and Slavs. The sky-father *Tīwaz (Týr) is a cousin of Zeus and Jupiter. Bronze Age rock carvings in Sweden already show ships, sun-discs and axe-bearing figures. Roman writers describe Germanic tribes worshipping in sacred groves rather than temples, casting lots, and honouring a goddess Nerthus whose image was drawn through the land in a wagon (Tacitus, Germania 40)."},
+    {"title": "Migration and Viking Ages", "body": "Between c. 400 and 1100 CE the religion was carried across the North Sea and the Baltic. Great halls at Uppsala, Lejre and Uppåkra served as cult centres where chieftains hosted seasonal blóts. Adam of Bremen describes a festival at Uppsala every nine years in honour of Thor, Odin and Freyr. Household and farm worship continued alongside these public feasts."},
+    {"title": "Conversion", "body": "Conversion came by stages: the Anglo-Saxons in the 600s, the continental Saxons by force under Charlemagne (772–804), Denmark and Norway around 1000, and Iceland by a vote of its parliament in 999/1000, where private heathen worship was at first still allowed. Sweden's old temple at Uppsala lasted until c. 1100. Folk customs, such as Yule feasts and offerings to house-spirits, continued for centuries."},
+    {"title": "Revival", "body": "Romantic scholars of the 1800s collected the old poems and folklore. The modern revival began in the 1970s: the Ásatrúarfélagið in Iceland (founded 1972, now an officially recognised religion), Forn Sed groups in Scandinavia, and Heathen and Ásatrú groups in Britain, Germany and the Americas. Most mainstream Heathen organisations explicitly reject racism and welcome anyone who is called to the gods."}
+  ],
+  "deities": [
+    {"name": "Odin", "altNames": "Óðinn, Woden, Wotan", "domain": "Wisdom, poetry, runes, death, ecstasy", "description": "Chief of the Æsir, the wandering one-eyed seeker who gave an eye at Mímir's well and hung nine nights on the World Tree to win the runes. Patron of poets, kings and the fallen."},
+    {"name": "Thor", "altNames": "Þórr, Thunor, Donar", "domain": "Thunder, protection, farmers", "description": "Wielder of the hammer Mjölnir, defender of gods and humans against the giants. The most popular god of the Viking Age, worn on hammer amulets and invoked to hallow."},
+    {"name": "Frigg", "altNames": "Frija, Frea", "domain": "Household, marriage, foresight", "description": "Odin's wife, who knows all fates but does not speak them. Friday is named for her or for Freyja."},
+    {"name": "Freyr", "altNames": "Yngvi-Freyr, Ing", "domain": "Fertility, peace, good harvests, kingship", "description": "Lord of the Vanir, giver of sunshine and rain, honoured for a good year and peace (til árs ok friðar)."},
+    {"name": "Freyja", "altNames": "", "domain": "Love, seiðr magic, war, gold", "description": "Vanir goddess who receives half the fallen in her hall Fólkvangr, rides a boar or a cat-drawn wagon, and taught seiðr to the gods."},
+    {"name": "Týr", "altNames": "Tīw, Ziu", "domain": "Law, justice, oaths, courage", "description": "The one-handed god who placed his hand in the wolf Fenrir's mouth as a pledge. Tuesday is named for him."},
+    {"name": "Njörðr", "altNames": "Nerthus (related)", "domain": "Sea, wind, wealth", "description": "Vanir father of Freyr and Freyja, god of ships and fishing."},
+    {"name": "Heimdall", "altNames": "Heimdallr", "domain": "Watchfulness, boundaries", "description": "Guardian of the rainbow bridge Bifröst, whose horn will sound at Ragnarök. Called father of the social classes in Rígsþula."},
+    {"name": "Baldr", "altNames": "Balder", "domain": "Beauty, innocence", "description": "The bright son of Odin and Frigg whose death foreshadows Ragnarök and who returns in the renewed world."},
+    {"name": "Idunn", "altNames": "Iðunn", "domain": "Renewal, youth", "description": "Keeper of the apples that keep the gods young."},
+    {"name": "Landvættir and Dísir", "altNames": "land-spirits, ancestral mothers", "domain": "Place, family", "description": "Not gods but powers close to home: spirits of the land, and female ancestral guardians honoured at the Dísablót."}
+  ],
+  "rituals": [
+    {
+      "id": "norse-blot",
+      "title": "A simple blót (offering)",
+      "summary": "The core Heathen rite: hallow the space, call the gods, share a gift of mead or food, and pour the rest out to them.",
+      "basis": "reconstructed",
+      "basisNote": "Sagas (e.g. Hákonar saga góða 14) describe blóts as feasts where a sacrificed animal was cooked, blood was sprinkled with a hlautteinn (twig), and toasts were drunk to Odin, Njörðr and Freyr. Today mead, ale, bread or other food replace animal sacrifice in almost all groups. The step-by-step form below is a modern reconstruction.",
+      "materials": ["A horn or cup", "Mead, ale or juice", "A bowl (hlautbolli)", "A fresh twig of evergreen or birch", "Optional: candle, hammer pendant, bread"],
+      "steps": [
+        "Go outdoors if you can, to a quiet place, or set a small table (stalli/hörgr) indoors. Face north or toward a meaningful landmark.",
+        "Hallow the space. Many Heathens carry fire around it, or raise a hammer and say: \"Hammer, hallow and hold this holy stead.\"",
+        "State the purpose: for example, \"We gather at Winter Nights to give thanks for the harvest and honour the Dísir.\"",
+        "Call the powers you wish to honour, one by one, by name and by their deeds. Speak from the heart or use the 'Hail, day!' prayer from Sigrdrífumál.",
+        "Pour the drink into the horn. Lift it and dedicate it: \"Freyr, lord of a good year, we give this to you.\"",
+        "Drink a little, or pass the horn around so each person may drink and speak.",
+        "Pour the rest into the bowl. Dip the twig and sprinkle the altar and those present, as a blessing shared between gods and people.",
+        "Thank the powers. Pour the contents of the bowl onto the earth (or at the foot of a tree). This gift is never drunk afterwards.",
+        "Close with a word such as \"So it is.\" Share a meal if you can: feasting is part of the rite."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "norse-sumbel",
+      "title": "Sumbel (ritual toasting)",
+      "summary": "A formal round of toasts in which words spoken over the horn become binding: to the gods, to heroes and ancestors, and boasts or oaths.",
+      "basis": "reconstructed",
+      "basisNote": "Described in Beowulf (the queen Wealhþeow bearing the cup), in the sagas (bragafull and minni toasts at Yule, e.g. Heimskringla) and in Old Norse poetry. The common modern three-round form is a reconstruction popularised in the 1980s–90s.",
+      "materials": ["One horn or cup that is passed around", "Mead or ale", "Optional: someone to serve as host and cupbearer"],
+      "steps": [
+        "Gather in a circle or around a table. The host welcomes all and reminds them that words spoken over the horn carry weight.",
+        "A cupbearer fills the horn and brings it first to the host, offering a short greeting.",
+        "Round one: to the gods. Each person who receives the horn names a god or goddess and says why they honour them, then drinks.",
+        "Round two: to heroes and ancestors. Each names a forebear, a hero of story, or a beloved dead person and tells something of them.",
+        "Round three: boasts and oaths. Each may speak of a deed done, or swear to a deed to be done (a heitstrenging). Be careful: an oath made here should be kept.",
+        "Anyone may pass on a round simply by touching the horn to their lips or saying 'Hail.'",
+        "The host closes the sumbel and any remaining mead is poured out as an offering."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "norse-landspirits",
+      "title": "Gift to the land-spirits",
+      "summary": "A small, regular offering to the vættir of your home and land.",
+      "basis": "historical",
+      "basisNote": "Offerings of porridge, milk or ale to farm and house spirits are recorded in Scandinavian folklore well into the 1800s (the tomte/nisse at Yule). Landnámabók records the landvættir of Iceland and a law forbidding ships with dragon-heads to frighten them.",
+      "materials": ["A little porridge, butter, milk, bread or ale"],
+      "steps": [
+        "Choose a fixed spot: a large stone, the foot of an old tree, or a corner of the garden.",
+        "Greet the spirits of the place plainly and politely, as you would greet a neighbour.",
+        "Leave the food or drink. Thank them for shelter, for the harvest, for keeping the home.",
+        "Do not take it back. Leave only biodegradable gifts that will not harm wildlife.",
+        "Traditionally this is done at Yule (with a pat of butter in the porridge) and at other turning points of the year."
+      ],
+      "script": "",
+      "credit": ""
+    }
+  ],
+  "festivals": [
+    {"id": "yule", "name": "Yule (Jól)", "month": 12, "day": 21, "dateText": "Around the winter solstice; traditionally a season of twelve nights", "description": "The great midwinter feast. Snorri says King Hákon the Good moved it to coincide with Christmas; originally it was held on 'hǫkunótt', possibly mid-January. Toasts were drunk to Odin, Njörðr and Freyr for a good year and peace. Modern Heathens light fires, hold sumbel and swear oaths on the Yule boar.", "basis": "historical"},
+    {"id": "disablot", "name": "Dísablót", "month": 2, "day": 2, "dateText": "Late winter (Disting at Uppsala fell in February)", "description": "Offering to the dísir, the female guardian spirits of the family. Held in Sweden at the Disting fair at Uppsala; in Iceland at Winter Nights. A time to honour grandmothers and female ancestors.", "basis": "historical"},
+    {"id": "ostara", "name": "Ēostre / Ostara", "month": 3, "day": 20, "dateText": "Spring equinox (modern date)", "description": "Bede (De temporum ratione, 725) says the Anglo-Saxons named April Ēosturmōnaþ after a goddess Ēostre, honoured with feasts. Little more is known. Modern Heathens celebrate the return of spring at the equinox or in April.", "basis": "reconstructed"},
+    {"id": "sigrblot", "name": "Sigrblót (Summer Finding)", "month": 4, "day": 14, "dateText": "Start of summer, mid-April (Iceland's first day of summer)", "description": "Snorri (Ynglinga saga 8) lists three great blóts: at winter's beginning for a good year, at midwinter for growth, and at summer for victory. The summer blót was for victory and success in the season's ventures.", "basis": "historical"},
+    {"id": "midsummer", "name": "Midsummer (Miðsumar)", "month": 6, "day": 21, "dateText": "Summer solstice", "description": "Bonfires and celebrations at midsummer are strong in Scandinavian folk culture (Midsommar, Sankthans), though the pre-Christian evidence for a specific blót is thin.", "basis": "reconstructed"},
+    {"id": "freysblot", "name": "Freyfaxi / Harvest blót", "month": 8, "day": 1, "dateText": "Early August (modern)", "description": "A harvest thanksgiving to Freyr. The name comes from the horse Freyfaxi in Hrafnkels saga. Celebrated by modern Heathens with the first bread of the harvest.", "basis": "modern"},
+    {"id": "winternights", "name": "Winter Nights (Vetrnætr)", "month": 10, "day": 14, "dateText": "Mid-October, the start of winter in the old Icelandic calendar", "description": "A major autumn feast marking winter's beginning: offerings for a good year, the álfablót (offering to the elves) held in homes behind closed doors, and the dísablót in Iceland.", "basis": "historical"}
+  ],
+  "texts": [
+    {"id": "sigrdrifa-prayer", "title": "Sigrdrífa's Prayer (Hail, day!)", "kind": "prayer", "source": "Sigrdrífumál, stanzas 2–4, Poetic Edda", "translator": "Henry Adams Bellows, The Poetic Edda (1923)", "license": "Public domain", "body": "Hail, day! Hail, sons of day!\nAnd night and her daughter now!\nLook on us here with loving eyes,\nThat waiting we victory win.\n\nHail to the gods! Ye goddesses, hail,\nAnd all the generous earth!\nGive to us wisdom and goodly speech,\nAnd healing hands, life-long.", "note": "Spoken by the valkyrie Sigrdrífa on waking. Often called the only true heathen prayer surviving in Old Norse, and widely used to open modern rituals. 'Sons of day' are spirits of light; the daughter of night is Earth (Jörð)."},
+    {"id": "havamal-fame", "title": "Cattle die (Hávamál)", "kind": "wisdom", "source": "Hávamál, stanzas 77–78 (Bellows' numbering; 76–77 in most editions)", "translator": "Henry Adams Bellows, The Poetic Edda (1923)", "license": "Public domain", "body": "Cattle die, and kinsmen die,\nAnd so one dies one's self;\nBut a noble name will never die,\nIf good renown one gets.\n\nCattle die, and kinsmen die,\nAnd so one dies one's self;\nOne thing now that never dies,\nThe fame of a dead man's deeds.", "note": "The 'Sayings of the High One' (Odin) are a collection of practical and spiritual wisdom: hospitality, moderation, friendship and the value of good reputation."},
+    {"id": "havamal-runes", "title": "Odin wins the runes (Hávamál)", "kind": "hymn", "source": "Hávamál, stanzas 139–140 (Bellows' numbering; 138–139 in most editions)", "translator": "Henry Adams Bellows, The Poetic Edda (1923)", "license": "Public domain", "body": "I ween that I hung on the windy tree,\nHung there for nights full nine;\nWith the spear I was wounded, and offered I was\nTo Othin, myself to myself,\nOn the tree that none may ever know\nWhat root beneath it runs.\n\nNone made me happy with loaf or horn,\nAnd there below I looked;\nI took up the runes, shrieking I took them,\nAnd forthwith back I fell.", "note": "Odin's self-sacrifice on the World Tree, Yggdrasil, to gain the runes: the central mystery of wisdom won through ordeal."},
+    {"id": "hammer-hallowing", "title": "Hallowing words", "kind": "prayer", "source": "Modern Heathen practice", "translator": "Written for Pagan Path", "license": "Free to use", "body": "Hammer in the north, hallow and hold this holy stead.\nHammer in the east, hallow and hold this holy stead.\nHammer in the south, hallow and hold this holy stead.\nHammer in the west, hallow and hold this holy stead.\nHammer above, hammer below,\nThor, ward us as we work.", "note": "A modern form of hallowing, inspired by rune stones that ask Thor to 'hallow these runes' (e.g. the Glavendrup stone, Denmark, c. 900)."}
+  ],
+  "sources": [
+    "The Poetic Edda, trans. Henry Adams Bellows (1923)",
+    "Snorri Sturluson, Prose Edda and Heimskringla (c. 1220–1230)",
+    "Tacitus, Germania (98 CE)",
+    "Adam of Bremen, Gesta Hammaburgensis IV.26–27 (c. 1075)",
+    "Bede, De temporum ratione 15 (725)",
+    "Ibn Fadlan, Risala (922)"
+  ]
+}

@@ -1,0 +1,203 @@
+package org.paganpath.app.ui.screens
+
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import java.time.format.DateTimeFormatter
+import org.paganpath.app.data.ContentRepository
+import org.paganpath.app.data.Tradition
+import org.paganpath.app.data.kindLabel
+import org.paganpath.app.ui.InfoCard
+import org.paganpath.app.ui.NoteText
+import org.paganpath.app.ui.Paragraph
+import org.paganpath.app.ui.SectionHeader
+import org.paganpath.app.ui.theme.parseHex
+
+@Composable
+private fun TraditionFilter(traditions: List<Tradition>, selected: String?, onSelect: (String?) -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .horizontalScroll(rememberScrollState())
+            .padding(vertical = 4.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        FilterChip(selected = selected == null, onClick = { onSelect(null) }, label = { Text("All") })
+        traditions.forEach { t ->
+            FilterChip(selected = selected == t.id, onClick = { onSelect(if (selected == t.id) null else t.id) },
+                label = { Text(t.name) })
+        }
+    }
+}
+
+@Composable
+private fun ScreenTitle(title: String, subtitle: String) {
+    Text(title, style = MaterialTheme.typography.headlineLarge)
+    Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    Spacer(Modifier.height(8.dp))
+}
+
+@Composable
+fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
+    var filter by rememberSaveable { mutableStateOf<String?>(null) }
+    val entries = repo.allFestivals.filter { filter == null || it.tradition.id == filter }
+    val dated = upcoming(entries, entries.size)
+    val monthly = entries.filter { nextOccurrence(it) == null }
+    val fmt = DateTimeFormatter.ofPattern("d MMM")
+
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
+        item {
+            ScreenTitle("Festival calendar", "The wheel of the year across five traditions, starting from today")
+            TraditionFilter(repo.traditions, filter) { filter = it }
+        }
+        var lastHeader = ""
+        dated.forEach { (e, date) ->
+            val header = "${monthName(date.monthValue)} ${date.year}"
+            if (header != lastHeader) {
+                lastHeader = header
+                item(key = "h-$header") { SectionHeader(header) }
+            }
+            item(key = "f-${e.festival.id}") {
+                InfoCard(
+                    title = e.festival.name,
+                    subtitle = "${date.format(fmt)} · ${e.tradition.name} · ${daysUntilText(date)}",
+                    accent = parseHex(e.tradition.accent),
+                    onClick = { onFestival(e.festival.id) },
+                )
+            }
+        }
+        if (monthly.isNotEmpty()) {
+            item { SectionHeader("Every month") }
+            items(monthly, key = { "m-" + it.festival.id }) { e ->
+                InfoCard(
+                    title = e.festival.name,
+                    subtitle = "${e.festival.dateText} · ${e.tradition.name}",
+                    accent = parseHex(e.tradition.accent),
+                    onClick = { onFestival(e.festival.id) },
+                )
+            }
+        }
+        item {
+            NoteText("Ancient Greek, Celtic and Norse festivals followed lunar or local calendars; the dates shown are the usual modern equivalents.")
+            Spacer(Modifier.height(24.dp))
+        }
+    }
+}
+
+private val KINDS = listOf("hymn", "prayer", "wisdom")
+
+@Composable
+fun TextsScreen(repo: ContentRepository, onText: (String) -> Unit) {
+    var filter by rememberSaveable { mutableStateOf<String?>(null) }
+    var kind by rememberSaveable { mutableStateOf<String?>(null) }
+    var query by rememberSaveable { mutableStateOf("") }
+    val q = query.trim().lowercase()
+    val list = repo.allTexts.filter { e ->
+        (filter == null || e.tradition.id == filter) &&
+            (kind == null || e.text.kind == kind) &&
+            (q.isEmpty() || e.text.title.lowercase().contains(q) || e.text.body.lowercase().contains(q) ||
+                e.text.source.lowercase().contains(q))
+    }
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
+        item {
+            ScreenTitle("Hymns & prayers", "Sacred texts with their sources and translators")
+            OutlinedTextField(
+                value = query, onValueChange = { query = it },
+                modifier = Modifier.fillMaxWidth(),
+                placeholder = { Text("Search texts") },
+                leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
+                singleLine = true,
+            )
+            TraditionFilter(repo.traditions, filter) { filter = it }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                KINDS.forEach { k ->
+                    FilterChip(selected = kind == k, onClick = { kind = if (kind == k) null else k }, label = { Text(kindLabel(k) + "s") })
+                }
+            }
+        }
+        items(list, key = { it.text.id }) { e ->
+            InfoCard(
+                title = e.text.title,
+                subtitle = "${kindLabel(e.text.kind)} · ${e.tradition.name}",
+                body = e.text.body.lineSequence().firstOrNull { it.isNotBlank() }?.take(110) ?: "",
+                accent = parseHex(e.tradition.accent),
+                onClick = { onText(e.text.id) },
+            )
+        }
+        if (list.isEmpty()) item { NoteText("No texts match.") }
+    }
+}
+
+@Composable
+fun TeachersScreen(repo: ContentRepository, onTeacher: (String) -> Unit) {
+    var filter by rememberSaveable { mutableStateOf<String?>(null) }
+    val list = repo.teachers.filter { filter == null || it.tradition == filter }
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
+        item {
+            ScreenTitle("Spiritual teachers", "Philosophers, priests and seers of the old ways")
+            TraditionFilter(repo.traditions.filter { t -> repo.teachers.any { it.tradition == t.id } }, filter) { filter = it }
+        }
+        items(list, key = { it.id }) { t ->
+            val trad = repo.tradition(t.tradition)
+            InfoCard(
+                title = t.name,
+                subtitle = "${t.dates} · ${t.school}",
+                accent = trad?.let { parseHex(it.accent) } ?: MaterialTheme.colorScheme.primary,
+                onClick = { onTeacher(t.id) },
+            )
+        }
+    }
+}
+
+@Composable
+fun AboutScreen(onRetakeQuiz: () -> Unit) {
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
+        item {
+            ScreenTitle("About Pagan Path", "Version 0.1")
+            Paragraph("Pagan Path is a guide to the pre-Christian religions of Europe for anyone who honours, or wants to learn about, the old gods: Norse and Germanic, Celtic, Hellenic, Slavic and Roman.")
+            SectionHeader("History and reconstruction")
+            Paragraph("Most of these religions were interrupted by conversion, and much of what we know was written by outsiders or by Christians centuries later. Every ritual and festival in this app is marked:")
+            Column(Modifier.padding(bottom = 8.dp)) {
+                org.paganpath.app.ui.BasisBadge("historical")
+                NoteText("Described in ancient or medieval sources, or a living folk custom.")
+                org.paganpath.app.ui.BasisBadge("reconstructed")
+                NoteText("Built by modern practitioners from attested elements; the outline is old, the details are new.")
+                org.paganpath.app.ui.BasisBadge("modern")
+                NoteText("A modern creation in the spirit of the tradition.")
+            }
+            SectionHeader("Respect")
+            Paragraph("The old religions belong to everyone who comes to them in good faith. Pagan Path rejects the use of these traditions to promote racism or hatred. Practise safely: take care with fire, leave natural sites as you found them, and never harm animals.")
+            SectionHeader("Texts and translations")
+            Paragraph("Hymns and prayers come from public-domain translations (Evelyn-White 1914, Bellows 1923, Carmichael 1900, Long 1862) or are new renderings made for this app from the original languages. Quotations marked 'rendering' are close modern translations. Modern prayers are labelled as such.")
+            Paragraph("The Rite of Honors is the work of Eric Claussen and is included with credit.")
+            SectionHeader("Your path")
+            TextButton(onClick = onRetakeQuiz) { Text("Retake the path questions") }
+            Spacer(Modifier.height(24.dp))
+        }
+    }
+}

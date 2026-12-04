@@ -1,0 +1,39 @@
+{
+ "_comment": "Optional 'Read on Plato Scroll' links. Edit or remove entries freely; keys are text ids or teacher ids.",
+ "siteName": "Plato Scroll",
+ "texts": {
+  "hh-hestia-29": "https://plato-scroll.com/s/homer-hymns/",
+  "hh-gaia-30": "https://plato-scroll.com/s/homer-hymns/",
+  "hh-zeus-23": "https://plato-scroll.com/s/homer-hymns/",
+  "hh-apollo-21": "https://plato-scroll.com/s/homer-hymns/",
+  "hh-athena-28": "https://plato-scroll.com/s/homer-hymns/",
+  "hh-dionysus-26": "https://plato-scroll.com/s/homer-hymns/",
+  "hh-helios-31": "https://plato-scroll.com/s/homer-hymns/",
+  "orphic-hestia": "https://plato-scroll.com/s/orphic-hymns/",
+  "golden-verses": "https://plato-scroll.com/s/iamb-fragments/",
+  "lucretius-venus": "https://plato-scroll.com/s/lucretius-nature/"
+ },
+ "teachers": {
+  "orpheus": "https://plato-scroll.com/authors/orpheus",
+  "pythagoras": "https://plato-scroll.com/authors/pythagoreans",
+  "heraclitus": "https://plato-scroll.com/authors/heraclitus",
+  "empedocles": "https://plato-scroll.com/authors/empedocles",
+  "socrates": "https://plato-scroll.com/s/apol/",
+  "plato": "https://plato-scroll.com/authors/plato",
+  "aristotle": "https://plato-scroll.com/authors/aristotle",
+  "zeno": "https://plato-scroll.com/authors/zeno-of-citium",
+  "epicurus": "https://plato-scroll.com/authors/epicurus",
+  "cicero": "https://plato-scroll.com/authors/cicero",
+  "seneca": "https://plato-scroll.com/authors/seneca",
+  "epictetus": "https://plato-scroll.com/authors/epictetus",
+  "marcus-aurelius": "https://plato-scroll.com/authors/marcus-aurelius",
+  "plotinus": "https://plato-scroll.com/authors/plotinus",
+  "porphyry": "https://plato-scroll.com/authors/porphyry",
+  "iamblichus": "https://plato-scroll.com/authors/iamblichus",
+  "sallustius": "https://plato-scroll.com/authors/sallustius",
+  "julian": "https://plato-scroll.com/authors/julian",
+  "proclus": "https://plato-scroll.com/authors/proclus",
+  "hierocles": "https://plato-scroll.com/authors/hierocles",
+  "plethon": "https://plato-scroll.com/authors/plethon"
+ }
+}

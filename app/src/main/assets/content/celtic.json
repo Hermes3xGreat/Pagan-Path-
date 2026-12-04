@@ -1,0 +1,107 @@
+{
+  "id": "celtic",
+  "name": "Celtic",
+  "subtitle": "Gaelic, Brythonic & Gaulish · Druidry · Celtic Reconstructionism",
+  "region": "Ireland, Scotland, Wales, Brittany, Cornwall, the Isle of Man and ancient Gaul",
+  "accent": "#5E9C6A",
+  "summary": "The religions of the Celtic-speaking peoples: the Gauls and Britons known to Rome, and the Irish and Welsh whose myths survived in medieval manuscripts. Worship centred on sacred places (springs, rivers, groves, hills), on gods of skill, sovereignty and the land, on the four great seasonal festivals, and on the learned class of druids, bards and seers.",
+  "evidence": "The ancient Celts wrote almost nothing about their religion. We rely on Greek and Roman observers (Caesar, Pliny, Strabo, Lucan), who were often hostile; on thousands of Romano-Celtic inscriptions and votive offerings; on archaeology; and on Irish and Welsh literature (the Mythological and Ulster Cycles, the Mabinogi) written down by Christian monks from the 700s onward. Modern Druidry (from the 1700s revival) and Celtic Reconstructionism differ: the first is a creative spiritual movement, the second tries to stay close to the evidence.",
+  "history": [
+    {"title": "Iron Age Celts", "body": "From around 800 BCE, Celtic-speaking cultures (Hallstatt, then La Tène) spread across much of Europe from Ireland to Anatolia. They deposited weapons, cauldrons and jewellery in lakes and rivers as offerings, as at La Tène in Switzerland and Llyn Cerrig Bach in Wales. Sanctuaries such as Gournay-sur-Aronde in France show elaborate sacrificial rites."},
+    {"title": "The Druids", "body": "Caesar (Gallic War VI.13–18) describes the druids as a learned priestly class who judged disputes, conducted sacrifices, studied the stars and taught that the soul does not perish but passes to another body. Training could take twenty years and was oral. Pliny records the druids cutting mistletoe from an oak with a golden sickle on the sixth day of the moon. Rome suppressed the druids; the massacre on Anglesey (Mona) in 60 CE is recorded by Tacitus."},
+    {"title": "Roman Gaul and Britain", "body": "Under Rome, Celtic gods were often paired with Roman ones (Mars Lenus, Sulis Minerva at Bath, Apollo Grannus). Over a hundred lead 'curse tablets' from Bath ask Sulis for justice against thieves. The Coligny calendar (2nd century CE), a bronze lunisolar calendar in Gaulish, shows a sophisticated reckoning of months and festivals."},
+    {"title": "Ireland and Wales", "body": "Ireland was never conquered by Rome and converted gradually from the 400s. Its monks preserved stories of the Tuatha Dé Danann, the old gods, recast as an ancient race who retreated into the hills (the síd). Welsh tales such as the Four Branches of the Mabinogi preserve figures like Rhiannon, Brân and Lleu. Seasonal customs, holy wells and fire festivals survived as folk practice into modern times."},
+    {"title": "Revival", "body": "Druid orders appeared in 18th-century Britain (Iolo Morganwg's Gorsedd, 1792). Modern groups include the Order of Bards, Ovates and Druids (1964), Ár nDraíocht Féin (1983) and many Celtic Reconstructionist and Gaelic Polytheist communities who work from early Irish sources and the Irish and Scottish languages."}
+  ],
+  "deities": [
+    {"name": "The Dagda", "altNames": "Eochaid Ollathair, 'Great Father'", "domain": "Abundance, wisdom, the seasons", "description": "Chief of the Tuatha Dé Danann, owner of a cauldron that never empties and a harp that orders the seasons."},
+    {"name": "Brigid", "altNames": "Brigit, Brigantia (related)", "domain": "Poetry, healing, smithcraft, the hearth", "description": "Daughter of the Dagda, a triple goddess of inspiration, healing and the forge. Her feast is Imbolc; much of her lore passed to Saint Brigid of Kildare, where a sacred flame was tended."},
+    {"name": "Lugh", "altNames": "Lug, Lugus, Lleu", "domain": "All skills, kingship, light", "description": "Samildánach, 'skilled in all arts', who defeats Balor of the Fomorians. Lughnasadh is his festival; Lyon (Lugdunum) bears his name."},
+    {"name": "The Morrígan", "altNames": "with Badb and Macha", "domain": "Sovereignty, war, fate, prophecy", "description": "Shape-shifting goddess who appears as a crow over battlefields and couples with the Dagda at Samhain."},
+    {"name": "Manannán mac Lir", "altNames": "Manawydan", "domain": "Sea, the Otherworld", "description": "Lord of the sea who rides the waves as a chariot and guards the passage to the Otherworld isles."},
+    {"name": "Cernunnos", "altNames": "", "domain": "Wild animals, wealth, the underworld", "description": "Antlered god known from the Gundestrup cauldron and the Pillar of the Boatmen in Paris, often shown seated with a torc and a ram-headed serpent."},
+    {"name": "Danu / Anu", "altNames": "", "domain": "The land, ancestral mother", "description": "Mother of the Tuatha Dé Danann ('peoples of the goddess Danu'). The Paps of Anu hills in Kerry are named for her."},
+    {"name": "Epona", "altNames": "Rhiannon (related)", "domain": "Horses, travel, fertility", "description": "Gaulish horse goddess, the only Celtic deity given an official festival in Rome (18 December)."},
+    {"name": "Taranis", "altNames": "", "domain": "Thunder, the sky", "description": "Gaulish thunder god with a wheel, named by Lucan alongside Esus and Teutates."},
+    {"name": "Sulis", "altNames": "Sulis Minerva", "domain": "Healing springs, justice", "description": "Goddess of the hot springs at Bath, where pilgrims threw coins and curse tablets."}
+  ],
+  "rituals": [
+    {
+      "id": "celtic-holywell",
+      "title": "Visiting a holy well",
+      "summary": "An offering and prayer at a sacred spring, one of the longest-surviving Celtic practices.",
+      "basis": "historical",
+      "basisNote": "Votive deposits in springs and rivers are attested from the Bronze Age to Roman Bath. In Ireland, Scotland and Cornwall, 'patterns' (pilgrimages) to holy wells with sunwise rounds and rag-trees continued into the 20th century, though under Christian saints' names.",
+      "materials": ["A small offering: a coin, a pin, a ribbon of natural cloth, or a poem", "Clean water bottle (optional)"],
+      "steps": [
+        "Approach the well quietly. Greet the spirit or goddess of the place.",
+        "Walk sunwise (deiseal, clockwise) around the well three times, praying or reflecting as you go.",
+        "Wash your hands or face with the water, asking for healing or clarity.",
+        "Make your offering: drop a (bent) pin or coin, or tie a strip of natural cloth on a nearby tree. Avoid plastic or anything that harms the site.",
+        "Speak your request or thanks. Traditionally pilgrims left before the cloth rotted, believing the ailment faded with it.",
+        "Leave without turning your back abruptly; thank the place as you go."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "celtic-beltane-fire",
+      "title": "Beltane fire",
+      "summary": "Kindling a fire at May Day to bless people and animals for the summer.",
+      "basis": "historical",
+      "basisNote": "Cormac's Glossary (c. 900) says that at Beltaine druids lit two fires and drove cattle between them to protect them from disease. Beltane fires and May bushes survived in Ireland, Scotland and the Isle of Man into the 1800s.",
+      "materials": ["A safe fire, firepit or two candles", "Hawthorn blossom or green branches (do not cut hawthorn trees: gather fallen blossom)", "Water for safety"],
+      "steps": [
+        "Before dawn or at dusk on 30 April / 1 May, put out the household fire or lights.",
+        "Kindle a new fire (traditionally a need-fire made by friction).",
+        "Welcome summer. Honour the land, Brigid or Belenus as you choose.",
+        "Pass between two fires or candles (safely) to be cleansed and protected for the season. Bless pets or tools by passing them near the smoke.",
+        "Decorate the door or a bush with May flowers.",
+        "Wash your face in the morning dew of May Day for beauty and health, a widespread folk custom.",
+        "Take a little of the new fire (a candle) to rekindle the hearth."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "celtic-samhain-supper",
+      "title": "Samhain dumb supper",
+      "summary": "A meal at Samhain with a place set for the beloved dead.",
+      "basis": "reconstructed",
+      "basisNote": "Medieval Irish tales set many Otherworld encounters at Samhain, when the síd mounds open. Folk customs of leaving food and a lit candle for the dead at Halloween are recorded across Ireland, Scotland, Wales and Brittany. The silent 'dumb supper' is a later folk and modern pagan form.",
+      "materials": ["An extra plate and chair", "A candle", "A favourite food or drink of the departed"],
+      "steps": [
+        "Set the table with one extra place for the dead. Light a candle and set it in the window to guide them.",
+        "Name those you are inviting: family, friends, ancestors known and unknown.",
+        "Serve the meal, giving the first portion to the empty plate.",
+        "Eat in silence, or share stories and memories of the dead.",
+        "At the end, take the ancestors' plate outside and leave it on the earth overnight.",
+        "Thank them and let the candle burn down safely."
+      ],
+      "script": "",
+      "credit": ""
+    }
+  ],
+  "festivals": [
+    {"id": "imbolc", "name": "Imbolc (Lá Fhéile Bríde)", "month": 2, "day": 1, "dateText": "1 February (eve on 31 January)", "description": "Feast of Brigid and the stirring of spring, associated with ewes' milk. Folk customs include making Brigid's crosses from rushes, leaving cloth (the brat Bríde) out overnight for her blessing, and inviting her into the house.", "basis": "historical"},
+    {"id": "beltane", "name": "Beltane (Bealtaine)", "month": 5, "day": 1, "dateText": "1 May (eve on 30 April)", "description": "Start of the bright half of the year. Fires, cattle driven out to summer pastures, May bushes and dew-washing.", "basis": "historical"},
+    {"id": "lughnasadh", "name": "Lughnasadh", "month": 8, "day": 1, "dateText": "1 August or the nearest Sunday", "description": "Harvest festival founded, in legend, by Lugh in honour of his foster-mother Tailtiu. Fairs, games, climbing hills (e.g. Croagh Patrick's Reek Sunday) and gathering the first fruits and bilberries.", "basis": "historical"},
+    {"id": "samhain", "name": "Samhain", "month": 11, "day": 1, "dateText": "1 November (eve on 31 October)", "description": "End of summer and start of the dark half; the Celtic new year in modern practice. The boundary to the Otherworld is thin; time to honour the dead, take divinations and gather the herds.", "basis": "historical"},
+    {"id": "midsummer-celtic", "name": "Midsummer (Alban Hefin / St John's Eve)", "month": 6, "day": 21, "dateText": "Summer solstice or 23 June", "description": "Bonfires on St John's Eve are widespread across Ireland, Cornwall and Brittany. The Welsh names for the solstices and equinoxes (Alban Hefin, etc.) come from the 18th-century Druid revival.", "basis": "modern"},
+    {"id": "eponalia", "name": "Eponalia", "month": 12, "day": 18, "dateText": "18 December", "description": "Festival of Epona recorded in a Roman calendar from Guidizzolo, Italy. Honour horses and safe travel.", "basis": "historical"}
+  ],
+  "texts": [
+    {"id": "new-moon", "title": "Hail to the New Moon", "kind": "prayer", "source": "Scottish Gaelic oral tradition, collected in the Outer Hebrides", "translator": "Alexander Carmichael, Carmina Gadelica (1900)", "license": "Public domain", "body": "Hail unto thee, Jewel of the night!\nBeauty of the heavens, Jewel of the night!\nMother of the stars, Jewel of the night!\nFosterling of the sun, Jewel of the night!\nMajesty of the stars, Jewel of the night!", "note": "Carmichael collected hymns and charms sung by Highland crofters in the 1800s. Most are Christian in form, but greetings to the new moon and sun preserve much older reverence for the heavens. People would bow or curtsy on first seeing the new moon."},
+    {"id": "amergin", "title": "The Song of Amergin (rendering)", "kind": "hymn", "source": "Lebor Gabála Érenn (Book of Invasions), 11th century; attributed to the poet Amairgin", "translator": "Rendering prepared for Pagan Path from the Old Irish", "license": "Free to use", "body": "I am a wind on the sea,\nI am a wave of the ocean,\nI am the roar of the sea,\nI am a stag of seven tines,\nI am a hawk on a cliff,\nI am a tear of the sun,\nI am fairest among flowers,\nI am a boar for valour,\nI am a salmon in a pool,\nI am a lake on a plain,\nI am a word of skill,\nI am the point of a spear that wages battle,\nI am a god who shapes fire for a head.\nWho clears the stone place of the mountain?\nWho tells the ages of the moon?\nWho tells where the sun sets?", "note": "Spoken, in the legend, by the poet Amairgin as the sons of Míl first set foot on Ireland. The Old Irish is obscure and translations vary widely; this is a close but simplified rendering. The text was written down in a Christian era and its antiquity is debated."},
+    {"id": "brigid-modern", "title": "Invocation of Brigid", "kind": "prayer", "source": "Modern devotional", "translator": "Written for Pagan Path", "license": "Free to use", "body": "Brigid of the flame, kindle my hearth.\nBrigid of the well, heal what is wounded.\nBrigid of the forge, temper my will.\nBrigid of the poem, open my mouth to speak truly.\nWelcome, Brigid, into this house.", "note": "A modern prayer based on Brigid's three traditional patronages (poetry, healing, smithcraft) as described in Cormac's Glossary. Customarily said on Imbolc eve when inviting her in."}
+  ],
+  "sources": [
+    "Julius Caesar, Gallic War VI.13–18",
+    "Pliny the Elder, Natural History XVI.249–251",
+    "Lucan, Pharsalia I.444–446",
+    "Cormac's Glossary (Sanas Cormaic), c. 900",
+    "Alexander Carmichael, Carmina Gadelica (1900)",
+    "Lebor Gabála Érenn (11th century)",
+    "The Coligny Calendar (2nd century CE)"
+  ]
+}

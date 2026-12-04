@@ -1,0 +1,252 @@
+{
+ "intro": "A few questions to suggest where to begin. There are no wrong answers, and heritage is never a requirement: the old gods are honoured by people of every background. You can explore every tradition whatever the result.",
+ "questions": [
+  {
+   "id": "heritage",
+   "text": "Is there an ancestral heritage you feel connected to?",
+   "options": [
+    {
+     "label": "Scandinavian, German, Dutch or English",
+     "weights": {
+      "norse": 3
+     }
+    },
+    {
+     "label": "Irish, Scottish, Welsh, Cornish or Breton",
+     "weights": {
+      "celtic": 3
+     }
+    },
+    {
+     "label": "Greek",
+     "weights": {
+      "hellenic": 3
+     }
+    },
+    {
+     "label": "Italian or Latin",
+     "weights": {
+      "roman": 3
+     }
+    },
+    {
+     "label": "Polish, Russian, Ukrainian, Czech, Balkan or other Slavic",
+     "weights": {
+      "slavic": 3
+     }
+    },
+    {
+     "label": "Mixed, none, or it doesn't matter to me",
+     "weights": {}
+    }
+   ]
+  },
+  {
+   "id": "landscape",
+   "text": "Which landscape calls to you most?",
+   "options": [
+    {
+     "label": "Northern forests, fjords and long winters",
+     "weights": {
+      "norse": 2
+     }
+    },
+    {
+     "label": "Misty green hills, ancient stones and holy wells",
+     "weights": {
+      "celtic": 2
+     }
+    },
+    {
+     "label": "Sunlit sea, olive groves and marble temples",
+     "weights": {
+      "hellenic": 2
+     }
+    },
+    {
+     "label": "A warm home, a hearth and an orderly city",
+     "weights": {
+      "roman": 2
+     }
+    },
+    {
+     "label": "Birch forests, wide rivers and open steppe",
+     "weights": {
+      "slavic": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "draw",
+   "text": "What draws you most to the old ways?",
+   "options": [
+    {
+     "label": "Philosophy and understanding the order of the cosmos",
+     "weights": {
+      "hellenic": 3,
+      "roman": 1
+     }
+    },
+    {
+     "label": "Honour, courage, loyalty and keeping one's word",
+     "weights": {
+      "norse": 3,
+      "slavic": 1
+     }
+    },
+    {
+     "label": "Poetry, magic and the Otherworld",
+     "weights": {
+      "celtic": 3,
+      "norse": 1
+     }
+    },
+    {
+     "label": "Duty, family and doing things rightly",
+     "weights": {
+      "roman": 3,
+      "hellenic": 1
+     }
+    },
+    {
+     "label": "Folk customs, the turning seasons and the ancestors",
+     "weights": {
+      "slavic": 3,
+      "celtic": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "practice",
+   "text": "How would you most like to practise?",
+   "options": [
+    {
+     "label": "Precise, formal prayers and offerings",
+     "weights": {
+      "roman": 2,
+      "hellenic": 1
+     }
+    },
+    {
+     "label": "Feasting and toasting with a community",
+     "weights": {
+      "norse": 2,
+      "slavic": 1
+     }
+    },
+    {
+     "label": "Quiet study, contemplation and self-examination",
+     "weights": {
+      "hellenic": 3
+     }
+    },
+    {
+     "label": "Outdoor festivals with fires, songs and dancing",
+     "weights": {
+      "celtic": 2,
+      "slavic": 2
+     }
+    },
+    {
+     "label": "Simple daily rites at a home shrine",
+     "weights": {
+      "roman": 2,
+      "hellenic": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "figure",
+   "text": "Which of these figures speaks to you?",
+   "options": [
+    {
+     "label": "Odin, the one-eyed wanderer seeking wisdom",
+     "weights": {
+      "norse": 2
+     }
+    },
+    {
+     "label": "Brigid of the flame, the well and the forge",
+     "weights": {
+      "celtic": 2
+     }
+    },
+    {
+     "label": "Athena or Apollo, wisdom and light",
+     "weights": {
+      "hellenic": 2
+     }
+    },
+    {
+     "label": "Janus and Vesta, the door and the hearth",
+     "weights": {
+      "roman": 2
+     }
+    },
+    {
+     "label": "Perun the thunderer, or Mokosh the spinner",
+     "weights": {
+      "slavic": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "festival",
+   "text": "Which festival would you most like to celebrate?",
+   "options": [
+    {
+     "label": "Yule, with oaths sworn over the horn",
+     "weights": {
+      "norse": 2
+     }
+    },
+    {
+     "label": "Samhain, when the veil to the Otherworld is thin",
+     "weights": {
+      "celtic": 2
+     }
+    },
+    {
+     "label": "The Mysteries of Demeter and Persephone",
+     "weights": {
+      "hellenic": 2
+     }
+    },
+    {
+     "label": "Saturnalia, with candles, gifts and feasting",
+     "weights": {
+      "roman": 2
+     }
+    },
+    {
+     "label": "Kupala Night, with bonfires and flower wreaths",
+     "weights": {
+      "slavic": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "text": "How much experience do you have?",
+   "options": [
+    {
+     "label": "I'm brand new",
+     "weights": {}
+    },
+    {
+     "label": "I've read a little",
+     "weights": {}
+    },
+    {
+     "label": "I already practise",
+     "weights": {}
+    }
+   ]
+  }
+ ]
+}

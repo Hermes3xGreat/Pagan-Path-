@@ -1,0 +1,526 @@
+[
+ {
+  "id": "orpheus",
+  "name": "Orpheus",
+  "dates": "Legendary, before Homer",
+  "tradition": "hellenic",
+  "school": "Orphic tradition",
+  "bio": "The mythical Thracian singer whose music charmed beasts, trees and the lords of the dead. Ancient Greeks credited him with founding mystery rites and with poems on the origin of the gods, the Orphic theogonies. The Derveni papyrus (4th c. BCE) shows Orphic texts were studied and interpreted allegorically. Neoplatonists treated him as the first theologian of the Greeks.",
+  "teachings": [
+   "The soul is divine and imprisoned in the body as a penalty; it can be freed through purification.",
+   "A pure way of life (the 'Orphic life') included avoiding meat.",
+   "Zeus is the beginning, the middle and the end of all things."
+  ],
+  "quotes": [
+   {
+    "text": "Zeus is the head, Zeus the middle, and from Zeus all things are made.",
+    "source": "Orphic fragment quoted in the Derveni papyrus and in pseudo-Aristotle, On the Cosmos 401a"
+   }
+  ],
+  "relatedRitualId": "rite-of-honors"
+ },
+ {
+  "id": "pythagoras",
+  "name": "Pythagoras",
+  "dates": "c. 570 – c. 495 BCE",
+  "tradition": "hellenic",
+  "school": "Pythagorean",
+  "bio": "Born on Samos, he settled at Croton in southern Italy and founded a community of men and women who shared property, kept silence during long training, followed dietary rules and studied number, music and the heavens. He taught the immortality and transmigration of the soul. He wrote nothing; his teachings come through his followers and later biographers (Porphyry, Iamblichus, Diogenes Laertius).",
+  "teachings": [
+   "Number is the principle of all things; the cosmos is ordered by harmony.",
+   "The soul is immortal and passes through many lives; purification through philosophy, music and right living frees it.",
+   "The tetractys (1+2+3+4=10) is the sacred symbol of the order of the world.",
+   "Daily self-examination: review each day's deeds before sleep.",
+   "Friends have all things in common."
+  ],
+  "quotes": [
+   {
+    "text": "Friends have all things in common.",
+    "source": "Saying attributed to Pythagoras (Diogenes Laertius VIII.10)"
+   },
+   {
+    "text": "Where have I transgressed? What have I done? What duty have I left undone?",
+    "source": "Golden Verses 42"
+   }
+  ],
+  "relatedRitualId": "rite-of-honors"
+ },
+ {
+  "id": "heraclitus",
+  "name": "Heraclitus",
+  "dates": "c. 535 – c. 475 BCE",
+  "tradition": "hellenic",
+  "school": "Presocratic",
+  "bio": "An aristocrat of Ephesus, famous for riddling sayings. He taught that a single rational principle, the Logos, governs a world of constant change, and that the cosmos is an ever-living fire. He deposited his book in the temple of Artemis.",
+  "teachings": [
+   "All things are one, governed by the Logos.",
+   "Everything flows; opposites are bound together in tension, like the bow and the lyre.",
+   "Character shapes destiny."
+  ],
+  "quotes": [
+   {
+    "text": "Character is a person's daimon.",
+    "source": "Heraclitus, fragment B119 (rendering)"
+   },
+   {
+    "text": "Listening not to me but to the Logos, it is wise to agree that all things are one.",
+    "source": "Heraclitus, fragment B50 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "empedocles",
+  "name": "Empedocles",
+  "dates": "c. 494 – c. 434 BCE",
+  "tradition": "hellenic",
+  "school": "Presocratic / Pythagorean",
+  "bio": "Poet, healer and philosopher of Akragas in Sicily, who taught that the world is made of four roots (earth, water, air, fire) moved by Love and Strife. In his Purifications he described the soul as a fallen daimon wandering through many bodies, and urged a pure, bloodless life.",
+  "teachings": [
+   "The four elements, joined by Love and separated by Strife.",
+   "The soul's exile and return to the divine through purification.",
+   "Abstaining from killing living beings."
+  ],
+  "quotes": [
+   {
+    "text": "I go about among you an immortal god, no longer mortal.",
+    "source": "Empedocles, Purifications, fragment B112 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "socrates",
+  "name": "Socrates",
+  "dates": "469 – 399 BCE",
+  "tradition": "hellenic",
+  "school": "Socratic",
+  "bio": "The Athenian stonemason's son who spent his life questioning his fellow citizens about justice, courage and the good. He claimed only to know that he knew nothing, and spoke of a divine sign (daimonion) that warned him. Condemned to death for impiety and 'corrupting the youth', he drank hemlock calmly, his last words asking that a cock be offered to Asclepius.",
+  "teachings": [
+   "The unexamined life is not worth living.",
+   "Virtue is knowledge; no one does wrong willingly.",
+   "Care for the soul matters more than wealth or reputation.",
+   "It is better to suffer injustice than to do it."
+  ],
+  "quotes": [
+   {
+    "text": "The unexamined life is not worth living for a human being.",
+    "source": "Plato, Apology 38a (rendering)"
+   },
+   {
+    "text": "Crito, we owe a cock to Asclepius. Pay it and do not neglect it.",
+    "source": "Plato, Phaedo 118a (rendering)"
+   }
+  ],
+  "relatedRitualId": "rite-of-honors"
+ },
+ {
+  "id": "plato",
+  "name": "Plato",
+  "dates": "c. 428 – 348 BCE",
+  "tradition": "hellenic",
+  "school": "Platonic (Academy)",
+  "bio": "Socrates' greatest student, who founded the Academy in Athens and wrote some 35 dialogues. He taught that the visible world is an image of eternal Forms, that the Good is the source of all being and knowledge, that the soul is immortal, and that the goal of life is to become like god. His Laws prescribe worship of the gods, heroes, daimons and ancestors in an order echoed by the Golden Verses.",
+  "teachings": [
+   "Above all things is the Good, the sun of the intelligible world.",
+   "The soul is immortal; philosophy is a preparation for death.",
+   "Become like god as far as possible, by becoming just and holy with wisdom.",
+   "The cosmos is a living being with soul and mind, made by a good craftsman who was without envy."
+  ],
+  "quotes": [
+   {
+    "text": "We ought to try to escape from earth to the dwelling of the gods as quickly as we can; and to escape is to become like god, so far as this is possible; and to become like god is to become just and holy, with wisdom.",
+    "source": "Plato, Theaetetus 176a–b (rendering)"
+   },
+   {
+    "text": "He was good, and in the good no envy ever arises about anything; and being free of envy, he wished all things to be as like himself as possible.",
+    "source": "Plato, Timaeus 29e (rendering)"
+   }
+  ],
+  "relatedRitualId": "rite-of-honors"
+ },
+ {
+  "id": "aristotle",
+  "name": "Aristotle",
+  "dates": "384 – 322 BCE",
+  "tradition": "hellenic",
+  "school": "Peripatetic (Lyceum)",
+  "bio": "Student of Plato for twenty years and tutor of Alexander the Great. He wrote on everything from biology to ethics. He described God as the unmoved mover, pure thought thinking itself, toward which all the heavens are drawn by love, and taught that happiness is the activity of the soul in accordance with virtue.",
+  "teachings": [
+   "God is the unmoved mover, eternal thought thinking itself.",
+   "Happiness (eudaimonia) is activity in accordance with virtue over a complete life.",
+   "Virtue is a mean between extremes, formed by habit."
+  ],
+  "quotes": [
+   {
+    "text": "The activity of mind is life, and God is that activity; and God's self-dependent activity is life most good and eternal.",
+    "source": "Aristotle, Metaphysics XII.7, 1072b (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "zeno",
+  "name": "Zeno of Citium",
+  "dates": "c. 334 – c. 262 BCE",
+  "tradition": "hellenic",
+  "school": "Stoic",
+  "bio": "A Phoenician merchant from Cyprus who, shipwrecked at Athens, turned to philosophy and taught in the Painted Porch (Stoa Poikile), giving the Stoics their name. He taught that the cosmos is a single living being pervaded by divine reason, and that virtue alone is good.",
+  "teachings": [
+   "The goal of life is to live in agreement with nature.",
+   "Virtue is the only good; external things are indifferent.",
+   "God is the reason that pervades the cosmos."
+  ],
+  "quotes": [
+   {
+    "text": "The end is to live in agreement with nature, which is to live according to virtue.",
+    "source": "Diogenes Laertius VII.87, reporting Zeno (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "epicurus",
+  "name": "Epicurus",
+  "dates": "341 – 270 BCE",
+  "tradition": "hellenic",
+  "school": "Epicurean (the Garden)",
+  "bio": "Founder of a community in a garden outside Athens open to women and slaves. He taught that the gods exist in perfect blessedness and do not interfere in the world, so we need not fear them or death, and that the good life is one of simple pleasures, friendship and peace of mind (ataraxia).",
+  "teachings": [
+   "Death is nothing to us.",
+   "The gods are blessed and immortal and are not troubled by human affairs.",
+   "Friendship is the greatest of the goods that wisdom provides for a happy life."
+  ],
+  "quotes": [
+   {
+    "text": "Death is nothing to us: for what has been dissolved has no sensation, and what has no sensation is nothing to us.",
+    "source": "Epicurus, Principal Doctrines 2 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "numa",
+  "name": "Numa Pompilius",
+  "dates": "Traditionally reigned 715 – 673 BCE",
+  "tradition": "roman",
+  "school": "Roman religious founder (legendary)",
+  "bio": "The second king of Rome, a Sabine famed for wisdom, who according to tradition founded the priesthoods, the Vestals and the religious calendar, guided by the nymph Egeria. Later Romans connected him (anachronistically) with Pythagoras; Plutarch notes that for 170 years the Romans worshipped without images, as Numa taught.",
+  "teachings": [
+   "Religion establishes peace and civic order.",
+   "The gods should be worshipped without images, with simple offerings.",
+   "Founded the calendar of festivals and the colleges of priests."
+  ],
+  "quotes": [
+   {
+    "text": "He forbade the Romans to represent the deity in the form of man or beast... for it is impious to liken higher things to lower, and the divine can be grasped only by thought.",
+    "source": "Plutarch, Life of Numa 8 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "cicero",
+  "name": "Marcus Tullius Cicero",
+  "dates": "106 – 43 BCE",
+  "tradition": "roman",
+  "school": "Academic Skeptic, Stoic influence",
+  "bio": "Rome's greatest orator and a member of the college of augurs. His dialogues On the Nature of the Gods, On Divination and On the Laws are our main sources for Roman religious thought and debate. He held that piety toward the gods is the foundation of good faith and justice among people.",
+  "teachings": [
+   "Piety, holiness and religion are owed to the gods; if they disappear, good faith and justice disappear too.",
+   "Let people approach the gods in purity, bringing piety.",
+   "The order of the heavens shows the presence of divine mind."
+  ],
+  "quotes": [
+   {
+    "text": "Let them approach the gods in purity, bringing piety and leaving riches behind. Whoever does otherwise, the god himself will punish.",
+    "source": "Cicero, On the Laws II.19 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "seneca",
+  "name": "Seneca",
+  "dates": "c. 4 BCE – 65 CE",
+  "tradition": "roman",
+  "school": "Stoic",
+  "bio": "Statesman, playwright and tutor to Nero, whose Letters to Lucilius are among the most beloved works of practical philosophy. Ordered to take his own life by Nero, he died calmly, offering a libation 'to Jupiter the Liberator'.",
+  "teachings": [
+   "God is within you; a holy spirit dwells in us.",
+   "Time is our only true possession.",
+   "We suffer more in imagination than in reality."
+  ],
+  "quotes": [
+   {
+    "text": "God is near you, with you, within you. A holy spirit dwells within us, observer and guardian of our good and evil deeds.",
+    "source": "Seneca, Letters 41.1–2 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "epictetus",
+  "name": "Epictetus",
+  "dates": "c. 50 – c. 135 CE",
+  "tradition": "roman",
+  "school": "Stoic",
+  "bio": "Born a slave in Phrygia, he studied under Musonius Rufus, was freed, and taught at Nicopolis in Greece. His student Arrian recorded his Discourses and the Handbook (Enchiridion). He taught that freedom comes from distinguishing what is in our power from what is not.",
+  "teachings": [
+   "Some things are in our power, others are not.",
+   "We are disturbed not by things but by our judgements about them.",
+   "True piety is right opinion about the gods and willing acceptance of what they order."
+  ],
+  "quotes": [
+   {
+    "text": "Some things are within our power and others are not. Within our power are opinion, impulse, desire, aversion: in a word, whatever is our own doing.",
+    "source": "Epictetus, Handbook 1 (rendering)"
+   },
+   {
+    "text": "The most important part of piety toward the gods is to have right opinions about them, that they exist and govern the universe well and justly.",
+    "source": "Epictetus, Handbook 31 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "marcus-aurelius",
+  "name": "Marcus Aurelius",
+  "dates": "121 – 180 CE",
+  "tradition": "roman",
+  "school": "Stoic",
+  "bio": "Roman emperor who, while campaigning on the Danube, wrote private notes to himself in Greek, known as the Meditations. They record a daily effort to live by reason, accept fate, serve others and revere the gods.",
+  "teachings": [
+   "Live each day as if it were your last, without frenzy or pretence.",
+   "All things are woven together, and the bond is holy.",
+   "Revere the gods and help human beings; life is short."
+  ],
+  "quotes": [
+   {
+    "text": "Do not act as if thou wert going to live ten thousand years. Death hangs over thee. While thou livest, while it is in thy power, be good.",
+    "source": "Marcus Aurelius, Meditations IV.17, trans. George Long (1862)"
+   },
+   {
+    "text": "All things are woven together, and the bond is sacred; hardly anything is foreign to anything else.",
+    "source": "Marcus Aurelius, Meditations VII.9 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "plotinus",
+  "name": "Plotinus",
+  "dates": "c. 204 – 270 CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist",
+  "bio": "Born in Egypt, he studied in Alexandria and taught in Rome. His treatises, edited by Porphyry as the Enneads, describe reality flowing from the One through Intellect and Soul, and the soul's return to the One through virtue and contemplation. Porphyry says he achieved union with the One four times in the years they spent together.",
+  "teachings": [
+   "All things come from the One, the Good beyond being.",
+   "The soul's true home is the intelligible world; it returns by purification and contemplation.",
+   "Beauty is the visible sign of the divine."
+  ],
+  "quotes": [
+   {
+    "text": "Try to bring back the god in you to the divine in the All.",
+    "source": "Last words of Plotinus, Porphyry, Life of Plotinus 2 (rendering)"
+   },
+   {
+    "text": "This is the life of gods and of godlike and blessed men: a flight of the alone to the alone.",
+    "source": "Plotinus, Ennead VI.9.11 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "porphyry",
+  "name": "Porphyry",
+  "dates": "c. 234 – c. 305 CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist",
+  "bio": "Phoenician student and editor of Plotinus. He wrote a Life of Pythagoras, On Abstinence from Animal Food, and the Letter to Marcella to his wife, a short guide to the philosophical life and true worship.",
+  "teachings": [
+   "The best offering to the gods is a pure mind.",
+   "Abstaining from meat purifies the soul.",
+   "The wise person is the true priest and their mind is god's temple."
+  ],
+  "quotes": [
+   {
+    "text": "The wise man alone is a priest, he alone is dear to god, he alone knows how to pray.",
+    "source": "Porphyry, Letter to Marcella 16 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "iamblichus",
+  "name": "Iamblichus",
+  "dates": "c. 245 – c. 325 CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist",
+  "bio": "Syrian philosopher who taught that philosophy alone cannot unite the soul with the gods: ritual (theurgy, 'divine work') is also needed. His On the Mysteries defends traditional worship, and his On the Pythagorean Life is a key source on Pythagoras.",
+  "teachings": [
+   "Theurgy, sacred rites given by the gods, unites the soul with the divine.",
+   "Philosophy and worship belong together.",
+   "The Pythagorean life as a model of holiness."
+  ],
+  "quotes": [
+   {
+    "text": "It is not thinking that links theurgists to the gods... but the perfect performance of ineffable acts, religiously performed, and the power of unspeakable symbols understood only by the gods.",
+    "source": "Iamblichus, On the Mysteries II.11 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "sallustius",
+  "name": "Sallustius",
+  "dates": "4th century CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist",
+  "bio": "Friend of the emperor Julian and author of On the Gods and the World, a short catechism of late pagan theology explaining the nature of the gods, myths, sacrifice and providence.",
+  "teachings": [
+   "The gods are unchanging, unbegotten and good.",
+   "Myths are true symbols of divine realities.",
+   "Prayer and sacrifice help us, not the gods, by joining us to them."
+  ],
+  "quotes": [
+   {
+    "text": "These things never happened, but always are.",
+    "source": "Sallustius, On the Gods and the World 4, on myths (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "julian",
+  "name": "Julian",
+  "dates": "331 – 363 CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist (emperor)",
+  "bio": "The last pagan Roman emperor, raised Christian, who secretly turned to the old gods through Neoplatonic teachers and tried to restore temple worship during his short reign. He wrote hymns to King Helios and to the Mother of the Gods.",
+  "teachings": [
+   "King Helios is the visible image of the transcendent Good.",
+   "Pagan priests should be models of charity and virtue.",
+   "Restoring the ancestral rites restores the harmony of the empire."
+  ],
+  "quotes": [
+   {
+    "text": "I am a follower of King Helios.",
+    "source": "Julian, Hymn to King Helios 130c (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "hypatia",
+  "name": "Hypatia of Alexandria",
+  "dates": "c. 360 – 415 CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist",
+  "bio": "Mathematician, astronomer and head of a Platonist school in Alexandria, admired by pagans and Christians alike. Her letters from her student Synesius survive, but none of her own works. She was murdered by a Christian mob in 415, an event widely seen as marking the end of an era.",
+  "teachings": [
+   "Taught Plato, Aristotle, mathematics and astronomy to students of all faiths.",
+   "Lived a life of philosophical simplicity and public engagement."
+  ],
+  "quotes": [
+   {
+    "text": "She explained the principles of philosophy to her hearers, and many came from far away to receive her instruction.",
+    "source": "Socrates Scholasticus, Ecclesiastical History VII.15 (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "proclus",
+  "name": "Proclus",
+  "dates": "412 – 485 CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist",
+  "bio": "Head of the Platonic Academy in Athens, author of the Elements of Theology and Platonic Theology, and of hymns to the gods. He fasted, kept the festivals of many nations and greeted the sun three times a day.",
+  "teachings": [
+   "A complete theology uniting Plato with the traditional gods.",
+   "Every god is a unit of the One, radiating goodness.",
+   "The philosopher should honour the rites of all peoples."
+  ],
+  "quotes": [
+   {
+    "text": "It befits the philosopher not to observe the rites of one city or of a few nations only, but to be the common priest of the whole world.",
+    "source": "Marinus, Life of Proclus 19, reporting Proclus (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "hierocles",
+  "name": "Hierocles of Alexandria",
+  "dates": "5th century CE",
+  "tradition": "hellenic",
+  "school": "Neoplatonist",
+  "bio": "Platonist teacher whose Commentary on the Golden Verses of Pythagoras explains them as a complete guide to purification and the ascent of the soul: honour the gods, heroes and ancestors; practise virtue; and through philosophy become like God.",
+  "teachings": [
+   "The Golden Verses as a ladder from practical virtue to contemplation.",
+   "Honour the beings in their proper order.",
+   "Purification of the soul and its luminous vehicle."
+  ],
+  "quotes": [],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "plethon",
+  "name": "Gemistos Plethon",
+  "dates": "c. 1355 – 1452",
+  "tradition": "hellenic",
+  "school": "Platonist",
+  "bio": "Byzantine philosopher at Mistra who wrote a Book of Laws proposing a revived Hellenic religion with Zeus at its head, hymns and a calendar of festivals. He lectured in Florence and inspired the founding of Ficino's Platonic Academy.",
+  "teachings": [
+   "A restored worship of the Hellenic gods, interpreted Platonically.",
+   "A reasoned theology of Zeus as the supreme principle."
+  ],
+  "quotes": [],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "druids",
+  "name": "The Druids",
+  "dates": "Iron Age – c. 1st century CE (Gaul, Britain); later in Ireland",
+  "tradition": "celtic",
+  "school": "Celtic priestly order",
+  "bio": "The learned class of the Celts: priests, judges, teachers and natural philosophers. They taught orally for up to twenty years and wrote nothing down about their doctrines. Greek writers compared them to the Pythagoreans because of their teaching on the soul.",
+  "teachings": [
+   "The soul does not die but passes into another body.",
+   "Study of the stars, the size of the world and the power of the gods.",
+   "Three things to practise: worship the gods, do no evil, and be brave (a Greek summary)."
+  ],
+  "quotes": [
+   {
+    "text": "They wish above all to persuade people that souls do not perish but pass after death from one body to another, and they think this is the greatest spur to courage, since the fear of death is set aside.",
+    "source": "Julius Caesar, Gallic War VI.14 (rendering)"
+   },
+   {
+    "text": "Worship the gods, do no evil, and practise courage.",
+    "source": "Diogenes Laertius, Lives, prologue 6, summarising druidic teaching (rendering)"
+   }
+  ],
+  "relatedRitualId": ""
+ },
+ {
+  "id": "volva",
+  "name": "The Völva (Seeress)",
+  "dates": "Viking Age and earlier",
+  "tradition": "norse",
+  "school": "Norse seers and wise women",
+  "bio": "Wandering seeresses who practised seiðr and foretold the future, honoured guests at farms in hard years. The Saga of Erik the Red describes one in detail, with her blue cloak, staff and high seat. The great poem Völuspá is the prophecy of a völva to Odin about the creation and end of the world.",
+  "teachings": [
+   "The world begins in the yawning void and will be renewed after Ragnarök.",
+   "Fate (Wyrd, ørlǫg) is woven by the Norns at the well beneath Yggdrasil.",
+   "Even the gods are bound by fate."
+  ],
+  "quotes": [
+   {
+    "text": "Hearing I ask from the holy races,\nFrom Heimdall's sons, both high and low;\nThou wilt, Valfather, that well I relate\nOld tales I remember of men long ago.",
+    "source": "Völuspá 1, trans. Henry Adams Bellows (1923)"
+   }
+  ],
+  "relatedRitualId": ""
+ }
+]

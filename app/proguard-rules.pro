@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, InnerClasses
+-keep,includedescriptorclasses class org.paganpath.app.**$$serializer { *; }
+-keepclassmembers class org.paganpath.app.** { *** Companion; }
+-keepclasseswithmembers class org.paganpath.app.** { kotlinx.serialization.KSerializer serializer(...); }
