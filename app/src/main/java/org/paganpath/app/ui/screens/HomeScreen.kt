@@ -1,5 +1,10 @@
 package org.paganpath.app.ui.screens
 
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.Alignment
+import androidx.compose.material3.Surface
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.Checkbox
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -37,7 +42,22 @@ fun HomeScreen(
     onTexts: () -> Unit,
     onIntro: () -> Unit,
     onMisconceptions: () -> Unit,
+    rank: String = "seeker",
+    doneSteps: Set<String> = emptySet(),
+    onToggleStep: (String) -> Unit = {},
+    pathHidden: Boolean = false,
+    onTogglePath: () -> Unit = {},
+    onboardedAt: Long = 0L,
+    onStep: (StepTarget) -> Unit = {},
 ) {
+    val traditionId = ranking.firstOrNull()
+    val level = repo.level(rank)
+    val path = repo.onboarding.paths[rank]
+    val steps = path?.steps.orEmpty()
+    val days = if (onboardedAt > 0) ((System.currentTimeMillis() - onboardedAt) / 86_400_000L).toInt() else 0
+    val tips = repo.onboarding.tips
+    val showTip = rank == "seeker" && days in 0..6 && tips.isNotEmpty()
+    val pathCoversStart = !pathHidden && steps.any { it.action == "intro" }
     val top = ranking.firstOrNull()?.let { repo.tradition(it) }
     val ordered = if (ranking.isEmpty()) repo.traditions else ranking.mapNotNull { repo.tradition(it) }
     val next = upcoming(repo.allFestivals, 4)
@@ -54,6 +74,52 @@ fun HomeScreen(
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
+            if (level != null) {
+                Spacer(Modifier.height(10.dp))
+                Surface(shape = RoundedCornerShape(50), color = MaterialTheme.colorScheme.primary.copy(alpha = 0.18f)) {
+                    Text(
+                        "Rank: ${level.name}",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.primary,
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                    )
+                }
+            }
+        }
+        if (showTip) {
+            item {
+                SectionHeader("Today's tip")
+                InfoCard(title = "Day ${days + 1}", body = tips[days % tips.size])
+            }
+        }
+        if (path != null && steps.isNotEmpty()) {
+            if (pathHidden) {
+                item { TextButton(onClick = onTogglePath) { Text("Show your guide: ${path.title}") } }
+            } else {
+                item {
+                    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.weight(1f)) { SectionHeader(path.title) }
+                        TextButton(onClick = onTogglePath) { Text("Hide") }
+                    }
+                    if (path.intro.isNotBlank()) {
+                        Text(path.intro, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    val done = steps.count { it.id in doneSteps }
+                    Spacer(Modifier.height(8.dp))
+                    LinearProgressIndicator(progress = { done / steps.size.toFloat() }, modifier = Modifier.fillMaxWidth())
+                    Text("$done of ${steps.size} done", style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 4.dp, bottom = 8.dp))
+                }
+                items(steps, key = { "step-" + it.id }) { step ->
+                    StepCard(
+                        title = stepTitle(step, repo, traditionId),
+                        body = stepBody(step, repo, traditionId),
+                        done = step.id in doneSteps,
+                        onToggle = { onToggleStep(step.id) },
+                        onOpen = { onStep(resolveStep(step, repo, traditionId)) },
+                    )
+                }
+            }
         }
         if (top != null) {
             item {
@@ -78,15 +144,17 @@ fun HomeScreen(
                 SectionHeader("Find your path")
                 InfoCard(
                     title = "Not sure where to begin?",
-                    subtitle = "Answer seven questions to get a suggested tradition.",
+                    subtitle = "Answer five short questions for a rank and a suggested tradition.",
                     onClick = onRetakeQuiz,
                 )
             }
         }
-        item {
-            SectionHeader("Start here")
-            InfoCard(title = "An introduction to paganism", subtitle = "What the old religions were, and why they were called evil", onClick = onIntro)
-            InfoCard(title = "Common misconceptions", subtitle = "Devil worship, Stonehenge, the Burning Times and more", onClick = onMisconceptions)
+        if (!pathCoversStart) {
+            item {
+                SectionHeader("Start here")
+                InfoCard(title = "An introduction to paganism", subtitle = "What the old religions were, and why they were called evil", onClick = onIntro)
+                InfoCard(title = "Common misconceptions", subtitle = "Devil worship, Stonehenge, the Burning Times and more", onClick = onMisconceptions)
+            }
         }
         item { SectionHeader("Coming up") }
         items(next) { (entry, date) ->
@@ -117,6 +185,32 @@ fun HomeScreen(
                 }
             }
             Spacer(Modifier.height(24.dp))
+        }
+    }
+}
+
+@Composable
+private fun StepCard(title: String, body: String, done: Boolean, onToggle: () -> Unit, onOpen: () -> Unit) {
+    Card(
+        onClick = onOpen,
+        modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
+        shape = RoundedCornerShape(14.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+    ) {
+        Row(Modifier.padding(end = 14.dp, top = 6.dp, bottom = 10.dp), verticalAlignment = Alignment.Top) {
+            Checkbox(checked = done, onCheckedChange = { onToggle() })
+            Column(Modifier.weight(1f).padding(top = 10.dp)) {
+                Text(
+                    title,
+                    style = MaterialTheme.typography.titleMedium,
+                    textDecoration = if (done) TextDecoration.LineThrough else null,
+                    color = if (done) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface,
+                )
+                if (body.isNotBlank() && !done) {
+                    Text(body, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(top = 2.dp))
+                }
+            }
         }
     }
 }

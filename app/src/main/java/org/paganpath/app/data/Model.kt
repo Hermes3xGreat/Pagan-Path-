@@ -24,6 +24,8 @@ data class Ritual(
     val steps: List<String> = emptyList(),
     val script: String = "",
     val credit: String = "",
+    /** Optional "why we do this" note for each step, same order as [steps]. */
+    val why: List<String> = emptyList(),
 )
 
 @Serializable
@@ -83,13 +85,60 @@ data class Teacher(
 )
 
 @Serializable
-data class QuizOption(val label: String, val weights: Map<String, Int> = emptyMap())
+data class QuizOption(
+    val label: String,
+    /** Experience points toward the rank. */
+    val points: Int = 0,
+    /** Points toward tradition ids. */
+    val weights: Map<String, Int> = emptyMap(),
+)
+
+@Serializable
+data class Level(val id: String, val name: String, val min: Int, val max: Int, val tip: String = "")
 
 @Serializable
 data class QuizQuestion(val id: String, val text: String, val options: List<QuizOption>)
 
 @Serializable
-data class Quiz(val intro: String = "", val questions: List<QuizQuestion> = emptyList())
+data class Quiz(
+    val intro: String = "",
+    val questions: List<QuizQuestion> = emptyList(),
+    val levels: List<Level> = emptyList(),
+)
+
+@Serializable
+data class PathStep(val id: String, val title: String, val body: String = "", val action: String = "")
+
+@Serializable
+data class RankPath(val title: String, val intro: String = "", val steps: List<PathStep> = emptyList())
+
+@Serializable
+data class ReadingItem(val title: String, val detail: String = "", val textId: String = "", val url: String = "")
+
+@Serializable
+data class TraditionPlan(
+    val firstRite: String = "",
+    val weeklyRite: String = "",
+    val intermediateRites: List<String> = emptyList(),
+    val liturgies: List<String> = emptyList(),
+    val teachers: List<String> = emptyList(),
+    val beginnerReading: List<ReadingItem> = emptyList(),
+    val readingPlan: List<ReadingItem> = emptyList(),
+)
+
+@Serializable
+data class GuidePage(val id: String, val title: String, val body: String)
+
+@Serializable
+data class Onboarding(
+    val paths: Map<String, RankPath> = emptyMap(),
+    val tips: List<String> = emptyList(),
+    val traditions: Map<String, TraditionPlan> = emptyMap(),
+    val pages: List<GuidePage> = emptyList(),
+)
+
+@Serializable
+data class GlossaryTerm(val term: String, val meaning: String)
 
 @Serializable
 data class Links(

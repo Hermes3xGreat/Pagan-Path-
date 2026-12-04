@@ -29,23 +29,31 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import org.paganpath.app.data.ContentRepository
+import org.paganpath.app.data.Level
 import org.paganpath.app.data.Quiz
 import org.paganpath.app.ui.InfoCard
 import org.paganpath.app.ui.theme.parseHex
 
-/** Ranks tradition ids by summing the weights of the chosen options. */
+/** Ranks tradition ids by the weights of the chosen options. Empty when nothing was weighted. */
 fun scoreQuiz(quiz: Quiz, answers: List<Int>, traditionIds: List<String>): List<String> {
     val scores = traditionIds.associateWith { 0 }.toMutableMap()
     quiz.questions.forEachIndexed { i, q ->
         val choice = answers.getOrNull(i) ?: -1
         q.options.getOrNull(choice)?.weights?.forEach { (id, w) -> scores[id] = (scores[id] ?: 0) + w }
     }
+    if (scores.values.all { it == 0 }) return emptyList()
     // Stable order: ties keep the default tradition order.
     return traditionIds.sortedByDescending { scores[it] ?: 0 }
 }
 
+/** Sums experience points and returns the matching level (Seeker / Student / Practitioner). */
+fun scoreLevel(quiz: Quiz, answers: List<Int>): Level? {
+    val total = quiz.questions.indices.sumOf { i -> quiz.questions[i].options.getOrNull(answers.getOrNull(i) ?: -1)?.points ?: 0 }
+    return quiz.levels.firstOrNull { total in it.min..it.max } ?: quiz.levels.lastOrNull { total >= it.min } ?: quiz.levels.firstOrNull()
+}
+
 @Composable
-fun OnboardingScreen(repo: ContentRepository, onFinished: (ranking: List<String>, experience: Int) -> Unit) {
+fun OnboardingScreen(repo: ContentRepository, onFinished: (ranking: List<String>, rankId: String) -> Unit) {
     val quiz = repo.quiz
     val ids = repo.traditions.map { it.id }
     // step 0 = welcome, 1..n = questions, n+1 = result
@@ -78,7 +86,7 @@ fun OnboardingScreen(repo: ContentRepository, onFinished: (ranking: List<String>
                 Spacer(Modifier.height(32.dp))
                 Button(onClick = { step = 1 }, modifier = Modifier.fillMaxWidth()) { Text("Find my path") }
                 TextButton(
-                    onClick = { onFinished(ids, -1) },
+                    onClick = { onFinished(emptyList(), "seeker") },
                     modifier = Modifier.align(Alignment.CenterHorizontally),
                 ) { Text("Skip and explore everything") }
             }
@@ -113,33 +121,26 @@ fun OnboardingScreen(repo: ContentRepository, onFinished: (ranking: List<String>
             }
             else -> {
                 val ranking = scoreQuiz(quiz, answers, ids)
-                val top = repo.tradition(ranking[0])
-                val second = repo.tradition(ranking[1])
-                val experience = answers.getOrNull(quiz.questions.indexOfFirst { it.id == "experience" }) ?: -1
+                val level = scoreLevel(quiz, answers)
+                val top = ranking.firstOrNull()?.let { repo.tradition(it) }
                 Spacer(Modifier.height(24.dp))
-                Text("Your suggested path", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                Text("Your rank", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.height(8.dp))
+                Text(level?.name ?: "Seeker", style = MaterialTheme.typography.headlineLarge, color = MaterialTheme.colorScheme.primary)
+                Spacer(Modifier.height(12.dp))
+                if (level != null && level.tip.isNotBlank()) Text(level.tip, style = MaterialTheme.typography.bodyLarge)
+                Spacer(Modifier.height(12.dp))
+                Text(
+                    "Everything in the app is open to you. Your rank only decides how much guidance appears on your home screen, and you can change it any time in About.",
+                    style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
                 if (top != null) {
-                    Text(top.name, style = MaterialTheme.typography.headlineLarge, color = parseHex(top.accent))
-                    Text(top.subtitle, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    Spacer(Modifier.height(12.dp))
-                    Text(top.summary, style = MaterialTheme.typography.bodyLarge)
-                }
-                if (second != null) {
                     Spacer(Modifier.height(20.dp))
-                    Text("You may also feel drawn to", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    InfoCard(title = second.name, subtitle = second.subtitle, accent = parseHex(second.accent))
+                    Text("A tradition to start with", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    InfoCard(title = top.name, subtitle = top.subtitle, body = top.summary, accent = parseHex(top.accent))
                 }
-                Spacer(Modifier.height(16.dp))
-                val tip = when (experience) {
-                    0 -> "New to this? Start with the History tab, then try the simplest household rite. Nothing needs to be perfect: sincerity and respect matter most."
-                    1 -> "A good next step is to try one ritual at home and mark the next festival on the calendar."
-                    2 -> "Welcome. You'll find sources and evidence notes for each rite, so you can compare them with your own practice."
-                    else -> ""
-                }
-                if (tip.isNotBlank()) Text(tip, style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(28.dp))
-                Button(onClick = { onFinished(ranking, experience) }, modifier = Modifier.fillMaxWidth()) { Text("Start exploring") }
+                Button(onClick = { onFinished(ranking, level?.id ?: "seeker") }, modifier = Modifier.fillMaxWidth()) { Text("Start exploring") }
                 TextButton(onClick = { step = 1 }, modifier = Modifier.align(Alignment.CenterHorizontally)) { Text("Retake the questions") }
             }
         }

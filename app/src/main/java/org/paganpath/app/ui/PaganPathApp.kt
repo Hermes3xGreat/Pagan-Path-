@@ -35,6 +35,13 @@ import org.paganpath.app.data.Prefs
 import org.paganpath.app.ui.screens.AboutScreen
 import org.paganpath.app.ui.screens.CalendarScreen
 import org.paganpath.app.ui.screens.FestivalScreen
+import org.paganpath.app.ui.screens.GlossaryScreen
+import org.paganpath.app.ui.screens.GuidePageScreen
+import org.paganpath.app.ui.screens.PlanListScreen
+import org.paganpath.app.ui.screens.StepTarget
+import org.paganpath.app.ui.screens.TAB_ROUTES
+import org.paganpath.app.ui.screens.planRows
+import org.paganpath.app.ui.screens.planTitle
 import org.paganpath.app.ui.screens.HomeScreen
 import org.paganpath.app.ui.screens.IntroScreen
 import org.paganpath.app.ui.screens.MisconceptionsScreen
@@ -61,15 +68,19 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
     var onboarded by remember { mutableStateOf(prefs.onboarded) }
     var ranking by remember { mutableStateOf(prefs.ranking) }
     var introSeen by remember { mutableStateOf(prefs.introSeen) }
+    var rank by remember { mutableStateOf(prefs.rank) }
+    var doneSteps by remember { mutableStateOf(prefs.doneSteps) }
+    var pathHidden by remember { mutableStateOf(prefs.pathHidden) }
 
     if (!onboarded) {
-        OnboardingScreen(repo) { newRanking, experience ->
-            // An unanswered quiz (skip) stores no ranking, so Home shows every tradition equally.
-            val keep = if (experience == -1 && newRanking == repo.traditions.map { it.id }) emptyList() else newRanking
-            prefs.ranking = keep
-            prefs.experience = experience
+        OnboardingScreen(repo) { newRanking, newRank ->
+            // A skipped quiz stores no ranking, so Home shows every tradition equally.
+            prefs.ranking = newRanking
+            prefs.rank = newRank
+            if (prefs.onboardedAt == 0L) prefs.onboardedAt = System.currentTimeMillis()
             prefs.onboarded = true
-            ranking = keep
+            ranking = newRanking
+            rank = newRank
             onboarded = true
         }
         return
@@ -101,6 +112,9 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
         prefs.onboarded = false
         onboarded = false
     }
+    val traditionId = ranking.firstOrNull()
+    val go: (StepTarget) -> Unit = { t -> if (t.isTab) nav.navigateTab(t.route) else nav.navigate(t.route) }
+    val openRoute: (String) -> Unit = { r -> go(StepTarget(r, r in TAB_ROUTES)) }
 
     Scaffold(
         containerColor = MaterialTheme.colorScheme.background,
@@ -132,6 +146,20 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
                         onTexts = { nav.navigateTab("texts") },
                         onIntro = { nav.navigate("intro") },
                         onMisconceptions = { nav.navigate("myths") },
+                        rank = rank,
+                        doneSteps = doneSteps,
+                        onToggleStep = { id ->
+                            val next = if (id in doneSteps) doneSteps - id else doneSteps + id
+                            prefs.doneSteps = next
+                            doneSteps = next
+                        },
+                        pathHidden = pathHidden,
+                        onTogglePath = {
+                            prefs.pathHidden = !pathHidden
+                            pathHidden = !pathHidden
+                        },
+                        onboardedAt = prefs.onboardedAt,
+                        onStep = go,
                     )
                 }
                 composable("calendar") { CalendarScreen(repo) { nav.navigate("festival/$it") } }
@@ -139,6 +167,12 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
                 composable("teachers") { TeachersScreen(repo) { nav.navigate("teacher/$it") } }
                 composable("about") {
                     AboutScreen(
+                        levels = repo.quiz.levels,
+                        rank = rank,
+                        onRank = {
+                            prefs.rank = it
+                            rank = it
+                        },
                         onRetakeQuiz = retake,
                         onIntro = { nav.navigate("intro") },
                         onMisconceptions = { nav.navigate("myths") },
@@ -148,6 +182,19 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
                     IntroScreen(repo.intro, onBack = { nav.popBackStack() }, onMisconceptions = { nav.navigate("myths") })
                 }
                 composable("myths") { MisconceptionsScreen(repo.misconceptions) { nav.popBackStack() } }
+                composable("glossary") { GlossaryScreen(repo.glossary) { nav.popBackStack() } }
+                composable("page/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { entry ->
+                    repo.page(entry.arguments?.getString("id").orEmpty())?.let { GuidePageScreen(it) { nav.popBackStack() } }
+                }
+                composable("plan/{kind}", arguments = listOf(navArgument("kind") { type = NavType.StringType })) { entry ->
+                    val kind = entry.arguments?.getString("kind").orEmpty()
+                    PlanListScreen(
+                        title = planTitle(kind),
+                        rows = planRows(kind, repo, traditionId),
+                        onBack = { nav.popBackStack() },
+                        onRoute = openRoute,
+                    )
+                }
 
                 composable("tradition/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val t = repo.tradition(entry.arguments?.getString("id").orEmpty())
@@ -163,7 +210,7 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
                 }
                 composable("ritual/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     repo.ritual(entry.arguments?.getString("id").orEmpty())?.let { (r, t) ->
-                        RitualScreen(r, t) { nav.popBackStack() }
+                        RitualScreen(r, t, showWhyByDefault = rank == "seeker") { nav.popBackStack() }
                     }
                 }
                 composable("text/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { entry ->

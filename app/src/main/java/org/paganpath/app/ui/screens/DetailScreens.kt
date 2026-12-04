@@ -1,5 +1,9 @@
 package org.paganpath.app.ui.screens
 
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.getValue
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -49,7 +53,9 @@ private fun DetailScaffold(title: String, onBack: () -> Unit, content: @Composab
 }
 
 @Composable
-fun RitualScreen(ritual: Ritual, tradition: Tradition, onBack: () -> Unit) {
+fun RitualScreen(ritual: Ritual, tradition: Tradition, showWhyByDefault: Boolean = false, onBack: () -> Unit) {
+    var showWhy by remember(ritual.id) { mutableStateOf(showWhyByDefault) }
+    val hasWhy = ritual.why.any { it.isNotBlank() }
     DetailScaffold(ritual.title, onBack) {
         Text(ritual.title, style = MaterialTheme.typography.headlineMedium)
         Text(tradition.name, style = MaterialTheme.typography.titleMedium, color = parseHex(tradition.accent))
@@ -67,11 +73,28 @@ fun RitualScreen(ritual: Ritual, tradition: Tradition, onBack: () -> Unit) {
         }
         if (ritual.steps.isNotEmpty()) {
             SectionHeader("Steps")
+            if (hasWhy) {
+                TextButton(onClick = { showWhy = !showWhy }) {
+                    Text(if (showWhy) "Hide why we do each step" else "Show why we do each step")
+                }
+            }
             ritual.steps.forEachIndexed { i, s ->
                 Row(Modifier.padding(bottom = 10.dp)) {
                     Text("${i + 1}.", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary,
                         modifier = Modifier.width(30.dp))
-                    Text(s, style = MaterialTheme.typography.bodyLarge)
+                    Column {
+                        Text(s, style = MaterialTheme.typography.bodyLarge)
+                        val why = ritual.why.getOrNull(i).orEmpty()
+                        if (showWhy && why.isNotBlank()) {
+                            Text(
+                                "Why: $why",
+                                style = MaterialTheme.typography.bodyMedium,
+                                fontStyle = FontStyle.Italic,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(top = 4.dp),
+                            )
+                        }
+                    }
                 }
             }
         }

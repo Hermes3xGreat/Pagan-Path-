@@ -19,6 +19,23 @@ class Prefs(context: Context) {
         get() = sp.getBoolean("introSeen", false)
         set(v) = sp.edit().putBoolean("introSeen", v).apply()
 
+    /** "seeker", "student" or "practitioner". */
+    var rank: String
+        get() = sp.getString("rank", "seeker")!!
+        set(v) = sp.edit().putString("rank", v).apply()
+
+    var doneSteps: Set<String>
+        get() = sp.getStringSet("doneSteps", emptySet())!!.toSet()
+        set(v) = sp.edit().putStringSet("doneSteps", v).apply()
+
+    var pathHidden: Boolean
+        get() = sp.getBoolean("pathHidden", false)
+        set(v) = sp.edit().putBoolean("pathHidden", v).apply()
+
+    var onboardedAt: Long
+        get() = sp.getLong("onboardedAt", 0L)
+        set(v) = sp.edit().putLong("onboardedAt", v).apply()
+
     var experience: Int
         get() = sp.getInt("experience", -1)
         set(v) = sp.edit().putInt("experience", v).apply()

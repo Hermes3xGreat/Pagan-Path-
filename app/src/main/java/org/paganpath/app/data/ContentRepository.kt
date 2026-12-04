@@ -23,6 +23,15 @@ class ContentRepository(context: Context) {
     val misconceptions: List<Misconception> =
         json.decodeFromString(ListSerializer(Misconception.serializer()), read("misconceptions.json"))
 
+    val onboarding: Onboarding = json.decodeFromString(Onboarding.serializer(), read("onboarding.json"))
+
+    val glossary: List<GlossaryTerm> =
+        json.decodeFromString(ListSerializer(GlossaryTerm.serializer()), read("glossary.json"))
+
+    fun page(id: String): GuidePage? = onboarding.pages.firstOrNull { it.id == id }
+
+    fun level(id: String): Level? = quiz.levels.firstOrNull { it.id == id }
+
     val links: Links = json.decodeFromString(Links.serializer(), read("links.json"))
 
     fun tradition(id: String): Tradition? = traditions.firstOrNull { it.id == id }

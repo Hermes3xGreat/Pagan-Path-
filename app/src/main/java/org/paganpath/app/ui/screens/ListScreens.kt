@@ -1,5 +1,8 @@
 package org.paganpath.app.ui.screens
 
+import androidx.compose.ui.Alignment
+import androidx.compose.material3.RadioButton
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -175,7 +178,14 @@ fun TeachersScreen(repo: ContentRepository, onTeacher: (String) -> Unit) {
 }
 
 @Composable
-fun AboutScreen(onRetakeQuiz: () -> Unit, onIntro: () -> Unit, onMisconceptions: () -> Unit) {
+fun AboutScreen(
+    levels: List<org.paganpath.app.data.Level>,
+    rank: String,
+    onRank: (String) -> Unit,
+    onRetakeQuiz: () -> Unit,
+    onIntro: () -> Unit,
+    onMisconceptions: () -> Unit,
+) {
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
         item {
             ScreenTitle("About Pagan Path", "Version 0.1")
@@ -197,7 +207,17 @@ fun AboutScreen(onRetakeQuiz: () -> Unit, onIntro: () -> Unit, onMisconceptions:
             SectionHeader("Texts and translations")
             Paragraph("Hymns and prayers come from public-domain translations (Evelyn-White 1914, Bellows 1923, Carmichael 1900, Long 1862) or are new renderings made for this app from the original languages. Quotations marked 'rendering' are close modern translations. Modern prayers are labelled as such.")
             Paragraph("The Rite of Honors is the work of Eric Claussen and is included with credit.")
-            SectionHeader("Your path")
+            SectionHeader("Your rank")
+            NoteText("Your rank sets how much guidance appears on the home screen. Everything stays open whichever you choose.")
+            levels.forEach { lvl ->
+                Row(
+                    Modifier.fillMaxWidth().clickable { onRank(lvl.id) }.padding(vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    RadioButton(selected = rank == lvl.id, onClick = { onRank(lvl.id) })
+                    Text(lvl.name, style = MaterialTheme.typography.bodyLarge)
+                }
+            }
             TextButton(onClick = onRetakeQuiz) { Text("Retake the path questions") }
             Spacer(Modifier.height(24.dp))
         }
