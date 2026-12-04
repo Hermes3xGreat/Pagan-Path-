@@ -86,7 +86,7 @@ fun HomeScreen(
         item {
             SectionHeader("Start here")
             InfoCard(title = "An introduction to paganism", subtitle = "What the old religions were, and why they were called evil", onClick = onIntro)
-            InfoCard(title = "Common misconceptions", subtitle = "Horned helmets, devil worship, the Burning Times and more", onClick = onMisconceptions)
+            InfoCard(title = "Common misconceptions", subtitle = "Devil worship, Stonehenge, the Burning Times and more", onClick = onMisconceptions)
         }
         item { SectionHeader("Coming up") }
         items(next) { (entry, date) ->
