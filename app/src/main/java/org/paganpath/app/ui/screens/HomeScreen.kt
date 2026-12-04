@@ -35,6 +35,8 @@ fun HomeScreen(
     onRetakeQuiz: () -> Unit,
     onTeachers: () -> Unit,
     onTexts: () -> Unit,
+    onIntro: () -> Unit,
+    onMisconceptions: () -> Unit,
 ) {
     val top = ranking.firstOrNull()?.let { repo.tradition(it) }
     val ordered = if (ranking.isEmpty()) repo.traditions else ranking.mapNotNull { repo.tradition(it) }
@@ -80,6 +82,11 @@ fun HomeScreen(
                     onClick = onRetakeQuiz,
                 )
             }
+        }
+        item {
+            SectionHeader("Start here")
+            InfoCard(title = "An introduction to paganism", subtitle = "What the old religions were, and why they were called evil", onClick = onIntro)
+            InfoCard(title = "Common misconceptions", subtitle = "Horned helmets, devil worship, the Burning Times and more", onClick = onMisconceptions)
         }
         item { SectionHeader("Coming up") }
         items(next) { (entry, date) ->

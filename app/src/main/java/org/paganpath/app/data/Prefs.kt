@@ -15,6 +15,10 @@ class Prefs(context: Context) {
         get() = sp.getString("ranking", "")!!.split(',').filter { it.isNotBlank() }
         set(v) = sp.edit().putString("ranking", v.joinToString(",")).apply()
 
+    var introSeen: Boolean
+        get() = sp.getBoolean("introSeen", false)
+        set(v) = sp.edit().putBoolean("introSeen", v).apply()
+
     var experience: Int
         get() = sp.getInt("experience", -1)
         set(v) = sp.edit().putInt("experience", v).apply()

@@ -175,11 +175,13 @@ fun TeachersScreen(repo: ContentRepository, onTeacher: (String) -> Unit) {
 }
 
 @Composable
-fun AboutScreen(onRetakeQuiz: () -> Unit) {
+fun AboutScreen(onRetakeQuiz: () -> Unit, onIntro: () -> Unit, onMisconceptions: () -> Unit) {
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
         item {
             ScreenTitle("About Pagan Path", "Version 0.1")
             Paragraph("Pagan Path is a guide to the pre-Christian religions of Europe for anyone who honours, or wants to learn about, the old gods: Norse and Germanic, Celtic, Hellenic, Slavic and Roman.")
+            TextButton(onClick = onIntro) { Text("Read the introduction to paganism") }
+            TextButton(onClick = onMisconceptions) { Text("Common misconceptions") }
             SectionHeader("History and reconstruction")
             Paragraph("Most of these religions were interrupted by conversion, and much of what we know was written by outsiders or by Christians centuries later. Every ritual and festival in this app is marked:")
             Column(Modifier.padding(bottom = 8.dp)) {

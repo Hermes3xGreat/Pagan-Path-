@@ -10,6 +10,7 @@ An Android app about the pre-Christian religions of Europe: Norse & Germanic, Ce
 - 25 spiritual teachers (Pythagoras, Plato, the Stoics, the Neoplatonists, the Druids, the Völva...) with key teachings and quotations.
 - The Rite of Honors (Eric Claussen), a modern Platonist liturgy, rendered with speaker parts.
 - Optional "Read more on Plato Scroll" links.
+- An introduction to paganism (and how the old religions were demonised) and a Common Misconceptions page (`intro.json`, `misconceptions.json`).
 
 ## Editing content
 All content is plain JSON in `app/src/main/assets/content/`:

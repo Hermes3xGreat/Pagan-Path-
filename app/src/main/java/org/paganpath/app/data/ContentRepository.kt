@@ -18,6 +18,11 @@ class ContentRepository(context: Context) {
 
     val quiz: Quiz = json.decodeFromString(Quiz.serializer(), read("quiz.json"))
 
+    val intro: Intro = json.decodeFromString(Intro.serializer(), read("intro.json"))
+
+    val misconceptions: List<Misconception> =
+        json.decodeFromString(ListSerializer(Misconception.serializer()), read("misconceptions.json"))
+
     val links: Links = json.decodeFromString(Links.serializer(), read("links.json"))
 
     fun tradition(id: String): Tradition? = traditions.firstOrNull { it.id == id }

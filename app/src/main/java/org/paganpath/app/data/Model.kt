@@ -98,6 +98,17 @@ data class Links(
     val teachers: Map<String, String> = emptyMap(),
 )
 
+@Serializable
+data class Intro(
+    val title: String = "",
+    val subtitle: String = "",
+    val sections: List<Section> = emptyList(),
+    val sources: List<String> = emptyList(),
+)
+
+@Serializable
+data class Misconception(val myth: String, val truth: String)
+
 /** A festival together with the tradition it belongs to. */
 data class CalendarEntry(val festival: Festival, val tradition: Tradition)
 

@@ -36,6 +36,8 @@ import org.paganpath.app.ui.screens.AboutScreen
 import org.paganpath.app.ui.screens.CalendarScreen
 import org.paganpath.app.ui.screens.FestivalScreen
 import org.paganpath.app.ui.screens.HomeScreen
+import org.paganpath.app.ui.screens.IntroScreen
+import org.paganpath.app.ui.screens.MisconceptionsScreen
 import org.paganpath.app.ui.screens.OnboardingScreen
 import org.paganpath.app.ui.screens.RitualScreen
 import org.paganpath.app.ui.screens.TeacherScreen
@@ -58,6 +60,7 @@ private val TABS = listOf(
 fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
     var onboarded by remember { mutableStateOf(prefs.onboarded) }
     var ranking by remember { mutableStateOf(prefs.ranking) }
+    var introSeen by remember { mutableStateOf(prefs.introSeen) }
 
     if (!onboarded) {
         OnboardingScreen(repo) { newRanking, experience ->
@@ -68,6 +71,25 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
             prefs.onboarded = true
             ranking = keep
             onboarded = true
+        }
+        return
+    }
+
+    if (!introSeen) {
+        val seenRepo = repo
+        var showMyths by remember { mutableStateOf(false) }
+        if (showMyths) {
+            MisconceptionsScreen(seenRepo.misconceptions) { showMyths = false }
+        } else {
+            IntroScreen(
+                intro = seenRepo.intro,
+                onBack = null,
+                onMisconceptions = { showMyths = true },
+                onContinue = {
+                    prefs.introSeen = true
+                    introSeen = true
+                },
+            )
         }
         return
     }
@@ -108,12 +130,24 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
                         onRetakeQuiz = retake,
                         onTeachers = { nav.navigateTab("teachers") },
                         onTexts = { nav.navigateTab("texts") },
+                        onIntro = { nav.navigate("intro") },
+                        onMisconceptions = { nav.navigate("myths") },
                     )
                 }
                 composable("calendar") { CalendarScreen(repo) { nav.navigate("festival/$it") } }
                 composable("texts") { TextsScreen(repo) { nav.navigate("text/$it") } }
                 composable("teachers") { TeachersScreen(repo) { nav.navigate("teacher/$it") } }
-                composable("about") { AboutScreen(onRetakeQuiz = retake) }
+                composable("about") {
+                    AboutScreen(
+                        onRetakeQuiz = retake,
+                        onIntro = { nav.navigate("intro") },
+                        onMisconceptions = { nav.navigate("myths") },
+                    )
+                }
+                composable("intro") {
+                    IntroScreen(repo.intro, onBack = { nav.popBackStack() }, onMisconceptions = { nav.navigate("myths") })
+                }
+                composable("myths") { MisconceptionsScreen(repo.misconceptions) { nav.popBackStack() } }
 
                 composable("tradition/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val t = repo.tradition(entry.arguments?.getString("id").orEmpty())
