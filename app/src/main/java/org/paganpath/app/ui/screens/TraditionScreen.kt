@@ -1,5 +1,6 @@
 package org.paganpath.app.ui.screens
 
+import org.paganpath.app.ui.DeityCard
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
@@ -70,14 +71,7 @@ fun TraditionScreen(
                         Spacer(Modifier.height(24.dp))
                     }
                 }
-                1 -> items(tradition.deities) { d ->
-                    InfoCard(
-                        title = d.name,
-                        subtitle = listOf(d.domain, d.altNames).filter { it.isNotBlank() }.joinToString(" · "),
-                        body = d.description,
-                        accent = accent,
-                    )
-                }
+                1 -> items(tradition.deities.sortedBy { it.art.isBlank() }) { d -> DeityCard(d, accent) }
                 2 -> items(tradition.rituals) { r ->
                     InfoCard(
                         title = r.title,

@@ -1,372 +1,480 @@
 {
- "id": "roman",
- "name": "Roman",
- "subtitle": "Religio Romana · Cultus Deorum",
- "region": "Rome, Italy and the Roman provinces",
- "accent": "#B5523B",
- "summary": "The ancestral religion of Rome: maintaining the pax deorum (peace with the gods) through precise ritual, household worship of the Lares, Penates and Genius, a public calendar of festivals and priesthoods, and devotion to duty (pietas) toward gods, country and family.",
- "evidence": "Roman religion is well documented: Ovid's Fasti (a poem on the festivals of January to June), Cato's On Agriculture with actual prayer formulas, Varro, Cicero's On the Nature of the Gods and On the Laws, Livy, inscribed calendars (fasti) and the records of the Arval Brothers. Many household shrines (lararia) survive at Pompeii. Modern Religio Romana practitioners reconstruct rites closely from these texts, though animal sacrifice is replaced with offerings of incense, wine, grain and cakes.",
- "history": [
-  {
-   "title": "Origins and the kings",
-   "body": "Early Roman religion blended Latin, Sabine, Etruscan and Greek influences. Tradition credits the second king, Numa Pompilius, with founding the priesthoods, the Vestal Virgins and the calendar. The oldest gods (Janus, Jupiter, Mars, Quirinus, Vesta) were powers felt in the home, the field and the city rather than characters in myths."
-  },
-  {
-   "title": "The Republic",
-   "body": "Religion was run by colleges of priests (pontiffs, augurs, flamens) drawn from the political class. Magistrates took the auspices before acting. Greek gods were identified with Roman ones, and foreign cults such as Cybele (204 BCE) were brought in when the Sibylline Books advised it."
-  },
-  {
-   "title": "The Empire",
-   "body": "Augustus restored temples and revived old priesthoods. The religion spread across the provinces, merging with local cults (Romano-Celtic Mars, Jupiter Dolichenus) and coexisting with mystery religions such as those of Isis and Mithras. Philosophers like Cicero, Seneca and Marcus Aurelius combined traditional worship with Stoic and Platonic thought."
-  },
-  {
-   "title": "Suppression",
-   "body": "Constantine legalised Christianity in 313. Gratian removed the Altar of Victory from the Senate in 382 despite Symmachus' famous plea for tolerance ('It is not by one path alone that one can come to so great a mystery'). Theodosius banned pagan worship in 391–392, and the sacred fire of Vesta was extinguished."
-  },
-  {
-   "title": "Revival",
-   "body": "Interest revived in Renaissance Italy. Since the 1980s groups such as Nova Roma (1998) and the Italian Associazione Tradizionale Pietas have reconstructed public and household rites, celebrating the festivals on their traditional calendar dates."
-  }
- ],
- "deities": [
-  {
-   "name": "Jupiter Optimus Maximus",
-   "altNames": "Iuppiter, Zeus",
-   "domain": "Sky, sovereignty, oaths, the state",
-   "description": "Best and Greatest, chief god of the Capitoline Triad with Juno and Minerva."
-  },
-  {
-   "name": "Juno",
-   "altNames": "Hera",
-   "domain": "Women, marriage, childbirth, the state",
-   "description": "Queen of heaven; every woman was thought to have her own iuno, as men had a genius."
-  },
-  {
-   "name": "Minerva",
-   "altNames": "Athena",
-   "domain": "Wisdom, crafts, strategy",
-   "description": "Patron of artisans, teachers and doctors."
-  },
-  {
-   "name": "Janus",
-   "altNames": "",
-   "domain": "Doors, beginnings, passages",
-   "description": "Two-faced god invoked first in every prayer; his temple doors stood open in time of war."
-  },
-  {
-   "name": "Vesta",
-   "altNames": "Hestia",
-   "domain": "The hearth of home and state",
-   "description": "Her sacred fire was tended in the Forum by the Vestal Virgins; invoked last in every prayer."
-  },
-  {
-   "name": "Mars",
-   "altNames": "Ares, Mars Gradivus",
-   "domain": "War, agriculture, protection of the fields",
-   "description": "Father of Romulus. In early Rome a guardian of farmland as much as of war, invoked in Cato's lustration prayer."
-  },
-  {
-   "name": "Ceres",
-   "altNames": "Demeter",
-   "domain": "Grain, fertility, plebeian rights",
-   "description": "Goddess of growing crops, honoured at the Cerealia."
-  },
-  {
-   "name": "The Lares",
-   "altNames": "Lar Familiaris",
-   "domain": "Household and crossroads guardians",
-   "description": "Protective spirits of the family and its land, shown as dancing youths with drinking horns in lararia."
-  },
-  {
-   "name": "The Penates",
-   "altNames": "Di Penates",
-   "domain": "The storeroom, the family's provision",
-   "description": "Gods of the household's food and wealth, brought by Aeneas from Troy."
-  },
-  {
-   "name": "The Genius",
-   "altNames": "",
-   "domain": "The life-force of the head of household",
-   "description": "The divine spark of a person, family or place, honoured on birthdays."
-  },
-  {
-   "name": "Venus",
-   "altNames": "Aphrodite, Venus Genetrix",
-   "domain": "Love, beauty, prosperity",
-   "description": "Ancestor of the Julian family through Aeneas; Lucretius opens his poem with a hymn to her."
-  },
-  {
-   "name": "Mercury",
-   "altNames": "Hermes",
-   "domain": "Trade, travel, messages",
-   "description": "God of merchants, honoured at the Ides of May."
-  }
- ],
- "rituals": [
-  {
-   "id": "roman-lararium",
-   "title": "Daily offering at the lararium",
-   "summary": "The heart of Roman piety: a short daily offering to the household gods.",
-   "basis": "historical",
-   "basisNote": "Lararia survive in hundreds of Pompeian houses. Offerings of incense, wine, grain, and garlands on the Kalends, Nones and Ides are described by Cato (De Agri Cultura 143) and others. The prayer structure (invocation, request, offering) follows Cato's recorded formulas.",
-   "materials": [
-    "A shelf or niche as lararium, with images or symbols of the Lares and Penates",
-    "Incense",
-    "A small cup of wine (or milk, water)",
-    "A candle or lamp",
-    "Optional: salted flour (mola salsa), flowers, a cake"
-   ],
-   "steps": [
-    "Wash your hands. Romans prayed with the head covered (capite velato), pulling a fold of the toga or a scarf over the head.",
-    "Light the lamp. Begin with Janus: 'Janus pater, I offer you this incense, that you may be well disposed toward me and my household.'",
-    "Offer incense to the Lares and Penates, and to the Genius of the household: 'Lares of this house, Penates, Genius of the family, I offer you this incense and wine, that you may be favourable and propitious to me, my home and my family.'",
-    "Pour a little wine into a dish or onto the hearth.",
-    "Make your request plainly, as a contract: what you give and what you ask.",
-    "End with Vesta: 'Vesta, I honour you last, keeper of the hearth.'",
-    "Turn to the right (dextratio) to complete the prayer and uncover your head.",
-    "On the Kalends, Nones and Ides, and on family occasions, give a fuller offering with garlands and a cake."
-   ],
-   "script": "",
-   "credit": "",
-   "why": [
-    "Romans prayed with the head covered (capite velato), shutting out ill-omened sights and sounds and showing reverence.",
-    "Janus, god of beginnings and doorways, was invoked first in every Roman prayer.",
-    "The Lares guard the family and land, the Penates its provisions, and the Genius its life-force: the core of household religion.",
-    "Wine and incense were the standard Roman offerings when no animal was sacrificed.",
-    "Roman prayer was precise and contract-like (do ut des, 'I give that you may give'); naming exactly what you ask avoids misunderstanding.",
-    "Vesta, the hearth, closed every prayer as Janus opened it.",
-    "The turn to the right completed the act of worship (Plutarch, Life of Numa 14).",
-    "The Kalends, Nones and Ides were the household's monthly holy days (Cato, On Agriculture 143)."
-   ]
-  },
-  {
-   "id": "roman-lustratio",
-   "title": "Lustration of the land (Cato's prayer to Mars)",
-   "summary": "A purification of fields, garden or home, walking its boundary and praying to Mars to protect it.",
-   "basis": "historical",
-   "basisNote": "Cato the Elder, De Agri Cultura 141 (c. 160 BCE), gives the full prayer. The original sacrifice of a pig, sheep and bull (suovetaurilia) is replaced today with cakes, wine and incense.",
-   "materials": [
-    "Wine, incense, cakes or bread",
-    "Optional: a procession of the household"
-   ],
-   "steps": [
-    "Gather the household. Carry the offerings around the boundary of your land, garden or home three times, in a sunwise direction.",
-    "At the starting point, offer wine to Janus and Jupiter first.",
-    "Then pray to Mars with the words in 'Cato's Prayer to Mars' in the Texts tab.",
-    "Offer the cakes and wine, saying: 'Father Mars, for the purpose of purifying my farm, my land and my ground, be honoured by these offerings.'",
-    "If something seems to go wrong in the rite, Romans repeated it with an additional offering 'for atonement' (piaculum)."
-   ],
-   "script": "",
-   "credit": ""
-  },
-  {
-   "id": "roman-parentalia",
-   "title": "Parentalia (honouring the family dead)",
-   "summary": "Nine days in February for honouring deceased parents and ancestors (Di Manes).",
-   "basis": "historical",
-   "basisNote": "Ovid, Fasti II.533–570, describes simple offerings: 'a tile wreathed with garlands, a sprinkling of grain, a few grains of salt, bread soaked in wine and loose violets.'",
-   "materials": [
-    "Garland or flowers (violets traditionally)",
-    "Grain and salt",
-    "Bread soaked in wine",
-    "A tile or plate"
-   ],
-   "steps": [
-    "Between 13 and 21 February, visit graves or set up a place in the home with photos or names of the dead.",
-    "Place a tile or plate with flowers, grain, salt and wine-soaked bread.",
-    "Speak the names of your dead and remember them.",
-    "On 21 February (Feralia) make the final offering. On 22 February (Caristia) share a meal of reconciliation with living family."
-   ],
-   "script": "",
-   "credit": ""
-  }
- ],
- "festivals": [
-  {
-   "id": "kalendae-ianuariae",
-   "name": "Kalendae Ianuariae (New Year)",
-   "month": 1,
-   "day": 1,
-   "dateText": "1 January",
-   "description": "New Year sacred to Janus. Romans exchanged gifts of honey, dates and figs (strenae) and wished each other a sweet year.",
-   "basis": "historical"
-  },
-  {
-   "id": "parentalia",
-   "name": "Parentalia",
-   "month": 2,
-   "day": 13,
-   "dateText": "13–21 February",
-   "description": "Days for honouring the family dead, ending in the Feralia (21st). Temples were closed and marriages forbidden.",
-   "basis": "historical"
-  },
-  {
-   "id": "lupercalia",
-   "name": "Lupercalia",
-   "month": 2,
-   "day": 15,
-   "dateText": "15 February",
-   "description": "Purification and fertility rite at the cave where the wolf nursed Romulus and Remus.",
-   "basis": "historical"
-  },
-  {
-   "id": "terminalia",
-   "name": "Terminalia",
-   "month": 2,
-   "day": 23,
-   "dateText": "23 February",
-   "description": "Festival of Terminus, god of boundary stones. Neighbours garlanded the shared boundary marker and feasted together.",
-   "basis": "historical"
-  },
-  {
-   "id": "matronalia",
-   "name": "Matronalia",
-   "month": 3,
-   "day": 1,
-   "dateText": "1 March",
-   "description": "Festival of Juno Lucina, honouring mothers and wives, on the old Roman new year.",
-   "basis": "historical"
-  },
-  {
-   "id": "quinquatria",
-   "name": "Quinquatria",
-   "month": 3,
-   "day": 19,
-   "dateText": "19–23 March",
-   "description": "Festival of Minerva, patron of craftsmen and students.",
-   "basis": "historical"
-  },
-  {
-   "id": "parilia",
-   "name": "Parilia",
-   "month": 4,
-   "day": 21,
-   "dateText": "21 April",
-   "description": "Festival of Pales, protector of flocks, and the birthday of Rome (753 BCE). Shepherds leapt over bonfires.",
-   "basis": "historical"
-  },
-  {
-   "id": "floralia",
-   "name": "Floralia",
-   "month": 4,
-   "day": 28,
-   "dateText": "28 April – 3 May",
-   "description": "Joyful games for Flora, goddess of flowers.",
-   "basis": "historical"
-  },
-  {
-   "id": "lemuria",
-   "name": "Lemuria",
-   "month": 5,
-   "day": 9,
-   "dateText": "9, 11 and 13 May",
-   "description": "Rite to placate restless spirits: at midnight the householder walks barefoot, tossing black beans behind him and saying nine times 'With these beans I redeem me and mine' (Ovid, Fasti V.419–492).",
-   "basis": "historical"
-  },
-  {
-   "id": "vestalia",
-   "name": "Vestalia",
-   "month": 6,
-   "day": 7,
-   "dateText": "7–15 June",
-   "description": "The inner shrine of Vesta was opened to women; bakers and millers garlanded their mills and donkeys.",
-   "basis": "historical"
-  },
-  {
-   "id": "neptunalia",
-   "name": "Neptunalia",
-   "month": 7,
-   "day": 23,
-   "dateText": "23 July",
-   "description": "Festival of Neptune at the height of the dry summer, with leafy shelters.",
-   "basis": "historical"
-  },
-  {
-   "id": "volcanalia",
-   "name": "Volcanalia",
-   "month": 8,
-   "day": 23,
-   "dateText": "23 August",
-   "description": "Festival of Vulcan to protect granaries from fire.",
-   "basis": "historical"
-  },
-  {
-   "id": "ludi-romani",
-   "name": "Ludi Romani",
-   "month": 9,
-   "day": 5,
-   "dateText": "5–19 September",
-   "description": "The Roman Games in honour of Jupiter, with the Epulum Iovis (feast of Jupiter) on the Ides, 13 September.",
-   "basis": "historical"
-  },
-  {
-   "id": "saturnalia",
-   "name": "Saturnalia",
-   "month": 12,
-   "day": 17,
-   "dateText": "17–23 December",
-   "description": "The best of days (Catullus): feasting, gift-giving, candles (cerei) and figurines (sigillaria), masters serving slaves, and the greeting 'Io Saturnalia!'",
-   "basis": "historical"
-  },
-  {
-   "id": "kalends-nones-ides",
-   "name": "Kalends, Nones and Ides (every month)",
-   "month": 0,
-   "day": 0,
-   "dateText": "1st; 5th or 7th; 13th or 15th of each month",
-   "description": "Monthly holy days. The Kalends were sacred to Juno, the Ides to Jupiter; households gave special offerings to the Lares.",
-   "basis": "historical"
-  }
- ],
- "texts": [
-  {
-   "id": "cato-mars",
-   "title": "Cato's Prayer to Mars",
-   "kind": "prayer",
-   "source": "Cato the Elder, De Agri Cultura 141 (c. 160 BCE)",
-   "translator": "Rendering prepared for Pagan Path from the Latin",
-   "license": "Free to use",
-   "body": "Father Mars, I pray and beseech you that you be willing and favourable to me, my house and my household. For this reason I have ordered this offering to be led around my field, my land and my farm, that you may keep away, ward off and drive away sickness seen and unseen, barrenness and destruction, ruin and storm; that you may allow my crops, my grain, my vineyards and my plantations to grow and come to good increase; that you may keep my shepherds and my flocks safe, and give good health and strength to me, my house and my household.\n\nFor these reasons, for the purifying of my farm, my land and my field, and for making the purification as I have said, be honoured by this offering.",
-   "note": "One of the oldest complete Roman prayers, showing the careful, contract-like language of Roman piety: every request is named so nothing is left out."
-  },
-  {
-   "id": "lucretius-venus",
-   "title": "Hymn to Venus (opening of De Rerum Natura)",
-   "kind": "hymn",
-   "source": "Lucretius, De Rerum Natura I.1–9 (c. 55 BCE)",
-   "translator": "Rendering prepared for Pagan Path from the Latin",
-   "license": "Free to use",
-   "body": "Mother of Aeneas' race, delight of gods and men,\nnourishing Venus, who beneath the gliding stars of heaven\nfill the ship-bearing sea and the fruitful lands:\nthrough you every kind of living thing is conceived\nand, rising, looks upon the light of the sun.\nBefore you, goddess, the winds flee, the clouds of heaven flee\nat your coming; for you the inventive earth puts forth sweet flowers,\nfor you the levels of the sea laugh,\nand the calmed sky shines with spread light.",
-   "note": "Lucretius was an Epicurean who did not think the gods intervened in the world, yet he opened his poem with this hymn to Venus as the creative force of nature."
-  },
-  {
-   "id": "carmen-arvale",
-   "title": "Carmen Arvale (Hymn of the Arval Brothers)",
-   "kind": "hymn",
-   "source": "Inscription of the Acta Fratrum Arvalium, 218 CE (text far older)",
-   "translator": "Latin text with a rendering prepared for Pagan Path",
-   "license": "Free to use",
-   "body": "Enos Lases iuvate (×3)\nneve lue rue Marmar sins incurrere in pleores (×3)\nsatur fu fere Mars limen sali sta berber (×3)\nsemunis alternei advocapit conctos (×3)\nenos Marmor iuvato (×3)\ntriumpe triumpe triumpe triumpe triumpe\n\nHelp us, O Lares!\nDo not let plague and ruin, Mars, fall upon the people.\nBe satisfied, fierce Mars; leap the threshold, stand there!\nCall in turn upon all the Semones.\nHelp us, O Mars!\nTriumph! Triumph! Triumph!",
-   "note": "Sung by the Arval priests while dancing in honour of Dea Dia. It is the oldest surviving Latin poem, so archaic that the priests themselves may not have understood every word; the translation is partly conjectural."
-  },
-  {
-   "id": "symmachus",
-   "title": "Symmachus' plea for the Altar of Victory",
-   "kind": "wisdom",
-   "source": "Symmachus, Relatio III.10 (384 CE)",
-   "translator": "Rendering prepared for Pagan Path from the Latin",
-   "license": "Free to use",
-   "body": "It is fair that whatever all people worship should be thought of as one. We look up at the same stars, the sky is common to all, the same world surrounds us. What does it matter by what wisdom each seeks the truth? It is not by one path alone that one can come to so great a mystery.",
-   "note": "Written to the emperor Valentinian II asking for the Altar of Victory to be restored to the Senate. One of the most famous pleas for religious tolerance from antiquity."
-  }
- ],
- "sources": [
-  "Cato the Elder, De Agri Cultura 132–141",
-  "Ovid, Fasti",
-  "Cicero, De Natura Deorum; De Legibus II",
-  "Lucretius, De Rerum Natura I",
-  "Acta Fratrum Arvalium (CIL VI 2104)",
-  "Symmachus, Relatio III",
-  "Mary Beard, John North & Simon Price, Religions of Rome (1998), for further reading"
- ]
+  "id": "roman",
+  "name": "Roman",
+  "subtitle": "Religio Romana · Cultus Deorum",
+  "region": "Rome, Italy and the Roman provinces",
+  "accent": "#74C77C",
+  "summary": "The ancestral religion of Rome: maintaining the pax deorum (peace with the gods) through precise ritual, household worship of the Lares, Penates and Genius, a public calendar of festivals and priesthoods, and devotion to duty (pietas) toward gods, country and family.",
+  "evidence": "Roman religion is well documented: Ovid's Fasti (a poem on the festivals of January to June), Cato's On Agriculture with actual prayer formulas, Varro, Cicero's On the Nature of the Gods and On the Laws, Livy, inscribed calendars (fasti) and the records of the Arval Brothers. Many household shrines (lararia) survive at Pompeii. Modern Religio Romana practitioners reconstruct rites closely from these texts, though animal sacrifice is replaced with offerings of incense, wine, grain and cakes.",
+  "history": [
+    {
+      "title": "Origins and the kings",
+      "body": "Early Roman religion blended Latin, Sabine, Etruscan and Greek influences. Tradition credits the second king, Numa Pompilius, with founding the priesthoods, the Vestal Virgins and the calendar. The oldest gods (Janus, Jupiter, Mars, Quirinus, Vesta) were powers felt in the home, the field and the city rather than characters in myths."
+    },
+    {
+      "title": "The Republic",
+      "body": "Religion was run by colleges of priests (pontiffs, augurs, flamens) drawn from the political class. Magistrates took the auspices before acting. Greek gods were identified with Roman ones, and foreign cults such as Cybele (204 BCE) were brought in when the Sibylline Books advised it."
+    },
+    {
+      "title": "The Empire",
+      "body": "Augustus restored temples and revived old priesthoods. The religion spread across the provinces, merging with local cults (Romano-Celtic Mars, Jupiter Dolichenus) and coexisting with mystery religions such as those of Isis and Mithras. Philosophers like Cicero, Seneca and Marcus Aurelius combined traditional worship with Stoic and Platonic thought."
+    },
+    {
+      "title": "Suppression",
+      "body": "Constantine legalised Christianity in 313. Gratian removed the Altar of Victory from the Senate in 382 despite Symmachus' famous plea for tolerance ('It is not by one path alone that one can come to so great a mystery'). Theodosius banned pagan worship in 391–392, and the sacred fire of Vesta was extinguished."
+    },
+    {
+      "title": "Revival",
+      "body": "Interest revived in Renaissance Italy. Since the 1980s groups such as Nova Roma (1998) and the Italian Associazione Tradizionale Pietas have reconstructed public and household rites, celebrating the festivals on their traditional calendar dates."
+    }
+  ],
+  "deities": [
+    {
+      "name": "Jupiter Optimus Maximus",
+      "altNames": "Iuppiter, Zeus",
+      "domain": "Sky, sovereignty, oaths, the state",
+      "description": "Best and Greatest, chief god of the Capitoline Triad with Juno and Minerva.",
+      "art": "art/jupiter.webp"
+    },
+    {
+      "name": "Juno",
+      "altNames": "Hera",
+      "domain": "Women, marriage, childbirth, the state",
+      "description": "Queen of heaven; every woman was thought to have her own iuno, as men had a genius.",
+      "art": "art/juno.webp"
+    },
+    {
+      "name": "Minerva",
+      "altNames": "Athena",
+      "domain": "Wisdom, crafts, strategy",
+      "description": "Patron of artisans, teachers and doctors.",
+      "art": "art/minerva.webp"
+    },
+    {
+      "name": "Janus",
+      "altNames": "",
+      "domain": "Doors, beginnings, passages",
+      "description": "Two-faced god invoked first in every prayer; his temple doors stood open in time of war.",
+      "art": "art/janus.webp"
+    },
+    {
+      "name": "Vesta",
+      "altNames": "Hestia",
+      "domain": "The hearth of home and state",
+      "description": "Her sacred fire was tended in the Forum by the Vestal Virgins; invoked last in every prayer.",
+      "art": "art/vesta.webp"
+    },
+    {
+      "name": "Mars",
+      "altNames": "Ares, Mars Gradivus",
+      "domain": "War, agriculture, protection of the fields",
+      "description": "Father of Romulus. In early Rome a guardian of farmland as much as of war, invoked in Cato's lustration prayer.",
+      "art": "art/mars.webp"
+    },
+    {
+      "name": "Ceres",
+      "altNames": "Demeter",
+      "domain": "Grain, fertility, plebeian rights",
+      "description": "Goddess of growing crops, honoured at the Cerealia."
+    },
+    {
+      "name": "The Lares",
+      "altNames": "Lar Familiaris",
+      "domain": "Household and crossroads guardians",
+      "description": "Protective spirits of the family and its land, shown as dancing youths with drinking horns in lararia.",
+      "art": "art/lares.webp"
+    },
+    {
+      "name": "The Penates",
+      "altNames": "Di Penates",
+      "domain": "The storeroom, the family's provision",
+      "description": "Gods of the household's food and wealth, brought by Aeneas from Troy."
+    },
+    {
+      "name": "The Genius",
+      "altNames": "",
+      "domain": "The life-force of the head of household",
+      "description": "The divine spark of a person, family or place, honoured on birthdays.",
+      "art": "art/lares.webp"
+    },
+    {
+      "name": "Venus",
+      "altNames": "Aphrodite, Venus Genetrix",
+      "domain": "Love, beauty, prosperity",
+      "description": "Ancestor of the Julian family through Aeneas; Lucretius opens his poem with a hymn to her.",
+      "art": "art/venus.webp"
+    },
+    {
+      "name": "Mercury",
+      "altNames": "Hermes",
+      "domain": "Trade, travel, messages",
+      "description": "God of merchants, honoured at the Ides of May.",
+      "art": "art/mercury.webp"
+    },
+    {
+      "name": "Saturn",
+      "altNames": "Saturnus, Kronos",
+      "domain": "Sowing, the Golden Age",
+      "description": "Ancient god of sowing and of the Golden Age, when Saturn was said to have ruled Latium and all people were equal. His temple below the Capitol held the state treasury, and his December festival, the Saturnalia, turned the social order upside down with feasting, gifts and licence for the enslaved.",
+      "art": "art/saturn.webp"
+    },
+    {
+      "name": "Diana",
+      "altNames": "Artemis",
+      "domain": "The hunt, wild places, the moon, childbirth",
+      "description": "Goddess of woodland, wild animals and the moon, and a protector of women in childbirth. Her ancient grove at Aricia beside Lake Nemi drew women carrying torches on her festival in August; her temple on the Aventine was said to have been founded by King Servius Tullius.",
+      "art": "art/diana.webp"
+    },
+    {
+      "name": "Apollo",
+      "altNames": "Phoebus",
+      "domain": "Healing, prophecy, music",
+      "description": "Brought from Greece early in Rome's history as a god of healing: his first temple was vowed in 433 BC during a plague. Augustus took him as a personal patron and built him a temple on the Palatine. The Ludi Apollinares were held in his honour each July.",
+      "art": "art/apollo.webp"
+    },
+    {
+      "name": "Neptune",
+      "altNames": "Neptunus, Poseidon",
+      "domain": "Water, the sea, horses",
+      "description": "Originally a god of fresh water, later identified with Poseidon as lord of the sea. His festival, the Neptunalia on 23 July, fell in the driest part of the summer, and people built shelters of leafy branches against the heat.",
+      "art": "art/neptune.webp"
+    },
+    {
+      "name": "Pluto",
+      "altNames": "Dis Pater, Hades",
+      "domain": "The underworld, the wealth of the earth",
+      "description": "Ruler of the dead, known in older Roman religion as Dis Pater, 'Father Wealth', for the riches beneath the earth. He and Proserpina received night-time sacrifices at the Tarentum on the Campus Martius during the Secular Games.",
+      "art": "art/pluto.webp"
+    },
+    {
+      "name": "Bacchus",
+      "altNames": "Liber, Dionysus",
+      "domain": "Wine, freedom, ecstasy",
+      "description": "The Greek Dionysus, joined with the old Italian god Liber, 'the Free One'. At the Liberalia on 17 March Liber was offered honey-cakes, and boys put on the toga of manhood. The secret Bacchanalia were suppressed by the Senate in 186 BC.",
+      "art": "art/bacchus.webp"
+    },
+    {
+      "name": "Aesculapius",
+      "altNames": "Asclepius",
+      "domain": "Healing, medicine",
+      "description": "The Greek healer Asclepius, brought to Rome in 292 BC to end a plague. The story says his sacred snake left the ship and swam to the Tiber Island, where his temple was built; the island has been a place of healing ever since.",
+      "art": "art/aesculapius.webp"
+    },
+    {
+      "name": "Hercules",
+      "altNames": "Herakles",
+      "domain": "Strength, victory, trade, oaths",
+      "description": "The deified hero, worshipped at the Ara Maxima in the Forum Boarium, one of Rome's oldest altars. Merchants offered him a tenth of their profits, and Romans swore 'mehercule', by Hercules.",
+      "art": "art/hercules.webp"
+    },
+    {
+      "name": "Nox",
+      "altNames": "Nyx",
+      "domain": "Night",
+      "description": "Night personified, one of the oldest powers in the poets' accounts of creation. In Greek tradition (Hesiod's Theogony, the Orphic Hymns) Nyx is a primordial goddess whom even Zeus feared; Roman poets called her Nox. She had little public cult in Rome.",
+      "art": "art/nox.webp"
+    },
+    {
+      "name": "Vulcan",
+      "altNames": "Volcanus, Hephaestus",
+      "domain": "Fire, the forge",
+      "description": "God of fire, both the destructive fire that threatened the city and the craftsman's forge. His altar, the Volcanal, stood at the foot of the Capitol, and at the Volcanalia on 23 August fish were thrown into the fire as a substitute offering, at the height of the season of fires.",
+      "art": "art/vulcan.webp"
+    },
+    {
+      "name": "Fortuna",
+      "altNames": "Tyche",
+      "domain": "Fortune, luck, chance",
+      "description": "Goddess of fortune, shown with a cornucopia and a ship's rudder, steering lives as she chooses. She had many shrines in Rome, and a great oracle sanctuary at Praeneste; her festival as Fors Fortuna on 24 June was a holiday for ordinary people and the enslaved.",
+      "art": "art/fortuna.webp"
+    },
+    {
+      "name": "Cupid",
+      "altNames": "Amor, Eros",
+      "domain": "Love, desire",
+      "description": "The winged son of Venus who wakes love with his arrows. He was more a figure of poetry and art than of public cult, but his story with Psyche, told by Apuleius in the Golden Ass, became one of the best-loved myths of antiquity.",
+      "art": "art/cupid.webp"
+    },
+    {
+      "name": "Somnus",
+      "altNames": "Hypnos",
+      "domain": "Sleep",
+      "description": "Sleep personified, the gentle brother of Death. Ovid describes his cave in the far west, where the river of forgetfulness flows and poppies grow at the door. He is shown winged, carrying a horn of sleeping draught and poppy heads.",
+      "art": "art/somnus.webp"
+    },
+    {
+      "name": "Mors",
+      "altNames": "Thanatos",
+      "domain": "Death",
+      "description": "Death personified, twin brother of Sleep and child of Night. In art he is often a calm winged youth leaning on a lowered torch, the flame put out, rather than a figure of terror.",
+      "art": "art/mors.webp"
+    }
+  ],
+  "rituals": [
+    {
+      "id": "roman-lararium",
+      "title": "Daily offering at the lararium",
+      "summary": "The heart of Roman piety: a short daily offering to the household gods.",
+      "basis": "historical",
+      "basisNote": "Lararia survive in hundreds of Pompeian houses. Offerings of incense, wine, grain, and garlands on the Kalends, Nones and Ides are described by Cato (De Agri Cultura 143) and others. The prayer structure (invocation, request, offering) follows Cato's recorded formulas.",
+      "materials": [
+        "A shelf or niche as lararium, with images or symbols of the Lares and Penates",
+        "Incense",
+        "A small cup of wine (or milk, water)",
+        "A candle or lamp",
+        "Optional: salted flour (mola salsa), flowers, a cake"
+      ],
+      "steps": [
+        "Wash your hands. Romans prayed with the head covered (capite velato), pulling a fold of the toga or a scarf over the head.",
+        "Light the lamp. Begin with Janus: 'Janus pater, I offer you this incense, that you may be well disposed toward me and my household.'",
+        "Offer incense to the Lares and Penates, and to the Genius of the household: 'Lares of this house, Penates, Genius of the family, I offer you this incense and wine, that you may be favourable and propitious to me, my home and my family.'",
+        "Pour a little wine into a dish or onto the hearth.",
+        "Make your request plainly, as a contract: what you give and what you ask.",
+        "End with Vesta: 'Vesta, I honour you last, keeper of the hearth.'",
+        "Turn to the right (dextratio) to complete the prayer and uncover your head.",
+        "On the Kalends, Nones and Ides, and on family occasions, give a fuller offering with garlands and a cake."
+      ],
+      "script": "",
+      "credit": "",
+      "why": [
+        "Romans prayed with the head covered (capite velato), shutting out ill-omened sights and sounds and showing reverence.",
+        "Janus, god of beginnings and doorways, was invoked first in every Roman prayer.",
+        "The Lares guard the family and land, the Penates its provisions, and the Genius its life-force: the core of household religion.",
+        "Wine and incense were the standard Roman offerings when no animal was sacrificed.",
+        "Roman prayer was precise and contract-like (do ut des, 'I give that you may give'); naming exactly what you ask avoids misunderstanding.",
+        "Vesta, the hearth, closed every prayer as Janus opened it.",
+        "The turn to the right completed the act of worship (Plutarch, Life of Numa 14).",
+        "The Kalends, Nones and Ides were the household's monthly holy days (Cato, On Agriculture 143)."
+      ]
+    },
+    {
+      "id": "roman-lustratio",
+      "title": "Lustration of the land (Cato's prayer to Mars)",
+      "summary": "A purification of fields, garden or home, walking its boundary and praying to Mars to protect it.",
+      "basis": "historical",
+      "basisNote": "Cato the Elder, De Agri Cultura 141 (c. 160 BCE), gives the full prayer. The original sacrifice of a pig, sheep and bull (suovetaurilia) is replaced today with cakes, wine and incense.",
+      "materials": [
+        "Wine, incense, cakes or bread",
+        "Optional: a procession of the household"
+      ],
+      "steps": [
+        "Gather the household. Carry the offerings around the boundary of your land, garden or home three times, in a sunwise direction.",
+        "At the starting point, offer wine to Janus and Jupiter first.",
+        "Then pray to Mars with the words in 'Cato's Prayer to Mars' in the Texts tab.",
+        "Offer the cakes and wine, saying: 'Father Mars, for the purpose of purifying my farm, my land and my ground, be honoured by these offerings.'",
+        "If something seems to go wrong in the rite, Romans repeated it with an additional offering 'for atonement' (piaculum)."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "roman-parentalia",
+      "title": "Parentalia (honouring the family dead)",
+      "summary": "Nine days in February for honouring deceased parents and ancestors (Di Manes).",
+      "basis": "historical",
+      "basisNote": "Ovid, Fasti II.533–570, describes simple offerings: 'a tile wreathed with garlands, a sprinkling of grain, a few grains of salt, bread soaked in wine and loose violets.'",
+      "materials": [
+        "Garland or flowers (violets traditionally)",
+        "Grain and salt",
+        "Bread soaked in wine",
+        "A tile or plate"
+      ],
+      "steps": [
+        "Between 13 and 21 February, visit graves or set up a place in the home with photos or names of the dead.",
+        "Place a tile or plate with flowers, grain, salt and wine-soaked bread.",
+        "Speak the names of your dead and remember them.",
+        "On 21 February (Feralia) make the final offering. On 22 February (Caristia) share a meal of reconciliation with living family."
+      ],
+      "script": "",
+      "credit": ""
+    }
+  ],
+  "festivals": [
+    {
+      "id": "kalendae-ianuariae",
+      "name": "Kalendae Ianuariae (New Year)",
+      "month": 1,
+      "day": 1,
+      "dateText": "1 January",
+      "description": "New Year sacred to Janus. Romans exchanged gifts of honey, dates and figs (strenae) and wished each other a sweet year.",
+      "basis": "historical"
+    },
+    {
+      "id": "parentalia",
+      "name": "Parentalia",
+      "month": 2,
+      "day": 13,
+      "dateText": "13–21 February",
+      "description": "Days for honouring the family dead, ending in the Feralia (21st). Temples were closed and marriages forbidden.",
+      "basis": "historical"
+    },
+    {
+      "id": "lupercalia",
+      "name": "Lupercalia",
+      "month": 2,
+      "day": 15,
+      "dateText": "15 February",
+      "description": "Purification and fertility rite at the cave where the wolf nursed Romulus and Remus.",
+      "basis": "historical"
+    },
+    {
+      "id": "terminalia",
+      "name": "Terminalia",
+      "month": 2,
+      "day": 23,
+      "dateText": "23 February",
+      "description": "Festival of Terminus, god of boundary stones. Neighbours garlanded the shared boundary marker and feasted together.",
+      "basis": "historical"
+    },
+    {
+      "id": "matronalia",
+      "name": "Matronalia",
+      "month": 3,
+      "day": 1,
+      "dateText": "1 March",
+      "description": "Festival of Juno Lucina, honouring mothers and wives, on the old Roman new year.",
+      "basis": "historical"
+    },
+    {
+      "id": "quinquatria",
+      "name": "Quinquatria",
+      "month": 3,
+      "day": 19,
+      "dateText": "19–23 March",
+      "description": "Festival of Minerva, patron of craftsmen and students.",
+      "basis": "historical"
+    },
+    {
+      "id": "parilia",
+      "name": "Parilia",
+      "month": 4,
+      "day": 21,
+      "dateText": "21 April",
+      "description": "Festival of Pales, protector of flocks, and the birthday of Rome (753 BCE). Shepherds leapt over bonfires.",
+      "basis": "historical"
+    },
+    {
+      "id": "floralia",
+      "name": "Floralia",
+      "month": 4,
+      "day": 28,
+      "dateText": "28 April – 3 May",
+      "description": "Joyful games for Flora, goddess of flowers.",
+      "basis": "historical"
+    },
+    {
+      "id": "lemuria",
+      "name": "Lemuria",
+      "month": 5,
+      "day": 9,
+      "dateText": "9, 11 and 13 May",
+      "description": "Rite to placate restless spirits: at midnight the householder walks barefoot, tossing black beans behind him and saying nine times 'With these beans I redeem me and mine' (Ovid, Fasti V.419–492).",
+      "basis": "historical"
+    },
+    {
+      "id": "vestalia",
+      "name": "Vestalia",
+      "month": 6,
+      "day": 7,
+      "dateText": "7–15 June",
+      "description": "The inner shrine of Vesta was opened to women; bakers and millers garlanded their mills and donkeys.",
+      "basis": "historical"
+    },
+    {
+      "id": "neptunalia",
+      "name": "Neptunalia",
+      "month": 7,
+      "day": 23,
+      "dateText": "23 July",
+      "description": "Festival of Neptune at the height of the dry summer, with leafy shelters.",
+      "basis": "historical"
+    },
+    {
+      "id": "volcanalia",
+      "name": "Volcanalia",
+      "month": 8,
+      "day": 23,
+      "dateText": "23 August",
+      "description": "Festival of Vulcan to protect granaries from fire.",
+      "basis": "historical"
+    },
+    {
+      "id": "ludi-romani",
+      "name": "Ludi Romani",
+      "month": 9,
+      "day": 5,
+      "dateText": "5–19 September",
+      "description": "The Roman Games in honour of Jupiter, with the Epulum Iovis (feast of Jupiter) on the Ides, 13 September.",
+      "basis": "historical"
+    },
+    {
+      "id": "saturnalia",
+      "name": "Saturnalia",
+      "month": 12,
+      "day": 17,
+      "dateText": "17–23 December",
+      "description": "The best of days (Catullus): feasting, gift-giving, candles (cerei) and figurines (sigillaria), masters serving slaves, and the greeting 'Io Saturnalia!'",
+      "basis": "historical"
+    },
+    {
+      "id": "kalends-nones-ides",
+      "name": "Kalends, Nones and Ides (every month)",
+      "month": 0,
+      "day": 0,
+      "dateText": "1st; 5th or 7th; 13th or 15th of each month",
+      "description": "Monthly holy days. The Kalends were sacred to Juno, the Ides to Jupiter; households gave special offerings to the Lares.",
+      "basis": "historical"
+    }
+  ],
+  "texts": [
+    {
+      "id": "cato-mars",
+      "title": "Cato's Prayer to Mars",
+      "kind": "prayer",
+      "source": "Cato the Elder, De Agri Cultura 141 (c. 160 BCE)",
+      "translator": "Rendering prepared for Pagan Path from the Latin",
+      "license": "Free to use",
+      "body": "Father Mars, I pray and beseech you that you be willing and favourable to me, my house and my household. For this reason I have ordered this offering to be led around my field, my land and my farm, that you may keep away, ward off and drive away sickness seen and unseen, barrenness and destruction, ruin and storm; that you may allow my crops, my grain, my vineyards and my plantations to grow and come to good increase; that you may keep my shepherds and my flocks safe, and give good health and strength to me, my house and my household.\n\nFor these reasons, for the purifying of my farm, my land and my field, and for making the purification as I have said, be honoured by this offering.",
+      "note": "One of the oldest complete Roman prayers, showing the careful, contract-like language of Roman piety: every request is named so nothing is left out."
+    },
+    {
+      "id": "lucretius-venus",
+      "title": "Hymn to Venus (opening of De Rerum Natura)",
+      "kind": "hymn",
+      "source": "Lucretius, De Rerum Natura I.1–9 (c. 55 BCE)",
+      "translator": "Rendering prepared for Pagan Path from the Latin",
+      "license": "Free to use",
+      "body": "Mother of Aeneas' race, delight of gods and men,\nnourishing Venus, who beneath the gliding stars of heaven\nfill the ship-bearing sea and the fruitful lands:\nthrough you every kind of living thing is conceived\nand, rising, looks upon the light of the sun.\nBefore you, goddess, the winds flee, the clouds of heaven flee\nat your coming; for you the inventive earth puts forth sweet flowers,\nfor you the levels of the sea laugh,\nand the calmed sky shines with spread light.",
+      "note": "Lucretius was an Epicurean who did not think the gods intervened in the world, yet he opened his poem with this hymn to Venus as the creative force of nature."
+    },
+    {
+      "id": "carmen-arvale",
+      "title": "Carmen Arvale (Hymn of the Arval Brothers)",
+      "kind": "hymn",
+      "source": "Inscription of the Acta Fratrum Arvalium, 218 CE (text far older)",
+      "translator": "Latin text with a rendering prepared for Pagan Path",
+      "license": "Free to use",
+      "body": "Enos Lases iuvate (×3)\nneve lue rue Marmar sins incurrere in pleores (×3)\nsatur fu fere Mars limen sali sta berber (×3)\nsemunis alternei advocapit conctos (×3)\nenos Marmor iuvato (×3)\ntriumpe triumpe triumpe triumpe triumpe\n\nHelp us, O Lares!\nDo not let plague and ruin, Mars, fall upon the people.\nBe satisfied, fierce Mars; leap the threshold, stand there!\nCall in turn upon all the Semones.\nHelp us, O Mars!\nTriumph! Triumph! Triumph!",
+      "note": "Sung by the Arval priests while dancing in honour of Dea Dia. It is the oldest surviving Latin poem, so archaic that the priests themselves may not have understood every word; the translation is partly conjectural."
+    },
+    {
+      "id": "symmachus",
+      "title": "Symmachus' plea for the Altar of Victory",
+      "kind": "wisdom",
+      "source": "Symmachus, Relatio III.10 (384 CE)",
+      "translator": "Rendering prepared for Pagan Path from the Latin",
+      "license": "Free to use",
+      "body": "It is fair that whatever all people worship should be thought of as one. We look up at the same stars, the sky is common to all, the same world surrounds us. What does it matter by what wisdom each seeks the truth? It is not by one path alone that one can come to so great a mystery.",
+      "note": "Written to the emperor Valentinian II asking for the Altar of Victory to be restored to the Senate. One of the most famous pleas for religious tolerance from antiquity."
+    }
+  ],
+  "sources": [
+    "Cato the Elder, De Agri Cultura 132–141",
+    "Ovid, Fasti",
+    "Cicero, De Natura Deorum; De Legibus II",
+    "Lucretius, De Rerum Natura I",
+    "Acta Fratrum Arvalium (CIL VI 2104)",
+    "Symmachus, Relatio III",
+    "Mary Beard, John North & Simon Price, Religions of Rome (1998), for further reading"
+  ]
 }

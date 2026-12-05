@@ -32,16 +32,16 @@ data class TraditionPalette(
 )
 
 val Palettes: Map<String, TraditionPalette> = mapOf(
-    // Frost, iron and slate: northern winter light.
-    "norse" to TraditionPalette(Color(0xFF10151A), Color(0xFF19212A), Color(0xFF243039), Color(0xFFAFC8DC), Color(0xFFC9A86A), Color(0xFFB9C6CF), Color(0xFF55636E), "ᛟ"),
-    // Moss, oak and bronze.
-    "celtic" to TraditionPalette(Color(0xFF0F1712), Color(0xFF17231B), Color(0xFF223227), Color(0xFFA6CF8E), Color(0xFFD4B26A), Color(0xFFC0CDB8), Color(0xFF52664F), "☘"),
-    // Aegean night, marble and gold.
-    "hellenic" to TraditionPalette(Color(0xFF0E1320), Color(0xFF172033), Color(0xFF212D45), Color(0xFFE6CB7E), Color(0xFF86AEE6), Color(0xFFC3CCDD), Color(0xFF4F5E7C), "Ω"),
-    // Hearth fire, wheat and red embroidery.
-    "slavic" to TraditionPalette(Color(0xFF19130F), Color(0xFF241B14), Color(0xFF33271C), Color(0xFFE6B54E), Color(0xFFD0573E), Color(0xFFD6C6AE), Color(0xFF6E5A42), "✶"),
-    // Imperial red, porphyry and gilt.
-    "roman" to TraditionPalette(Color(0xFF191010), Color(0xFF261717), Color(0xFF362121), Color(0xFFDDAA46), Color(0xFFC75C42), Color(0xFFD7C3BA), Color(0xFF6E4E48), "SPQR"),
+    // Valknut blue.
+    "norse" to TraditionPalette(Color(0xFF0C0F14), Color(0xFF151B24), Color(0xFF1F2834), Color(0xFF6FAEF0), Color(0xFFE8C66A), Color(0xFFB7C4D2), Color(0xFF465568), "ᛟ"),
+    // Triskele teal.
+    "celtic" to TraditionPalette(Color(0xFF0B110F), Color(0xFF131D19), Color(0xFF1C2A25), Color(0xFF3FC2A0), Color(0xFFE8C66A), Color(0xFFB8CCC4), Color(0xFF42605A), "☘"),
+    // Tetractys gold.
+    "hellenic" to TraditionPalette(Color(0xFF0E0D10), Color(0xFF19171C), Color(0xFF242129), Color(0xFFF3C54A), Color(0xFF86AEE6), Color(0xFFCFC6B6), Color(0xFF5E5646), "Ω"),
+    // Kolovrat red.
+    "slavic" to TraditionPalette(Color(0xFF110C0B), Color(0xFF1D1513), Color(0xFF2A1E1B), Color(0xFFEE6046), Color(0xFFE8C66A), Color(0xFFD6C2B8), Color(0xFF684840), "✶"),
+    // Laurel green.
+    "roman" to TraditionPalette(Color(0xFF0C100C), Color(0xFF151C16), Color(0xFF1F2920), Color(0xFF74C77C), Color(0xFFE8C66A), Color(0xFFC2CFBF), Color(0xFF4A604B), "SPQR"),
 )
 
 private fun schemeFor(p: TraditionPalette) = darkColorScheme(

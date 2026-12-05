@@ -11,6 +11,8 @@ data class Deity(
     val altNames: String = "",
     val domain: String = "",
     val description: String = "",
+    /** Optional art card, a path inside assets (e.g. "art/jupiter.webp"). */
+    val art: String = "",
 )
 
 @Serializable

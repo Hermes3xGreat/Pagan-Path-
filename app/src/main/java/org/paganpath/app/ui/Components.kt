@@ -71,6 +71,7 @@ fun InfoCard(
     body: String = "",
     accent: Color = MaterialTheme.colorScheme.primary,
     onClick: (() -> Unit)? = null,
+    symbol: String? = null,
 ) {
     Card(
         modifier = Modifier
@@ -80,14 +81,19 @@ fun InfoCard(
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         shape = RoundedCornerShape(14.dp),
     ) {
-        Row(Modifier.padding(16.dp)) {
-            Box(
-                Modifier
-                    .width(4.dp)
-                    .height(36.dp)
-                    .background(accent, RoundedCornerShape(2.dp)),
-            )
-            Spacer(Modifier.width(12.dp))
+        Row(Modifier.padding(16.dp), verticalAlignment = if (symbol != null) Alignment.CenterVertically else Alignment.Top) {
+            if (symbol != null) {
+                TraditionSymbol(symbol, accent, size = 34.dp)
+                Spacer(Modifier.width(14.dp))
+            } else {
+                Box(
+                    Modifier
+                        .width(4.dp)
+                        .height(36.dp)
+                        .background(accent, RoundedCornerShape(2.dp)),
+                )
+                Spacer(Modifier.width(12.dp))
+            }
             Column(Modifier.weight(1f)) {
                 Text(title, style = MaterialTheme.typography.titleMedium)
                 if (subtitle.isNotBlank()) {

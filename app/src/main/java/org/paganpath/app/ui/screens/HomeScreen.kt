@@ -1,5 +1,24 @@
 package org.paganpath.app.ui.screens
 
+import org.paganpath.app.ui.ArtCard
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyRow
+import java.time.LocalDate
+import org.paganpath.app.ui.drawRays
+import org.paganpath.app.ui.TraditionSymbol
+import org.paganpath.app.R
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.background
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.Alignment
 import androidx.compose.material3.Surface
@@ -68,21 +87,37 @@ fun HomeScreen(
         contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
     ) {
         item {
-            Text("Pagan Path", style = MaterialTheme.typography.headlineLarge)
-            Text(
-                "The ancestral religions of Europe",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            HomeHero(
+                repo = repo,
+                selected = traditionId,
+                rankName = level?.name,
+                onTradition = onTradition,
             )
-            if (level != null) {
-                Spacer(Modifier.height(10.dp))
-                Surface(shape = RoundedCornerShape(50), color = MaterialTheme.colorScheme.primary.copy(alpha = 0.18f)) {
-                    Text(
-                        "Rank: ${level.name}",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.primary,
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                    )
+            val nextUp = (if (traditionId != null) upcoming(repo.allFestivals.filter { it.tradition.id == traditionId }, 1).firstOrNull() else null)
+                ?: next.firstOrNull()
+            if (nextUp != null) {
+                val (entry, date) = nextUp
+                Spacer(Modifier.height(16.dp))
+                TodayCard(
+                    dateLine = LocalDate.now().format(DateTimeFormatter.ofPattern("EEEE d MMMM")),
+                    festival = entry.festival.name,
+                    detail = "${daysUntilText(date)} · ${date.format(fmt)} · ${entry.tradition.name}",
+                    accent = parseHex(entry.tradition.accent),
+                    symbol = entry.tradition.id,
+                    onClick = { onFestival(entry.festival.id) },
+                )
+            }
+        }
+        val gods = ordered.flatMap { t -> t.deities.filter { it.art.isNotBlank() }.map { it to t } }.distinctBy { it.first.art }
+        if (gods.isNotEmpty()) {
+            item {
+                SectionHeader("Gods and spirits")
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    items(gods, key = { it.first.art }) { (d, t) ->
+                        Column(Modifier.width(118.dp).clickable { onTradition(t.id) }) {
+                            ArtCard(d.art, d.name, Modifier.fillMaxWidth(), zoomable = false)
+                        }
+                    }
                 }
             }
         }
@@ -163,6 +198,7 @@ fun HomeScreen(
                 subtitle = "${date.format(fmt)} · ${daysUntilText(date)} · ${entry.tradition.name}",
                 accent = parseHex(entry.tradition.accent),
                 onClick = { onFestival(entry.festival.id) },
+                symbol = entry.tradition.id,
             )
         }
         item { SectionHeader("Traditions") }
@@ -172,6 +208,7 @@ fun HomeScreen(
                 subtitle = t.subtitle,
                 accent = parseHex(t.accent),
                 onClick = { onTradition(t.id) },
+                symbol = t.id,
             )
         }
         item {
@@ -211,6 +248,83 @@ private fun StepCard(title: String, body: String, done: Boolean, onToggle: () ->
                         modifier = Modifier.padding(top = 2.dp))
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun HomeHero(repo: ContentRepository, selected: String?, rankName: String?, onTradition: (String) -> Unit) {
+    val primary = MaterialTheme.colorScheme.primary
+    val bg = MaterialTheme.colorScheme.background
+    Box(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(28.dp))
+            .background(MaterialTheme.colorScheme.surface),
+    ) {
+        Canvas(Modifier.matchParentSize()) {
+            drawRect(Brush.radialGradient(listOf(primary.copy(alpha = 0.30f), Color.Transparent), center = Offset(size.width / 2, size.height * 0.33f), radius = size.width * 0.7f))
+            drawRays(primary.copy(alpha = 0.06f), rays = 44, center = Offset(size.width / 2, size.height * 0.33f))
+            drawRect(Brush.verticalGradient(listOf(Color.Transparent, bg.copy(alpha = 0.55f)), startY = size.height * 0.55f))
+        }
+        Column(Modifier.fillMaxWidth().padding(vertical = 20.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Image(
+                painter = painterResource(R.drawable.emblem),
+                contentDescription = "Pagan Path emblem: a hand raising the thunderbolt",
+                modifier = Modifier.height(190.dp),
+                contentScale = ContentScale.Fit,
+            )
+            Spacer(Modifier.height(10.dp))
+            Text("Pagan Path", style = MaterialTheme.typography.headlineLarge, color = MaterialTheme.colorScheme.onSurface)
+            Text(
+                selected?.let { repo.tradition(it)?.name }?.let { "Walking the $it path" } ?: "The ancestral religions of Europe",
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            if (rankName != null) {
+                Spacer(Modifier.height(8.dp))
+                Surface(shape = RoundedCornerShape(50), color = primary.copy(alpha = 0.16f)) {
+                    Text(rankName.uppercase(), style = MaterialTheme.typography.labelLarge, color = primary,
+                        modifier = Modifier.padding(horizontal = 14.dp, vertical = 5.dp))
+                }
+            }
+            Spacer(Modifier.height(16.dp))
+            Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
+                repo.traditions.forEach { t ->
+                    val on = selected == null || selected == t.id
+                    Column(
+                        Modifier.clip(RoundedCornerShape(12.dp)).clickable { onTradition(t.id) }.padding(6.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        TraditionSymbol(t.id, parseHex(t.accent).copy(alpha = if (on) 1f else 0.45f), size = 40.dp, glow = on)
+                        Spacer(Modifier.height(4.dp))
+                        Text(t.name.substringBefore('/').substringBefore(' '), style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun TodayCard(dateLine: String, festival: String, detail: String, accent: Color, symbol: String, onClick: () -> Unit) {
+    Card(
+        onClick = onClick,
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(20.dp),
+        colors = CardDefaults.cardColors(containerColor = accent.copy(alpha = 0.12f)),
+        border = BorderStroke(1.dp, accent.copy(alpha = 0.45f)),
+    ) {
+        Row(Modifier.padding(18.dp), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text(dateLine.uppercase(), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Spacer(Modifier.height(4.dp))
+                Text("Next festival", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(festival, style = MaterialTheme.typography.headlineSmall, color = accent)
+                Text(detail, style = MaterialTheme.typography.bodyMedium)
+            }
+            TraditionSymbol(symbol, accent, size = 52.dp)
         }
     }
 }

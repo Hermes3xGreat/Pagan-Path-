@@ -1,289 +1,293 @@
 {
- "id": "slavic",
- "name": "Slavic",
- "subtitle": "Rodnovery · Slavic Native Faith",
- "region": "Eastern Europe: Poland, Russia, Ukraine, Belarus, Czechia, Slovakia, the Balkans and the Baltic Slavs",
- "accent": "#C49A3A",
- "summary": "The religion of the early Slavic peoples: reverence for a thunder god and other high powers, for the earth as mother, for household and nature spirits, and above all for the ancestors, kept alive in seasonal folk customs that survived long after conversion.",
- "evidence": "Of the five traditions, Slavic religion has the thinnest written record. No hymns or prayers survive from pagan times. We depend on short notices by outsiders: Procopius (6th c.), the Russian Primary Chronicle (c. 1113), Thietmar of Merseburg, Helmold's Chronicle of the Slavs (c. 1170) and Saxo Grammaticus' account of the temple of Svantevit at Arkona (1168); on archaeology such as the Zbruch idol; and on rich 19th-century folklore. Much of what is presented today as 'Slavic mythology' (for example a fixed pantheon or the Book of Veles) is modern reconstruction or invention, so this app flags evidence carefully.",
- "history": [
-  {
-   "title": "Early Slavs",
-   "body": "Slavic peoples appear in history in the 500s CE. The Byzantine historian Procopius wrote that they believed one god, the maker of lightning, to be lord of all, and sacrificed cattle to him; they also honoured rivers and nymphs. Worship was mostly outdoors, in groves and on hills."
-  },
-  {
-   "title": "Vladimir's pantheon",
-   "body": "The Primary Chronicle records that in 980 Prince Vladimir of Kyiv set up idols on a hill: Perun of wood with a silver head and golden moustache, Khors, Dazhbog, Stribog, Simargl and Mokosh. Eight years later he converted to Christianity and had Perun's idol thrown into the Dnieper."
-  },
-  {
-   "title": "The Baltic Slavs",
-   "body": "The West Slavs on the southern Baltic kept large temples until the 1100s: Svantevit at Arkona on Rügen, with a four-headed statue holding a horn of mead; Triglav at Szczecin; Radegast at Rethra. Danish and German crusades destroyed them; Arkona fell in 1168."
-  },
-  {
-   "title": "Dual faith",
-   "body": "After conversion, much older practice survived in village life: the Koliada carols at midwinter, Kupala fires at midsummer, Dziady feasts for the dead, house-spirits such as the Domovoi, and harvest customs. Russian scholars call this 'dvoeverie', dual faith."
-  },
-  {
-   "title": "Revival",
-   "body": "Rodnovery ('native faith') emerged in the 20th century, particularly after 1989. Groups such as the Rodzimy Kościół Polski (Poland), the Union of Slavic Native Belief Communities (Russia) and communities in Ukraine, Czechia and Serbia hold public festivals. Movements vary widely: some are strictly folkloric and ecological, others more philosophical."
-  }
- ],
- "deities": [
-  {
-   "name": "Perun",
-   "altNames": "Perkūnas (Baltic cousin)",
-   "domain": "Thunder, oaths, the warrior's order",
-   "description": "The best-attested Slavic god: Procopius' lightning-maker and the head of Vladimir's pantheon. Treaties of the Rus with Byzantium were sworn by Perun. His sacred tree is the oak."
-  },
-  {
-   "name": "Veles",
-   "altNames": "Volos",
-   "domain": "Cattle, wealth, the underworld, magic",
-   "description": "'God of cattle', also sworn by in the treaties. In reconstructed myth, Perun's adversary who steals the herds and is struck by lightning."
-  },
-  {
-   "name": "Mokosh",
-   "altNames": "Mokosz",
-   "domain": "Women, spinning, moist earth, fate",
-   "description": "The only goddess in Vladimir's pantheon, linked in folk belief to spinning, water and childbirth."
-  },
-  {
-   "name": "Dazhbog",
-   "altNames": "Dažbog",
-   "domain": "Sun, giver of wealth",
-   "description": "'Giving god'; the Igor Tale calls the Rus 'Dazhbog's grandchildren'."
-  },
-  {
-   "name": "Svarog",
-   "altNames": "Svarožič",
-   "domain": "Fire, forge, the heavens",
-   "description": "Known from a gloss in the Hypatian Chronicle as a smith-god; Svarožič was worshipped at Rethra."
-  },
-  {
-   "name": "Stribog",
-   "altNames": "",
-   "domain": "Winds",
-   "description": "In the Igor Tale the winds are 'Stribog's grandchildren'."
-  },
-  {
-   "name": "Svantevit",
-   "altNames": "Svetovit",
-   "domain": "Plenty, war, prophecy",
-   "description": "Four-faced god of Arkona whose horn was filled with mead each year to foretell the harvest."
-  },
-  {
-   "name": "Triglav",
-   "altNames": "",
-   "domain": "The three realms",
-   "description": "Three-headed god of Szczecin, said to rule sky, earth and underworld."
-  },
-  {
-   "name": "Jarilo",
-   "altNames": "Yarilo",
-   "domain": "Spring, fertility",
-   "description": "Known from folk rites in Russia and the Balkans rather than medieval sources."
-  },
-  {
-   "name": "Morana",
-   "altNames": "Marzanna, Morena",
-   "domain": "Winter, death",
-   "description": "Her straw effigy is still drowned or burned in spring in Poland, Czechia and Slovakia to drive away winter."
-  },
-  {
-   "name": "Domovoi and the spirits",
-   "altNames": "Domowik; Rusalki; Leshy; Vodyanoy",
-   "domain": "House, water, forest",
-   "description": "A rich world of spirits: the Domovoi living behind the stove, rusalki of the rivers, the Leshy of the forest."
-  }
- ],
- "rituals": [
-  {
-   "id": "slavic-dziady",
-   "title": "Dziady (Forefathers' Eve supper)",
-   "summary": "A feast for the dead, with food left on the table and doors left open for the ancestors.",
-   "basis": "historical",
-   "basisNote": "Recorded in 19th-century Belarus, Lithuania, Ukraine and Poland, and made famous by Adam Mickiewicz's drama Dziady (1823). Medieval church writers condemned similar feasts for the dead.",
-   "materials": [
-    "Traditional foods: kutia (wheat with honey and poppy seed), pancakes, kasha, eggs, vodka or kvass",
-    "A candle",
-    "A spare place at the table"
-   ],
-   "steps": [
-    "On the eve of Dziady (autumn: around 1–2 November; also observed in spring), clean the house and prepare an odd number of dishes.",
-    "Open a door or window so the ancestors may enter. Light a candle.",
-    "Before eating, the head of the family invites the forefathers by name to come and eat.",
-    "Set aside the first spoonful of each dish for the dead, or place it on the windowsill.",
-    "Eat quietly and remember the dead. Do not sweep away crumbs or clear the table at night: the food is left for the visitors.",
-    "In the morning take the leftovers to the graves, or give them to the poor or to birds."
-   ],
-   "script": "",
-   "credit": ""
-  },
-  {
-   "id": "slavic-kupala",
-   "title": "Kupala Night",
-   "summary": "Midsummer celebration of fire and water: bonfires, flower wreaths floated on rivers, and the search for the fern flower.",
-   "basis": "historical",
-   "basisNote": "Described in church condemnations from the 1500s onward (e.g. a 1505 letter of the Pskov monk Pamphilus) and widely recorded in folklore. Still celebrated across Eastern Europe.",
-   "materials": [
-    "Wildflowers and herbs (St John's wort, mugwort, fern)",
-    "A safe bonfire near water",
-    "Candles"
-   ],
-   "steps": [
-    "On the shortest night (traditionally 23–24 June), gather at a river or lake.",
-    "Weave wreaths of wildflowers and herbs. Traditionally girls wove them and boys tried to catch them downstream.",
-    "Light the bonfire at dusk. Sing and dance in a circle around it.",
-    "Jump over the fire (safely) alone or hand in hand, for purification and luck.",
-    "Set a candle in each wreath and float it on the water, making a wish.",
-    "At midnight, search the forest for the mythical fern flower that grants fortune.",
-    "Bathe in the river or wash in the morning dew, which is said to have healing power."
-   ],
-   "script": "",
-   "credit": ""
-  },
-  {
-   "id": "slavic-domovoi",
-   "title": "Honouring the Domovoi",
-   "summary": "Keeping good relations with the spirit of the house.",
-   "basis": "historical",
-   "basisNote": "Recorded in Russian, Ukrainian and Belarusian folklore of the 1800s (e.g. Afanasyev, The Poetic Views of the Slavs on Nature, 1865–69).",
-   "materials": [
-    "Bread and salt",
-    "A little milk or porridge"
-   ],
-   "steps": [
-    "The Domovoi lives near the stove or under the threshold. Keep the house orderly: he dislikes mess and quarrelling.",
-    "Leave a small piece of bread with salt, or a saucer of milk, near the stove or in a corner at night.",
-    "Speak to him respectfully as 'grandfather' (dedushka).",
-    "When moving house, invite the Domovoi to come along: carry embers from the old hearth (or a candle) and an old shoe, saying 'Grandfather, come with us to the new home.'",
-    "Thank him on special days, such as the eve of the new year."
-   ],
-   "script": "",
-   "credit": "",
-   "why": [
-    "The Domovoi was believed to dwell by the stove, the heart of the Slavic home, and to dislike disorder and quarrels.",
-    "Bread and salt are the traditional Slavic gifts of welcome and hospitality, still given to honoured guests.",
-    "Calling him 'grandfather' honours him as the ancestral spirit of the house.",
-    "Carrying embers from the old hearth was a widespread custom: the household spirit travels with the fire.",
-    "Thanking him at the turning of the year keeps the relationship alive."
-   ]
-  }
- ],
- "festivals": [
-  {
-   "id": "koliada",
-   "name": "Koliada",
-   "month": 12,
-   "day": 24,
-   "dateText": "Winter solstice to early January (often 24 Dec – 6 Jan)",
-   "description": "Midwinter festival named after the Roman Kalendae. Carolers (koliadnyky) go house to house in masks, singing for the household's prosperity and receiving treats. Many carols preserve pre-Christian imagery.",
-   "basis": "historical"
-  },
-  {
-   "id": "maslenitsa",
-   "name": "Maslenitsa (Butter Week)",
-   "month": 3,
-   "day": 1,
-   "dateText": "Week before Orthodox Lent (late February to mid-March)",
-   "description": "Farewell to winter with pancakes (bliny, round like the sun), sledding, fist-fights and the burning of a straw effigy of winter.",
-   "basis": "historical"
-  },
-  {
-   "id": "jare-swieto",
-   "name": "Spring Equinox / Drowning of Marzanna",
-   "month": 3,
-   "day": 21,
-   "dateText": "Around the spring equinox",
-   "description": "In Poland, Czechia and Slovakia a straw doll of Marzanna (winter, death) is carried out of the village and drowned or burned, and green branches are brought back.",
-   "basis": "historical"
-  },
-  {
-   "id": "kupala",
-   "name": "Kupala Night (Kupalnocka, Ivan Kupala)",
-   "month": 6,
-   "day": 23,
-   "dateText": "23–24 June (or the summer solstice)",
-   "description": "The great midsummer festival of fire and water.",
-   "basis": "historical"
-  },
-  {
-   "id": "perun-day",
-   "name": "Perun's Day",
-   "month": 7,
-   "day": 20,
-   "dateText": "20 July (Elijah's Day, Ilinden)",
-   "description": "Folk tradition associated St Elijah, who rides a fiery chariot and sends thunder, with the old thunder god. Modern Rodnovers honour Perun on this date. The link is plausible but not directly attested in pagan sources.",
-   "basis": "reconstructed"
-  },
-  {
-   "id": "dozynki",
-   "name": "Dożynki (Harvest Festival)",
-   "month": 8,
-   "day": 25,
-   "dateText": "Late August to September, at the end of harvest",
-   "description": "Harvest home: a wreath woven from the last sheaf is carried to the landowner or village, followed by a feast. The last sheaf was thought to hold the spirit of the field.",
-   "basis": "historical"
-  },
-  {
-   "id": "dziady",
-   "name": "Dziady (autumn)",
-   "month": 11,
-   "day": 1,
-   "dateText": "Around 1–2 November (also in spring)",
-   "description": "Feast of the ancestors, when the dead return to visit.",
-   "basis": "historical"
-  }
- ],
- "texts": [
-  {
-   "id": "procopius-slavs",
-   "title": "Procopius on the faith of the Slavs",
-   "kind": "wisdom",
-   "source": "Procopius, History of the Wars VII.14.23–24 (c. 550 CE)",
-   "translator": "Rendering prepared for Pagan Path from the Greek",
-   "license": "Free to use",
-   "body": "For they believe that one god, the maker of lightning, is alone lord of all things, and they sacrifice to him cattle and every kind of victim. They do not know fate, nor do they admit that it has any power over men; but whenever death is near them, through sickness or war, they promise, if they escape, to make a sacrifice to the god in return for their life; and if they escape, they sacrifice what they promised, and think that their safety was bought by that sacrifice. They also revere rivers and nymphs and certain other spirits, and sacrifice to all of them, and make their divinations in connection with these sacrifices.",
-   "note": "The earliest description of Slavic religion, by a Byzantine historian. The 'maker of lightning' is usually identified with Perun."
-  },
-  {
-   "id": "perun-prayer",
-   "title": "Prayer to Perun",
-   "kind": "prayer",
-   "source": "Modern devotional",
-   "translator": "Written for Pagan Path",
-   "license": "Free to use",
-   "body": "Perun, lord of thunder, keeper of the oak,\nyou who strike down what is crooked and false:\nkeep my word true and my arm strong.\nWash the land with your rain,\nguard my kin and my home,\nand let me never break an oath sworn in your name.\nGlory to Perun!",
-   "note": "No authentic Slavic prayers survive. This modern prayer draws on the attested roles of Perun: thunder, the oak, and oaths (the Rus-Byzantine treaties of 911, 945 and 971 were sworn by Perun)."
-  },
-  {
-   "id": "mokosh-prayer",
-   "title": "Prayer to Mother Earth and Mokosh",
-   "kind": "prayer",
-   "source": "Modern devotional, after Russian folk reverence for 'Mother Moist Earth' (Mat Syra Zemlya)",
-   "translator": "Written for Pagan Path",
-   "license": "Free to use",
-   "body": "Mother Moist Earth, who bears us and receives us,\nforgive me for walking on you, for wounding you with plough and spade.\nMokosh, spinner of the thread,\ngive health to the women of my house,\nfruit to the field and water to the well.\nI bow to you.",
-   "note": "Russian peasants recorded in the 1800s confessed to the earth and asked her forgiveness; some swore oaths holding a clod of earth to their heads."
-  },
-  {
-   "id": "svantevit-arkona",
-   "title": "The horn of Svantevit",
-   "kind": "wisdom",
-   "source": "Saxo Grammaticus, Gesta Danorum XIV.39 (c. 1200)",
-   "translator": "Summary prepared for Pagan Path",
-   "license": "Free to use",
-   "body": "Once a year, after the harvest, the people of Rügen gathered before the temple at Arkona. The priest, who alone could enter the sanctuary and held his breath inside so as not to defile it, took the horn from the right hand of the god's statue. If the mead had fallen since the year before, he foretold a poor harvest and told the people to save grain; if it was still full, a good year. He poured the old mead at the god's feet, refilled the horn and drank it to Svantevit, asking for wealth and victory for himself and his country. Then a great honey cake almost as tall as a man was set between the priest and the people, and he asked whether they could see him. If they said they could, he wished that next year they would not, meaning a larger cake and a richer harvest.",
-   "note": "A Danish Christian eyewitness account of a temple festival shortly before the temple was destroyed in 1168. A rare detailed record of West Slavic ritual."
-  }
- ],
- "sources": [
-  "Procopius, History of the Wars VII.14",
-  "The Russian Primary Chronicle (Povest' vremennykh let), c. 1113",
-  "Helmold of Bosau, Chronica Slavorum (c. 1170)",
-  "Saxo Grammaticus, Gesta Danorum XIV",
-  "Thietmar of Merseburg, Chronicon VI.23–25",
-  "Alexander Afanasyev, The Poetic Views of the Slavs on Nature (1865–1869)",
-  "Mike Dixon-Kennedy, Encyclopedia of Russian and Slavic Myth and Legend (1998), for further reading"
- ]
+  "id": "slavic",
+  "name": "Slavic",
+  "subtitle": "Rodnovery · Slavic Native Faith",
+  "region": "Eastern Europe: Poland, Russia, Ukraine, Belarus, Czechia, Slovakia, the Balkans and the Baltic Slavs",
+  "accent": "#EE6046",
+  "summary": "The religion of the early Slavic peoples: reverence for a thunder god and other high powers, for the earth as mother, for household and nature spirits, and above all for the ancestors, kept alive in seasonal folk customs that survived long after conversion.",
+  "evidence": "Of the five traditions, Slavic religion has the thinnest written record. No hymns or prayers survive from pagan times. We depend on short notices by outsiders: Procopius (6th c.), the Russian Primary Chronicle (c. 1113), Thietmar of Merseburg, Helmold's Chronicle of the Slavs (c. 1170) and Saxo Grammaticus' account of the temple of Svantevit at Arkona (1168); on archaeology such as the Zbruch idol; and on rich 19th-century folklore. Much of what is presented today as 'Slavic mythology' (for example a fixed pantheon or the Book of Veles) is modern reconstruction or invention, so this app flags evidence carefully.",
+  "history": [
+    {
+      "title": "Early Slavs",
+      "body": "Slavic peoples appear in history in the 500s CE. The Byzantine historian Procopius wrote that they believed one god, the maker of lightning, to be lord of all, and sacrificed cattle to him; they also honoured rivers and nymphs. Worship was mostly outdoors, in groves and on hills."
+    },
+    {
+      "title": "Vladimir's pantheon",
+      "body": "The Primary Chronicle records that in 980 Prince Vladimir of Kyiv set up idols on a hill: Perun of wood with a silver head and golden moustache, Khors, Dazhbog, Stribog, Simargl and Mokosh. Eight years later he converted to Christianity and had Perun's idol thrown into the Dnieper."
+    },
+    {
+      "title": "The Baltic Slavs",
+      "body": "The West Slavs on the southern Baltic kept large temples until the 1100s: Svantevit at Arkona on Rügen, with a four-headed statue holding a horn of mead; Triglav at Szczecin; Radegast at Rethra. Danish and German crusades destroyed them; Arkona fell in 1168."
+    },
+    {
+      "title": "Dual faith",
+      "body": "After conversion, much older practice survived in village life: the Koliada carols at midwinter, Kupala fires at midsummer, Dziady feasts for the dead, house-spirits such as the Domovoi, and harvest customs. Russian scholars call this 'dvoeverie', dual faith."
+    },
+    {
+      "title": "Revival",
+      "body": "Rodnovery ('native faith') emerged in the 20th century, particularly after 1989. Groups such as the Rodzimy Kościół Polski (Poland), the Union of Slavic Native Belief Communities (Russia) and communities in Ukraine, Czechia and Serbia hold public festivals. Movements vary widely: some are strictly folkloric and ecological, others more philosophical."
+    },
+    {
+      "title": "The kolovrat symbol",
+      "body": "The eight-armed wheel used as the Slavic symbol in this app is the kolovrat, 'turning wheel'. Rotating sun and wheel signs are common in Slavic folk embroidery and carving, but the eight-armed kolovrat in this exact form is a 20th-century design, popularised by the modern Rodnover movement. It stands for the turning sun and the renewal of the year. Like other ancestral symbols it has sometimes been misused by hate groups; Pagan Path uses it only in its solar sense and rejects any hateful use."
+    }
+  ],
+  "deities": [
+    {
+      "name": "Perun",
+      "altNames": "Perkūnas (Baltic cousin)",
+      "domain": "Thunder, oaths, the warrior's order",
+      "description": "The best-attested Slavic god: Procopius' lightning-maker and the head of Vladimir's pantheon. Treaties of the Rus with Byzantium were sworn by Perun. His sacred tree is the oak."
+    },
+    {
+      "name": "Veles",
+      "altNames": "Volos",
+      "domain": "Cattle, wealth, the underworld, magic",
+      "description": "'God of cattle', also sworn by in the treaties. In reconstructed myth, Perun's adversary who steals the herds and is struck by lightning."
+    },
+    {
+      "name": "Mokosh",
+      "altNames": "Mokosz",
+      "domain": "Women, spinning, moist earth, fate",
+      "description": "The only goddess in Vladimir's pantheon, linked in folk belief to spinning, water and childbirth."
+    },
+    {
+      "name": "Dazhbog",
+      "altNames": "Dažbog",
+      "domain": "Sun, giver of wealth",
+      "description": "'Giving god'; the Igor Tale calls the Rus 'Dazhbog's grandchildren'."
+    },
+    {
+      "name": "Svarog",
+      "altNames": "Svarožič",
+      "domain": "Fire, forge, the heavens",
+      "description": "Known from a gloss in the Hypatian Chronicle as a smith-god; Svarožič was worshipped at Rethra."
+    },
+    {
+      "name": "Stribog",
+      "altNames": "",
+      "domain": "Winds",
+      "description": "In the Igor Tale the winds are 'Stribog's grandchildren'."
+    },
+    {
+      "name": "Svantevit",
+      "altNames": "Svetovit",
+      "domain": "Plenty, war, prophecy",
+      "description": "Four-faced god of Arkona whose horn was filled with mead each year to foretell the harvest."
+    },
+    {
+      "name": "Triglav",
+      "altNames": "",
+      "domain": "The three realms",
+      "description": "Three-headed god of Szczecin, said to rule sky, earth and underworld."
+    },
+    {
+      "name": "Jarilo",
+      "altNames": "Yarilo",
+      "domain": "Spring, fertility",
+      "description": "Known from folk rites in Russia and the Balkans rather than medieval sources."
+    },
+    {
+      "name": "Morana",
+      "altNames": "Marzanna, Morena",
+      "domain": "Winter, death",
+      "description": "Her straw effigy is still drowned or burned in spring in Poland, Czechia and Slovakia to drive away winter."
+    },
+    {
+      "name": "Domovoi and the spirits",
+      "altNames": "Domowik; Rusalki; Leshy; Vodyanoy",
+      "domain": "House, water, forest",
+      "description": "A rich world of spirits: the Domovoi living behind the stove, rusalki of the rivers, the Leshy of the forest."
+    }
+  ],
+  "rituals": [
+    {
+      "id": "slavic-dziady",
+      "title": "Dziady (Forefathers' Eve supper)",
+      "summary": "A feast for the dead, with food left on the table and doors left open for the ancestors.",
+      "basis": "historical",
+      "basisNote": "Recorded in 19th-century Belarus, Lithuania, Ukraine and Poland, and made famous by Adam Mickiewicz's drama Dziady (1823). Medieval church writers condemned similar feasts for the dead.",
+      "materials": [
+        "Traditional foods: kutia (wheat with honey and poppy seed), pancakes, kasha, eggs, vodka or kvass",
+        "A candle",
+        "A spare place at the table"
+      ],
+      "steps": [
+        "On the eve of Dziady (autumn: around 1–2 November; also observed in spring), clean the house and prepare an odd number of dishes.",
+        "Open a door or window so the ancestors may enter. Light a candle.",
+        "Before eating, the head of the family invites the forefathers by name to come and eat.",
+        "Set aside the first spoonful of each dish for the dead, or place it on the windowsill.",
+        "Eat quietly and remember the dead. Do not sweep away crumbs or clear the table at night: the food is left for the visitors.",
+        "In the morning take the leftovers to the graves, or give them to the poor or to birds."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "slavic-kupala",
+      "title": "Kupala Night",
+      "summary": "Midsummer celebration of fire and water: bonfires, flower wreaths floated on rivers, and the search for the fern flower.",
+      "basis": "historical",
+      "basisNote": "Described in church condemnations from the 1500s onward (e.g. a 1505 letter of the Pskov monk Pamphilus) and widely recorded in folklore. Still celebrated across Eastern Europe.",
+      "materials": [
+        "Wildflowers and herbs (St John's wort, mugwort, fern)",
+        "A safe bonfire near water",
+        "Candles"
+      ],
+      "steps": [
+        "On the shortest night (traditionally 23–24 June), gather at a river or lake.",
+        "Weave wreaths of wildflowers and herbs. Traditionally girls wove them and boys tried to catch them downstream.",
+        "Light the bonfire at dusk. Sing and dance in a circle around it.",
+        "Jump over the fire (safely) alone or hand in hand, for purification and luck.",
+        "Set a candle in each wreath and float it on the water, making a wish.",
+        "At midnight, search the forest for the mythical fern flower that grants fortune.",
+        "Bathe in the river or wash in the morning dew, which is said to have healing power."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "slavic-domovoi",
+      "title": "Honouring the Domovoi",
+      "summary": "Keeping good relations with the spirit of the house.",
+      "basis": "historical",
+      "basisNote": "Recorded in Russian, Ukrainian and Belarusian folklore of the 1800s (e.g. Afanasyev, The Poetic Views of the Slavs on Nature, 1865–69).",
+      "materials": [
+        "Bread and salt",
+        "A little milk or porridge"
+      ],
+      "steps": [
+        "The Domovoi lives near the stove or under the threshold. Keep the house orderly: he dislikes mess and quarrelling.",
+        "Leave a small piece of bread with salt, or a saucer of milk, near the stove or in a corner at night.",
+        "Speak to him respectfully as 'grandfather' (dedushka).",
+        "When moving house, invite the Domovoi to come along: carry embers from the old hearth (or a candle) and an old shoe, saying 'Grandfather, come with us to the new home.'",
+        "Thank him on special days, such as the eve of the new year."
+      ],
+      "script": "",
+      "credit": "",
+      "why": [
+        "The Domovoi was believed to dwell by the stove, the heart of the Slavic home, and to dislike disorder and quarrels.",
+        "Bread and salt are the traditional Slavic gifts of welcome and hospitality, still given to honoured guests.",
+        "Calling him 'grandfather' honours him as the ancestral spirit of the house.",
+        "Carrying embers from the old hearth was a widespread custom: the household spirit travels with the fire.",
+        "Thanking him at the turning of the year keeps the relationship alive."
+      ]
+    }
+  ],
+  "festivals": [
+    {
+      "id": "koliada",
+      "name": "Koliada",
+      "month": 12,
+      "day": 24,
+      "dateText": "Winter solstice to early January (often 24 Dec – 6 Jan)",
+      "description": "Midwinter festival named after the Roman Kalendae. Carolers (koliadnyky) go house to house in masks, singing for the household's prosperity and receiving treats. Many carols preserve pre-Christian imagery.",
+      "basis": "historical"
+    },
+    {
+      "id": "maslenitsa",
+      "name": "Maslenitsa (Butter Week)",
+      "month": 3,
+      "day": 1,
+      "dateText": "Week before Orthodox Lent (late February to mid-March)",
+      "description": "Farewell to winter with pancakes (bliny, round like the sun), sledding, fist-fights and the burning of a straw effigy of winter.",
+      "basis": "historical"
+    },
+    {
+      "id": "jare-swieto",
+      "name": "Spring Equinox / Drowning of Marzanna",
+      "month": 3,
+      "day": 21,
+      "dateText": "Around the spring equinox",
+      "description": "In Poland, Czechia and Slovakia a straw doll of Marzanna (winter, death) is carried out of the village and drowned or burned, and green branches are brought back.",
+      "basis": "historical"
+    },
+    {
+      "id": "kupala",
+      "name": "Kupala Night (Kupalnocka, Ivan Kupala)",
+      "month": 6,
+      "day": 23,
+      "dateText": "23–24 June (or the summer solstice)",
+      "description": "The great midsummer festival of fire and water.",
+      "basis": "historical"
+    },
+    {
+      "id": "perun-day",
+      "name": "Perun's Day",
+      "month": 7,
+      "day": 20,
+      "dateText": "20 July (Elijah's Day, Ilinden)",
+      "description": "Folk tradition associated St Elijah, who rides a fiery chariot and sends thunder, with the old thunder god. Modern Rodnovers honour Perun on this date. The link is plausible but not directly attested in pagan sources.",
+      "basis": "reconstructed"
+    },
+    {
+      "id": "dozynki",
+      "name": "Dożynki (Harvest Festival)",
+      "month": 8,
+      "day": 25,
+      "dateText": "Late August to September, at the end of harvest",
+      "description": "Harvest home: a wreath woven from the last sheaf is carried to the landowner or village, followed by a feast. The last sheaf was thought to hold the spirit of the field.",
+      "basis": "historical"
+    },
+    {
+      "id": "dziady",
+      "name": "Dziady (autumn)",
+      "month": 11,
+      "day": 1,
+      "dateText": "Around 1–2 November (also in spring)",
+      "description": "Feast of the ancestors, when the dead return to visit.",
+      "basis": "historical"
+    }
+  ],
+  "texts": [
+    {
+      "id": "procopius-slavs",
+      "title": "Procopius on the faith of the Slavs",
+      "kind": "wisdom",
+      "source": "Procopius, History of the Wars VII.14.23–24 (c. 550 CE)",
+      "translator": "Rendering prepared for Pagan Path from the Greek",
+      "license": "Free to use",
+      "body": "For they believe that one god, the maker of lightning, is alone lord of all things, and they sacrifice to him cattle and every kind of victim. They do not know fate, nor do they admit that it has any power over men; but whenever death is near them, through sickness or war, they promise, if they escape, to make a sacrifice to the god in return for their life; and if they escape, they sacrifice what they promised, and think that their safety was bought by that sacrifice. They also revere rivers and nymphs and certain other spirits, and sacrifice to all of them, and make their divinations in connection with these sacrifices.",
+      "note": "The earliest description of Slavic religion, by a Byzantine historian. The 'maker of lightning' is usually identified with Perun."
+    },
+    {
+      "id": "perun-prayer",
+      "title": "Prayer to Perun",
+      "kind": "prayer",
+      "source": "Modern devotional",
+      "translator": "Written for Pagan Path",
+      "license": "Free to use",
+      "body": "Perun, lord of thunder, keeper of the oak,\nyou who strike down what is crooked and false:\nkeep my word true and my arm strong.\nWash the land with your rain,\nguard my kin and my home,\nand let me never break an oath sworn in your name.\nGlory to Perun!",
+      "note": "No authentic Slavic prayers survive. This modern prayer draws on the attested roles of Perun: thunder, the oak, and oaths (the Rus-Byzantine treaties of 911, 945 and 971 were sworn by Perun)."
+    },
+    {
+      "id": "mokosh-prayer",
+      "title": "Prayer to Mother Earth and Mokosh",
+      "kind": "prayer",
+      "source": "Modern devotional, after Russian folk reverence for 'Mother Moist Earth' (Mat Syra Zemlya)",
+      "translator": "Written for Pagan Path",
+      "license": "Free to use",
+      "body": "Mother Moist Earth, who bears us and receives us,\nforgive me for walking on you, for wounding you with plough and spade.\nMokosh, spinner of the thread,\ngive health to the women of my house,\nfruit to the field and water to the well.\nI bow to you.",
+      "note": "Russian peasants recorded in the 1800s confessed to the earth and asked her forgiveness; some swore oaths holding a clod of earth to their heads."
+    },
+    {
+      "id": "svantevit-arkona",
+      "title": "The horn of Svantevit",
+      "kind": "wisdom",
+      "source": "Saxo Grammaticus, Gesta Danorum XIV.39 (c. 1200)",
+      "translator": "Summary prepared for Pagan Path",
+      "license": "Free to use",
+      "body": "Once a year, after the harvest, the people of Rügen gathered before the temple at Arkona. The priest, who alone could enter the sanctuary and held his breath inside so as not to defile it, took the horn from the right hand of the god's statue. If the mead had fallen since the year before, he foretold a poor harvest and told the people to save grain; if it was still full, a good year. He poured the old mead at the god's feet, refilled the horn and drank it to Svantevit, asking for wealth and victory for himself and his country. Then a great honey cake almost as tall as a man was set between the priest and the people, and he asked whether they could see him. If they said they could, he wished that next year they would not, meaning a larger cake and a richer harvest.",
+      "note": "A Danish Christian eyewitness account of a temple festival shortly before the temple was destroyed in 1168. A rare detailed record of West Slavic ritual."
+    }
+  ],
+  "sources": [
+    "Procopius, History of the Wars VII.14",
+    "The Russian Primary Chronicle (Povest' vremennykh let), c. 1113",
+    "Helmold of Bosau, Chronica Slavorum (c. 1170)",
+    "Saxo Grammaticus, Gesta Danorum XIV",
+    "Thietmar of Merseburg, Chronicon VI.23–25",
+    "Alexander Afanasyev, The Poetic Views of the Slavs on Nature (1865–1869)",
+    "Mike Dixon-Kennedy, Encyclopedia of Russian and Slavic Myth and Legend (1998), for further reading"
+  ]
 }

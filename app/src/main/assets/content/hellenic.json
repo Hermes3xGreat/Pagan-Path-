@@ -1,377 +1,385 @@
 {
- "id": "hellenic",
- "name": "Hellenic",
- "subtitle": "Hellenismos · Greek Polytheism · Platonic tradition",
- "region": "Greece, the Aegean, Asia Minor, Magna Graecia and the Greek colonies",
- "accent": "#4F7FC4",
- "summary": "The religion of the ancient Greeks: worship of the Olympian gods, the earth powers, heroes and household spirits through prayer, libation, sacrifice and festival, and a philosophical tradition (Pythagorean, Platonic, Stoic) that sought likeness to the divine through virtue and understanding.",
- "evidence": "Greek religion is the best documented of the five traditions: we have hymns (Homeric, Orphic, Callimachus), ritual calendars carved in stone, the works of Hesiod and the tragedians, Pausanias' description of sanctuaries, inscriptions, temple remains and vase paintings. Even so, Greek religion varied from city to city and had no single scripture or creed. Modern Hellenic polytheism (Hellenismos, recognised in Greece since 2017 as YSEE's religion) reconstructs household and civic practice from these sources; philosophical groups draw on Pythagorean and Platonic writings.",
- "history": [
-  {
-   "title": "Bronze Age roots",
-   "body": "Linear B tablets from Mycenaean palaces (c. 1400–1200 BCE) already name Zeus, Hera, Poseidon, Hermes, Athena (as 'Potnia of Athana') and Dionysus, with offerings of oil, honey and livestock. Minoan Crete contributed peak sanctuaries, sacred caves and goddess figures."
-  },
-  {
-   "title": "The Archaic and Classical polis",
-   "body": "From c. 800 BCE religion was woven into city life. Each polis had patron deities, temples, and a calendar of festivals; panhellenic sanctuaries at Olympia, Delphi, Delos and Eleusis drew pilgrims from the whole Greek world. Homer and Hesiod gave the gods their familiar forms. Mystery cults (Eleusis, the Orphics, the Kabeiroi) promised initiates a better lot after death."
-  },
-  {
-   "title": "Philosophy and the gods",
-   "body": "Pythagoras (6th c. BCE) founded a community devoted to purification, number and the immortality of the soul. Socrates was executed in 399 BCE on a charge of impiety while insisting he obeyed the god. Plato taught that the good life is 'likeness to god as far as possible' (Theaetetus 176b). Stoics and later Neoplatonists such as Plotinus, Porphyry, Iamblichus and Proclus developed a theology uniting philosophy and ritual (theurgy)."
-  },
-  {
-   "title": "Late antiquity",
-   "body": "Under Rome, Greek religion flourished and spread. The emperor Julian (361–363) tried to restore it. Theodosius' decrees (391–392) banned sacrifice and closed temples; the Olympic games ended c. 393 and the Platonic Academy in Athens closed after 529. Some rural cults survived for centuries."
-  },
-  {
-   "title": "Revival",
-   "body": "Renaissance Platonists such as Gemistos Plethon (d. 1452) and Marsilio Ficino revived interest in the gods and philosophy. Modern Hellenic groups include YSEE (Greece, 1997), Hellenion (USA, 2001) and the Supreme Council of Ethnikoi Hellenes. Platonic and Pythagorean communities today practise rites drawn from the Golden Verses and Platonic dialogues."
-  }
- ],
- "deities": [
-  {
-   "name": "Zeus",
-   "altNames": "Jupiter (Roman)",
-   "domain": "Sky, kingship, justice, hospitality",
-   "description": "Father of gods and men, upholder of oaths and of guests (Zeus Xenios). In Platonic thought the demiurgic king of the cosmos."
-  },
-  {
-   "name": "Hera",
-   "altNames": "Juno",
-   "domain": "Marriage, women, sovereignty",
-   "description": "Queen of the gods, worshipped at great temples at Argos and Samos."
-  },
-  {
-   "name": "Athena",
-   "altNames": "Minerva",
-   "domain": "Wisdom, crafts, defence of the city",
-   "description": "Born from the head of Zeus, patron of Athens, giver of the olive."
-  },
-  {
-   "name": "Apollo",
-   "altNames": "Phoebus",
-   "domain": "Prophecy, music, healing, purification",
-   "description": "God of Delphi and Delos, leader of the Muses, the purifier. Pythagoras was said to be his son or his incarnation."
-  },
-  {
-   "name": "Artemis",
-   "altNames": "Diana",
-   "domain": "Wild places, the hunt, childbirth, the young",
-   "description": "Twin of Apollo, maiden huntress and protector of girls and mothers."
-  },
-  {
-   "name": "Demeter and Persephone",
-   "altNames": "Ceres and Proserpina; 'the Two Goddesses'",
-   "domain": "Grain, agriculture, the mysteries of death and rebirth",
-   "description": "Mother and daughter at the heart of the Eleusinian Mysteries, the most revered rite of the ancient world."
-  },
-  {
-   "name": "Dionysus",
-   "altNames": "Bacchus",
-   "domain": "Wine, ecstasy, theatre, rebirth",
-   "description": "The twice-born god of the vine and the mask, central to Orphic theology."
-  },
-  {
-   "name": "Hermes",
-   "altNames": "Mercury",
-   "domain": "Travel, speech, trade, guide of souls",
-   "description": "Messenger of the gods, who leads souls to the underworld."
-  },
-  {
-   "name": "Hestia",
-   "altNames": "Vesta",
-   "domain": "The hearth",
-   "description": "Eldest of the Olympians, honoured first and last at every sacrifice and meal."
-  },
-  {
-   "name": "Poseidon",
-   "altNames": "Neptune",
-   "domain": "Sea, earthquakes, horses",
-   "description": "Earth-shaker and lord of the sea."
-  },
-  {
-   "name": "Aphrodite",
-   "altNames": "Venus",
-   "domain": "Love, beauty, concord",
-   "description": "Born from the sea foam; in Plato's Symposium there are two, the Heavenly and the Common."
-  },
-  {
-   "name": "Hephaestus",
-   "altNames": "Vulcan",
-   "domain": "Fire, forge, craft",
-   "description": "Smith of the gods who, with Athena, taught humanity the crafts."
-  },
-  {
-   "name": "Hekate",
-   "altNames": "",
-   "domain": "Crossroads, magic, the moon, thresholds",
-   "description": "Honoured by Hesiod above all, later goddess of crossroads to whom suppers were left at the dark moon."
-  },
-  {
-   "name": "Gaia",
-   "altNames": "Ge, Mother Earth",
-   "domain": "The earth",
-   "description": "Eldest of beings, mother of all, honoured with the Homeric Hymn 30."
-  }
- ],
- "rituals": [
-  {
-   "id": "hellenic-household",
-   "title": "Household offering (with khernips)",
-   "summary": "The basic Greek act of worship: purify, scatter barley, pray, and pour a libation.",
-   "basis": "historical",
-   "basisNote": "The sequence of hand-washing, barley, prayer with raised hands, and libation is described in Homer (Iliad I.449–474; Odyssey III) and depicted on countless vases. Modern Hellenists reconstruct household practice from these.",
-   "materials": [
-    "Bowl of clean water",
-    "A match or small torch to make khernips (lustral water)",
-    "Barley grains (or other whole grain)",
-    "Wine, olive oil, milk or honey for libation",
-    "Libation bowl (phiale) or a dish to pour into",
-    "Optional: incense, a candle for Hestia"
-   ],
-   "steps": [
-    "Light a flame and plunge it into the water while saying 'Be pure' (or the Greek 'Hagnos'). This is khernips.",
-    "Wash your hands and sprinkle a little of the water on your face and the altar.",
-    "Scatter a few barley grains on the altar or the ground (the barley-toss, oulochytai).",
-    "Honour Hestia first: light a candle or pour a small libation and say, 'Hestia, first and last, I honour you.'",
-    "Raise your hands, palms up for the heavenly gods (or down toward the earth for chthonic powers), and speak a prayer: invocation (name and epithets), argument (what you have given, or why the god should hear), and request.",
-    "Recite a hymn, such as one of the Homeric Hymns in this app.",
-    "Pour the libation into the bowl. Afterwards pour it outside on the earth.",
-    "Close by honouring Hestia again, so that she is 'first and last'."
-   ],
-   "script": "",
-   "credit": "",
-   "why": [
-    "Greeks never approached the gods unwashed: fire and water together purify, and the flame sanctifies the water.",
-    "Washing removes miasma, ritual pollution from everyday life, so that the offering can be received.",
-    "Barley-tossing opened Greek sacrifices in Homer; the grain is the first, simplest gift and marks the start of the rite.",
-    "Hestia, the hearth, received the first and last offering at every Greek rite (Homeric Hymn 29).",
-    "Greek prayer had three parts: calling the god by name and epithet, recalling the bond (what you have given or why they should hear), and the request.",
-    "Hymns delight the gods; giving them a song is itself an offering.",
-    "Libation shares a drink with the gods, as one shares wine with an honoured guest.",
-    "Returning to Hestia closes the rite as it began: 'first and last'."
-   ]
-  },
-  {
-   "id": "hellenic-noumenia",
-   "title": "Noumenia and Deipnon (monthly)",
-   "summary": "Two small monthly rites: Hekate's supper at the dark moon to clear the house, and the Noumenia at the first crescent to bless the new month.",
-   "basis": "historical",
-   "basisNote": "The Athenian month began with the Noumenia, 'the holiest of days' (Plutarch). Hekate's suppers left at crossroads at the month's end are mentioned by Aristophanes (Wealth 594–597).",
-   "materials": [
-    "For the Deipnon: a small meal (bread, eggs, garlic, cake) and a candle",
-    "For the Noumenia: incense, a little honey cake or fruit, a libation"
-   ],
-   "steps": [
-    "Deipnon (last day of the lunar month, dark moon): sweep and tidy the house, gather the sweepings and household refuse.",
-    "Take a small meal to a crossroads or to the front of your house, offer it to Hekate, and walk away without looking back.",
-    "Wash and do not undertake anything new that evening.",
-    "Noumenia (first evening the crescent is visible): renew the household shrine, light incense and offer to the household gods: Hestia, Zeus Ktesios, Apollo Agyieus and the others you honour.",
-    "Ask their blessing for the month ahead.",
-    "The second day (Agathos Daimon) is often marked with a libation of unmixed wine to the Good Spirit."
-   ],
-   "script": "",
-   "credit": ""
-  },
-  {
-   "id": "rite-of-honors",
-   "title": "The Rite of Honors according to the Law",
-   "summary": "A modern Platonist liturgy following the order of honours in the Pythagorean Golden Verses: the Father of all, the immortal gods, heroes and daimons, the wise, ancestral gods, parents and the dead.",
-   "basis": "modern",
-   "basisNote": "A modern rite by Eric Claussen (2026). Its order follows the opening of the Pythagorean Golden Verses ('First honour the immortal gods as established by law, and respect the oath; then the glorious heroes...') and Hierocles' commentary. It uses Latin names for the twelve gods (the Dii Consentes listed by Ennius). Text included with credit for private use; the author must be consulted before public distribution.",
-   "materials": [
-    "Water for washing",
-    "Incense and/or grain for the offering",
-    "Candles",
-    "The day's reading (a Pythagorean verse or saying)"
-   ],
-   "steps": [],
-   "script": "## Before You Begin\n[Set out water for washing, incense and/or grain for the offering, and the day's reading. The day's reading should be simple, like a Pythagorean verse or sentence. Come to the ritual clean and in the clothes for the day: be presentable before the gods. Do not wear shoes; Pythagoras advises to worship \"unshod\". You may bring your hands together or keep them open and facing upwards while speaking. Speak the lines at an unhurried pace. After purification, Vesta may be invoked as candles are lit; this is a traditional Indo-European opening but not strictly required by the Platonic tradition. The order of the sections never changes.]\n[How to follow along: OFFICIANT lines are spoken by the officiant. ALL lines are spoken by everyone in response. Bracketed lines are directions and are not spoken. N. marks the place where a name is spoken.]\n## 1. Purification\n[Water is set at the entrance or beside the altar. All stand.]\nOFFICIANT: For the good, to honor the gods is the noblest and best of all things. For the impure, it is in vain. Let us purify ourselves before we honor the gods.\n[Water is poured over the hands of the officiant, then of each person present.]\nOFFICIANT: Where have I transgressed? What have I done? What duty have I left undone?\n[A brief silence.]\nOFFICIANT: Rebuke yourselves for what was mean, and rejoice in what was good.\nALL: May my soul be made pure, so that my honor may be received.\n## 2. Call to Reverent Silence\nOFFICIANT: Let no ill-omened word be spoken before the gods. I will speak with reverence. Prayers are requests made of the gods. Let me ask for nothing but what is good, and let my life agree with my prayers.\n[Light candles.]\nOFFICIANT: (Mother Vesta, please attend to this rite.)\n## 3. Honor to God, the Father\n[The officiant faces the altar. No offering is made.]\nOFFICIANT: Let us honor first the Father of all, the God of gods. He holds the beginning, the middle, and the end of all that is. He proceeds straight along his course according to nature, and Justice follows him. He is good, and in the good no envy ever arises. Therefore he willed that all things should be as like himself as they could be.\nALL: He is the measure of all things. Let us become like him, as far as we are able.\n[Silence is kept. Nothing is offered.]\nOFFICIANT: Father of all, you give nothing but good. Make our souls like you in wisdom and justice, and make our minds a fit dwelling for your light.\nALL: So be it.\n## 4. Honors to the Immortal Gods\nOFFICIANT: Next let us honor the immortal gods, whom the Father brought forth first and set in their ranks by his law.\nALL: Honor to the immortal gods, as established by law.\nOFFICIANT: Jupiter, king of the heavens, guardian of oaths and of justice.\nALL: We honor you.\nOFFICIANT: Juno, queen of heaven, guardian of marriage and the household.\nALL: We honor you.\nOFFICIANT: Minerva, giver of wisdom and the crafts, defender of the city.\nALL: We honor you.\nOFFICIANT: Vesta, keeper of the hearth of city and home.\nALL: We honor you.\nOFFICIANT: Apollo, lord of light and music, purifier of souls.\nALL: We honor you.\nOFFICIANT: Diana, guardian of the wild places, of the young, and of mothers in childbirth.\nALL: We honor you.\nOFFICIANT: Mars, guardian of our fields and defender of our people.\nALL: We honor you.\nOFFICIANT: Venus, giver of love and of concord.\nALL: We honor you.\nOFFICIANT: Mercury, messenger of the gods, patron of speech and honest trade.\nALL: We honor you.\nOFFICIANT: Neptune, ruler of the seas and waters.\nALL: We honor you.\nOFFICIANT: Vulcan, lord of fire and the forge.\nALL: We honor you.\nOFFICIANT: Ceres, giver of grain, of the fruits of the earth, and of ordered life.\nALL: We honor you.\n[Where the patron of this community is one of the gods:]\nOFFICIANT: N., who keeps this community, guard our common life and keep us in concord.\nALL: We honor you.\n[Make the offering: incense or grain with the right hand.]\nOFFICIANT: Immortal gods, you look always to the Father and never forget his goodness. Grant that we may follow you as you follow him. Give us what is good, whether or not we ask for it, and keep evil from us, even if we ask for it.\nALL: So be it.\n## 5. The Oath\nOFFICIANT: Honor first the immortal gods, as established by law, and respect the oath. Let us recall what we have affirmed.\nALL: I affirm that God, the One and the Good, is eternal and ineffable, the source of truth, beauty, and goodness, from whom mind, soul, and the order of the cosmos proceed.\nALL: I affirm that the immortal gods, deriving their being from God and sharing in His goodness, are wholly good and provident, governing the cosmos with wisdom and justice.\nALL: I affirm that reality is ordered and sustained by divine law.\nALL: I affirm that the human soul, akin to the divine, is immortal and capable of purification and ascent toward harmony with God and the gods.\nALL: I affirm that through virtue, right worship, and philosophical understanding, the soul may be restored to its proper order and share in the divine life.\nALL: May my life keep faith with what I have affirmed.\nOFFICIANT: An oath is kept by the life that follows it.\nALL: May our lives keep faith with what we have affirmed.\n## 6. Honors to the Angels, Daimons, and Heroes\n[Where the patron of this community is a hero or child of the gods:]\nOFFICIANT: N., guardian of this community, who stands with the heroes nearest to us: guard our common life and keep us in concord.\nALL: We revere you.\nOFFICIANT: Next let us revere the angels, the good daimons, and the glorious heroes, who stand between the immortal gods and us and join the last to the first.\nALL: Honor to them, each according to their rank.\nOFFICIANT: Angels, who bring to light the paths of happiness.\nALL: We revere you.\nOFFICIANT: Good daimons, knowing in the divine laws.\nALL: We revere you.\nOFFICIANT: Glorious heroes, lovers of the Father, who raise us from our life on earth to citizenship with the divine.\nALL: We revere you.\n[The lesser offering is made, such as a single measure of incense.]\nOFFICIANT: You look always to the Father and are lit by his goodness. Lead us upward, as far as we are able, and teach us his laws.\nALL: So be it.\nOFFICIANT: Let each now honor the daimon given to their own soul, the guardian of their life and the fulfiller of their choices.\n[Silence is kept. Each prays in private, or all say quietly:]\nALL: Guardians of our lives, help us to choose well, and to keep what we have chosen.\n## 7. The Lawful Offering to the Wise\n[No material offering is made.]\nOFFICIANT: Next let us revere the wise, who lived on earth and became like the gods, and who left us the path they walked as an inheritance. Honor to them as established by law.\nOFFICIANT: Orpheus, first singer of the gods, who taught that God holds the beginning, the middle, and the end of all things.\nALL: We will keep your teaching.\nOFFICIANT: Pythagoras, who gave our soul the tetractys and taught the life that leads to likeness with God.\nALL: We will keep your teaching.\nOFFICIANT: Socrates, who examined himself and others, and obeyed the god even unto death.\nALL: We will keep your teaching.\nOFFICIANT: Plato, who set down in writing the laws of the good life and the knowledge of the gods.\nALL: We will keep your teaching.\n[On days when another of the wise is commemorated:]\nOFFICIANT: And today we remember N., [epithet].\nALL: We will keep your teaching.\n[The reading is given, followed by the homily.]\nOFFICIANT: This is the lawful offering: to obey their precepts and walk the path they walked.\nALL: What we have heard, we will do. The path they walked, we will walk.\n## 8. Ancestral Gods, Parents, and the Dead\n[The gods of our households]\nOFFICIANT: Next let us honor the gods of our fathers, worshipped according to law, the gods of each of our households.\nALL: Guard our homes, our children, and our elders. We honor you.\n[The lesser offering is made.]\n[Parents and elders]\nOFFICIANT: Honor your parents also, and your nearest kin.\nOFFICIANT: We owe them the first and oldest of debts. We will repay it with our goods, our bodies, and our souls.\n[The eldest present stand. The younger stand or bow toward them.]\nOFFICIANT: May the gods give you what is good, and make you like them in wisdom and justice.\nALL: So be it.\n[If no elders are present, the officiant says instead:]\nOFFICIANT: Father of all, bless our fathers and mothers, and hear their prayers for us.\n[The dead. No offering is made to the dead in this rite.]\nOFFICIANT: Let us remember our dead, and keep their memory unfailing.\n[The names of the community's dead, and of members' kin on their anniversaries, may be read.]\nALL: We remember them.\n[On the anniversary of one whose life ended nobly:]\nOFFICIANT: N. lived well and ended well. We praise N.\nALL: May we live and end as N. did.\n## 9. Prayer for the Work\nOFFICIANT: Go to your work, having prayed to the gods to perfect it.\n[Members may name aloud, or in silence, the work they undertake in the coming days.]\nALL: Father of all, and all you immortal gods: what is ours to do, we will do; what is yours to perfect, perfect it. Let our prayer not be idle, nor our labor without God.\n## 10. Dismissal\n[A closing hymn is sung from the approved book. Where the community is able, it is accompanied by procession or choral dance.]\nOFFICIANT: Follow God.\nALL: And become like him, as far as we are able.",
-   "credit": "Eric Claussen, The Rite of Honors (pamphlet, 2026). Used with credit; not for redistribution without the author's permission."
-  }
- ],
- "festivals": [
-  {
-   "id": "lenaia",
-   "name": "Lenaia",
-   "month": 1,
-   "day": 20,
-   "dateText": "Month of Gamelion (mid-January to mid-February)",
-   "description": "Athenian winter festival of Dionysus with dramatic competitions.",
-   "basis": "historical"
-  },
-  {
-   "id": "anthesteria",
-   "name": "Anthesteria",
-   "month": 2,
-   "day": 20,
-   "dateText": "11–13 Anthesterion (February/March)",
-   "description": "Three-day festival of Dionysus: opening the new wine (Pithoigia), drinking contests (Choes) and the day of the dead (Chytroi) when spirits walked and pots of grain were offered to Hermes Chthonios.",
-   "basis": "historical"
-  },
-  {
-   "id": "dionysia",
-   "name": "City Dionysia",
-   "month": 3,
-   "day": 25,
-   "dateText": "Elaphebolion (March/April)",
-   "description": "Great festival of Dionysus Eleuthereus at which the tragedies and comedies were premiered.",
-   "basis": "historical"
-  },
-  {
-   "id": "thargelia",
-   "name": "Thargelia",
-   "month": 5,
-   "day": 25,
-   "dateText": "6–7 Thargelion (May/June)",
-   "description": "Festival of Apollo and Artemis: first fruits, purification of the city, and the birthdays of Artemis and Apollo. Also traditionally the birthday of Socrates (6th) and Plato (7th).",
-   "basis": "historical"
-  },
-  {
-   "id": "panathenaia",
-   "name": "Panathenaia",
-   "month": 8,
-   "day": 1,
-   "dateText": "28 Hekatombaion (July/August)",
-   "description": "Athena's birthday festival, with a procession bringing a new robe (peplos) to her statue, games and a great sacrifice. The Great Panathenaia came every four years.",
-   "basis": "historical"
-  },
-  {
-   "id": "eleusinia",
-   "name": "Eleusinian Mysteries",
-   "month": 9,
-   "day": 20,
-   "dateText": "15–23 Boedromion (September/October)",
-   "description": "The Greater Mysteries of Demeter and Persephone: purification in the sea, a procession along the Sacred Way and secret initiation at Eleusis. Their content was never revealed.",
-   "basis": "historical"
-  },
-  {
-   "id": "thesmophoria",
-   "name": "Thesmophoria",
-   "month": 10,
-   "day": 25,
-   "dateText": "11–13 Pyanepsion (October/November)",
-   "description": "Women-only festival of Demeter Thesmophoros for the fertility of the fields and of families.",
-   "basis": "historical"
-  },
-  {
-   "id": "haloa",
-   "name": "Haloa",
-   "month": 12,
-   "day": 26,
-   "dateText": "26 Poseideon (December/January)",
-   "description": "Festival of Demeter, Persephone and Dionysus at the threshing floors, largely celebrated by women.",
-   "basis": "historical"
-  },
-  {
-   "id": "noumenia",
-   "name": "Noumenia (every month)",
-   "month": 0,
-   "day": 0,
-   "dateText": "First visible crescent of each lunar month",
-   "description": "The holiest day of the month, honouring the household gods. Preceded by Hekate's Deipnon at the dark moon.",
-   "basis": "historical"
-  }
- ],
- "texts": [
-  {
-   "id": "hh-hestia-29",
-   "title": "Homeric Hymn 29: To Hestia",
-   "kind": "hymn",
-   "source": "Homeric Hymns XXIX",
-   "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
-   "license": "Public domain",
-   "body": "Hestia, in the high dwellings of all, both deathless gods and men who walk on earth, you have gained an everlasting abode and highest honour: glorious is your portion and your right. For without you mortals hold no banquet,—where one does not duly pour sweet wine in offering to Hestia both first and last.\n\nAnd you, Slayer of Argus, Son of Zeus and Maia, messenger of the blessed gods, bearer of the golden rod, giver of good, be favourable and help us, you and Hestia, the worshipful and dear. Come and dwell in this glorious house in friendship together; for you two, well knowing the noble actions of men, aid on their wisdom and their strength.\n\nHail, Daughter of Cronos, and you also, Hermes, bearer of the golden rod! Now I will remember you and another song also.",
-   "note": "A short hymn to the hearth and to Hermes, ideal for opening household rites."
-  },
-  {
-   "id": "hh-gaia-30",
-   "title": "Homeric Hymn 30: To Earth the Mother of All",
-   "kind": "hymn",
-   "source": "Homeric Hymns XXX",
-   "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
-   "license": "Public domain",
-   "body": "I will sing of well-founded Earth, mother of all, eldest of all beings. She feeds all creatures that are in the world, all that go upon the goodly land, and all that are in the paths of the seas, and all that fly: all these are fed of her store. Through you, O queen, men are blessed in their children and blessed in their harvests, and to you it belongs to give means of life to mortal men and to take it away. Happy is the man whom you delight to honour! He has all things abundantly: his fruitful land is laden with corn, his pastures are covered with cattle, and his house is filled with good things. Such men rule orderly in their cities of fair women: great riches and wealth follow them: their sons exult with ever-fresh delight, and their daughters in flower-laden bands play and skip merrily over the soft flowers of the field. Thus is it with those whom you honour O holy goddess, bountiful spirit.\n\nHail, Mother of the gods, wife of starry Heaven; freely bestow upon me for this my song substance that cheers the heart! And now I will remember you and another song also.",
-   "note": ""
-  },
-  {
-   "id": "hh-zeus-23",
-   "title": "Homeric Hymn 23: To the Son of Cronos, Most High",
-   "kind": "hymn",
-   "source": "Homeric Hymns XXIII",
-   "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
-   "license": "Public domain",
-   "body": "I will sing of Zeus, chiefest among the gods and greatest, all-seeing, the lord of all, the fulfiller who whispers words of wisdom to Themis as she sits leaning towards him.\n\nBe gracious, all-seeing Son of Cronos, most excellent and great!",
-   "note": "Themis is divine law and right order."
-  },
-  {
-   "id": "hh-apollo-21",
-   "title": "Homeric Hymn 21: To Apollo",
-   "kind": "hymn",
-   "source": "Homeric Hymns XXI",
-   "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
-   "license": "Public domain",
-   "body": "Phoebus, of you even the swan sings with clear voice to the beating of his wings, as he alights upon the bank by the eddying river Peneus; and of you the sweet-tongued minstrel, holding his high-pitched lyre, always sings both first and last.\n\nAnd so hail to you, lord! I seek your favour with my song.",
-   "note": ""
-  },
-  {
-   "id": "hh-athena-28",
-   "title": "Homeric Hymn 28: To Athena",
-   "kind": "hymn",
-   "source": "Homeric Hymns XXVIII",
-   "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
-   "license": "Public domain",
-   "body": "I begin to sing of Pallas Athene, the glorious goddess, bright-eyed, inventive, unbending of heart, pure virgin, saviour of cities, courageous, Tritogeneia. From his awful head wise Zeus himself bare her arrayed in warlike arms of flashing gold, and awe seized all the gods as they gazed. But Athena sprang quickly from the immortal head and stood before Zeus who holds the aegis, shaking a sharp spear: great Olympus began to reel horribly at the might of the bright-eyed goddess, and earth round about cried fearfully, and the sea was moved and tossed with dark waves, while foam burst forth suddenly: the bright Son of Hyperion stopped his swift-footed horses a long while, until the maiden Pallas Athene had stripped the heavenly armour from her immortal shoulders. And wise Zeus was glad.\n\nAnd so hail to you, daughter of Zeus who holds the aegis! Now I will remember you and another song as well.",
-   "note": ""
-  },
-  {
-   "id": "hh-dionysus-26",
-   "title": "Homeric Hymn 26: To Dionysus",
-   "kind": "hymn",
-   "source": "Homeric Hymns XXVI",
-   "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
-   "license": "Public domain",
-   "body": "I begin to sing of ivy-crowned Dionysus, the loud-crying god, splendid son of Zeus and glorious Semele. The rich-haired Nymphs received him in their bosoms from the lord his father and fostered and nurtured him carefully in the dells of Nysa, where by the will of his father he grew up in a sweet-smelling cave, being reckoned among the immortals. But when the goddesses had brought him up, a god oft hymned, then began he to wander continually through the woody coombes, thickly wreathed with ivy and laurel. And the Nymphs followed in his train with him for their leader; and the boundless forest was filled with their outcry.\n\nAnd so hail to you, Dionysus, god of abundant clusters! Grant that we may come again rejoicing to this season, and from that season onwards for many a year.",
-   "note": ""
-  },
-  {
-   "id": "hh-helios-31",
-   "title": "Homeric Hymn 31: To Helios",
-   "kind": "hymn",
-   "source": "Homeric Hymns XXXI",
-   "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
-   "license": "Public domain",
-   "body": "And now, O Muse Calliope, daughter of Zeus, begin to sing of glowing Helios whom mild-eyed Euryphaëssa, the far-shining one, bare to the Son of Earth and starry Heaven. For Hyperion wedded glorious Euryphaëssa, his own sister, who bare him lovely children, rosy-armed Eos and rich-tressed Selene and tireless Helios who is like the deathless gods. As he rides in his chariot, he shines upon men and deathless gods, and piercingly he gazes with his eyes from his golden helmet. Bright rays beam dazzlingly from him, and his bright locks streaming from the temples of his head gracefully enclose his far-seen face: a rich, fine-spun garment glows upon his body and flutters in the wind: and stallions carry him. Then, when he has stayed his golden-yoked chariot and horses, he rests there upon the highest point of heaven, until he marvellously drives them down again through heaven to Ocean.\n\nHail to you, lord! Freely bestow on me substance that cheers the heart. And now that I have begun with you, I will celebrate the race of mortal men half-divine whose deeds the Muses have showed to mankind.",
-   "note": "Pythagoreans greeted the rising sun each morning."
-  },
-  {
-   "id": "orphic-hestia",
-   "title": "Orphic Hymn 84: To Hestia (rendering)",
-   "kind": "hymn",
-   "source": "Orphic Hymns 84 (2nd–3rd century CE)",
-   "translator": "Rendering prepared for Pagan Path from the Greek",
-   "license": "Free to use",
-   "body": "Hestia, daughter of mighty Kronos, queen,\nwho keep the centre of the house and its ever-burning fire:\nmake holy these initiates in your rites,\ngiving them youth that ever blooms, and wealth, and gladness, and purity.\nHouse of the blessed gods, strong support of mortals,\neverlasting, many-shaped, beloved, green as young shoots:\nsmile, blessed one, and receive these offerings kindly,\nbreathing out prosperity and gentle-handed health.",
-   "note": "Each Orphic Hymn was paired with an incense; for Hestia, aromatic herbs. The full collection of 87 hymns was translated by Thomas Taylor in 1792."
-  },
-  {
-   "id": "golden-verses",
-   "title": "The Golden Verses of Pythagoras (opening)",
-   "kind": "wisdom",
-   "source": "Carmen Aureum, lines 1–12 and 40–46 (compiled c. 4th century BCE – 4th century CE from Pythagorean teaching)",
-   "translator": "Rendering prepared for Pagan Path from the Greek",
-   "license": "Free to use",
-   "body": "First honour the immortal gods, as they are established by law,\nand revere the oath. Then honour the glorious heroes,\nand the spirits beneath the earth, performing the lawful rites.\nHonour your parents too, and your nearest kin.\nOf others, make him your friend who excels in virtue.\nYield to gentle words and to useful deeds,\nand do not hate your friend for a small fault, as far as you are able:\nfor ability dwells close beside necessity.\n\nKnow these things, and train yourself to master these:\nfirst the belly, then sleep, lust and anger.\nDo nothing shameful, neither with another nor alone;\nabove all, respect yourself.\n\n...\n\nLet not sleep fall upon your soft eyes\nbefore you have gone over each of the day's deeds three times:\nWhere have I transgressed? What have I done? What duty have I left undone?\nBegin from the first and go through them all; and then,\nfor what was mean, rebuke yourself, and in what was good, rejoice.\nWork at these things, practise them, love them:\nthey will set you in the footsteps of divine virtue.",
-   "note": "The order of honours here (gods, oath, heroes, spirits, parents) is the basis of the Rite of Honors. The evening self-examination ('Where have I transgressed?') was a daily Pythagorean discipline."
-  }
- ],
- "sources": [
-  "Hesiod, the Homeric Hymns and Homerica, trans. H. G. Evelyn-White (Loeb, 1914)",
-  "The Orphic Hymns, trans. Thomas Taylor (1792)",
-  "The Golden Verses of Pythagoras, with the commentary of Hierocles",
-  "Homer, Iliad and Odyssey",
-  "Plato, Theaetetus 176b; Laws IV 716–717",
-  "Pausanias, Description of Greece",
-  "Jon D. Mikalson, Ancient Greek Religion (2nd ed., 2010), for further reading"
- ]
+  "id": "hellenic",
+  "name": "Hellenic",
+  "subtitle": "Hellenismos · Greek Polytheism · Platonic tradition",
+  "region": "Greece, the Aegean, Asia Minor, Magna Graecia and the Greek colonies",
+  "accent": "#F3C54A",
+  "summary": "The religion of the ancient Greeks: worship of the Olympian gods, the earth powers, heroes and household spirits through prayer, libation, sacrifice and festival, and a philosophical tradition (Pythagorean, Platonic, Stoic) that sought likeness to the divine through virtue and understanding.",
+  "evidence": "Greek religion is the best documented of the five traditions: we have hymns (Homeric, Orphic, Callimachus), ritual calendars carved in stone, the works of Hesiod and the tragedians, Pausanias' description of sanctuaries, inscriptions, temple remains and vase paintings. Even so, Greek religion varied from city to city and had no single scripture or creed. Modern Hellenic polytheism (Hellenismos, recognised in Greece since 2017 as YSEE's religion) reconstructs household and civic practice from these sources; philosophical groups draw on Pythagorean and Platonic writings.",
+  "history": [
+    {
+      "title": "Bronze Age roots",
+      "body": "Linear B tablets from Mycenaean palaces (c. 1400–1200 BCE) already name Zeus, Hera, Poseidon, Hermes, Athena (as 'Potnia of Athana') and Dionysus, with offerings of oil, honey and livestock. Minoan Crete contributed peak sanctuaries, sacred caves and goddess figures."
+    },
+    {
+      "title": "The Archaic and Classical polis",
+      "body": "From c. 800 BCE religion was woven into city life. Each polis had patron deities, temples, and a calendar of festivals; panhellenic sanctuaries at Olympia, Delphi, Delos and Eleusis drew pilgrims from the whole Greek world. Homer and Hesiod gave the gods their familiar forms. Mystery cults (Eleusis, the Orphics, the Kabeiroi) promised initiates a better lot after death."
+    },
+    {
+      "title": "Philosophy and the gods",
+      "body": "Pythagoras (6th c. BCE) founded a community devoted to purification, number and the immortality of the soul. Socrates was executed in 399 BCE on a charge of impiety while insisting he obeyed the god. Plato taught that the good life is 'likeness to god as far as possible' (Theaetetus 176b). Stoics and later Neoplatonists such as Plotinus, Porphyry, Iamblichus and Proclus developed a theology uniting philosophy and ritual (theurgy)."
+    },
+    {
+      "title": "Late antiquity",
+      "body": "Under Rome, Greek religion flourished and spread. The emperor Julian (361–363) tried to restore it. Theodosius' decrees (391–392) banned sacrifice and closed temples; the Olympic games ended c. 393 and the Platonic Academy in Athens closed after 529. Some rural cults survived for centuries."
+    },
+    {
+      "title": "Revival",
+      "body": "Renaissance Platonists such as Gemistos Plethon (d. 1452) and Marsilio Ficino revived interest in the gods and philosophy. Modern Hellenic groups include YSEE (Greece, 1997), Hellenion (USA, 2001) and the Supreme Council of Ethnikoi Hellenes. Platonic and Pythagorean communities today practise rites drawn from the Golden Verses and Platonic dialogues."
+    }
+  ],
+  "deities": [
+    {
+      "name": "Zeus",
+      "altNames": "Jupiter (Roman)",
+      "domain": "Sky, kingship, justice, hospitality",
+      "description": "Father of gods and men, upholder of oaths and of guests (Zeus Xenios). In Platonic thought the demiurgic king of the cosmos."
+    },
+    {
+      "name": "Hera",
+      "altNames": "Juno",
+      "domain": "Marriage, women, sovereignty",
+      "description": "Queen of the gods, worshipped at great temples at Argos and Samos."
+    },
+    {
+      "name": "Athena",
+      "altNames": "Minerva",
+      "domain": "Wisdom, crafts, defence of the city",
+      "description": "Born from the head of Zeus, patron of Athens, giver of the olive."
+    },
+    {
+      "name": "Apollo",
+      "altNames": "Phoebus",
+      "domain": "Prophecy, music, healing, purification",
+      "description": "God of Delphi and Delos, leader of the Muses, the purifier. Pythagoras was said to be his son or his incarnation."
+    },
+    {
+      "name": "Artemis",
+      "altNames": "Diana",
+      "domain": "Wild places, the hunt, childbirth, the young",
+      "description": "Twin of Apollo, maiden huntress and protector of girls and mothers."
+    },
+    {
+      "name": "Demeter and Persephone",
+      "altNames": "Ceres and Proserpina; 'the Two Goddesses'",
+      "domain": "Grain, agriculture, the mysteries of death and rebirth",
+      "description": "Mother and daughter at the heart of the Eleusinian Mysteries, the most revered rite of the ancient world.",
+      "art": "art/persephone.webp"
+    },
+    {
+      "name": "Dionysus",
+      "altNames": "Bacchus",
+      "domain": "Wine, ecstasy, theatre, rebirth",
+      "description": "The twice-born god of the vine and the mask, central to Orphic theology."
+    },
+    {
+      "name": "Hermes",
+      "altNames": "Mercury",
+      "domain": "Travel, speech, trade, guide of souls",
+      "description": "Messenger of the gods, who leads souls to the underworld."
+    },
+    {
+      "name": "Hestia",
+      "altNames": "Vesta",
+      "domain": "The hearth",
+      "description": "Eldest of the Olympians, honoured first and last at every sacrifice and meal."
+    },
+    {
+      "name": "Poseidon",
+      "altNames": "Neptune",
+      "domain": "Sea, earthquakes, horses",
+      "description": "Earth-shaker and lord of the sea."
+    },
+    {
+      "name": "Aphrodite",
+      "altNames": "Venus",
+      "domain": "Love, beauty, concord",
+      "description": "Born from the sea foam; in Plato's Symposium there are two, the Heavenly and the Common."
+    },
+    {
+      "name": "Hephaestus",
+      "altNames": "Vulcan",
+      "domain": "Fire, forge, craft",
+      "description": "Smith of the gods who, with Athena, taught humanity the crafts."
+    },
+    {
+      "name": "Hekate",
+      "altNames": "",
+      "domain": "Crossroads, magic, the moon, thresholds",
+      "description": "Honoured by Hesiod above all, later goddess of crossroads to whom suppers were left at the dark moon."
+    },
+    {
+      "name": "Gaia",
+      "altNames": "Ge, Mother Earth",
+      "domain": "The earth",
+      "description": "Eldest of beings, mother of all, honoured with the Homeric Hymn 30."
+    },
+    {
+      "name": "Pan",
+      "altNames": "Faunus (Roman)",
+      "domain": "Shepherds, flocks, wild places",
+      "description": "God of shepherds and flocks and of wild Arcadia, goat-legged and playing the reed pipes. His cult spread to Athens after he was said to have helped the Athenians at Marathon (490 BC), and he was honoured in a cave on the slopes of the Acropolis. The word 'panic' comes from the sudden terror he could send.",
+      "art": "art/pan.webp"
+    }
+  ],
+  "rituals": [
+    {
+      "id": "hellenic-household",
+      "title": "Household offering (with khernips)",
+      "summary": "The basic Greek act of worship: purify, scatter barley, pray, and pour a libation.",
+      "basis": "historical",
+      "basisNote": "The sequence of hand-washing, barley, prayer with raised hands, and libation is described in Homer (Iliad I.449–474; Odyssey III) and depicted on countless vases. Modern Hellenists reconstruct household practice from these.",
+      "materials": [
+        "Bowl of clean water",
+        "A match or small torch to make khernips (lustral water)",
+        "Barley grains (or other whole grain)",
+        "Wine, olive oil, milk or honey for libation",
+        "Libation bowl (phiale) or a dish to pour into",
+        "Optional: incense, a candle for Hestia"
+      ],
+      "steps": [
+        "Light a flame and plunge it into the water while saying 'Be pure' (or the Greek 'Hagnos'). This is khernips.",
+        "Wash your hands and sprinkle a little of the water on your face and the altar.",
+        "Scatter a few barley grains on the altar or the ground (the barley-toss, oulochytai).",
+        "Honour Hestia first: light a candle or pour a small libation and say, 'Hestia, first and last, I honour you.'",
+        "Raise your hands, palms up for the heavenly gods (or down toward the earth for chthonic powers), and speak a prayer: invocation (name and epithets), argument (what you have given, or why the god should hear), and request.",
+        "Recite a hymn, such as one of the Homeric Hymns in this app.",
+        "Pour the libation into the bowl. Afterwards pour it outside on the earth.",
+        "Close by honouring Hestia again, so that she is 'first and last'."
+      ],
+      "script": "",
+      "credit": "",
+      "why": [
+        "Greeks never approached the gods unwashed: fire and water together purify, and the flame sanctifies the water.",
+        "Washing removes miasma, ritual pollution from everyday life, so that the offering can be received.",
+        "Barley-tossing opened Greek sacrifices in Homer; the grain is the first, simplest gift and marks the start of the rite.",
+        "Hestia, the hearth, received the first and last offering at every Greek rite (Homeric Hymn 29).",
+        "Greek prayer had three parts: calling the god by name and epithet, recalling the bond (what you have given or why they should hear), and the request.",
+        "Hymns delight the gods; giving them a song is itself an offering.",
+        "Libation shares a drink with the gods, as one shares wine with an honoured guest.",
+        "Returning to Hestia closes the rite as it began: 'first and last'."
+      ]
+    },
+    {
+      "id": "hellenic-noumenia",
+      "title": "Noumenia and Deipnon (monthly)",
+      "summary": "Two small monthly rites: Hekate's supper at the dark moon to clear the house, and the Noumenia at the first crescent to bless the new month.",
+      "basis": "historical",
+      "basisNote": "The Athenian month began with the Noumenia, 'the holiest of days' (Plutarch). Hekate's suppers left at crossroads at the month's end are mentioned by Aristophanes (Wealth 594–597).",
+      "materials": [
+        "For the Deipnon: a small meal (bread, eggs, garlic, cake) and a candle",
+        "For the Noumenia: incense, a little honey cake or fruit, a libation"
+      ],
+      "steps": [
+        "Deipnon (last day of the lunar month, dark moon): sweep and tidy the house, gather the sweepings and household refuse.",
+        "Take a small meal to a crossroads or to the front of your house, offer it to Hekate, and walk away without looking back.",
+        "Wash and do not undertake anything new that evening.",
+        "Noumenia (first evening the crescent is visible): renew the household shrine, light incense and offer to the household gods: Hestia, Zeus Ktesios, Apollo Agyieus and the others you honour.",
+        "Ask their blessing for the month ahead.",
+        "The second day (Agathos Daimon) is often marked with a libation of unmixed wine to the Good Spirit."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "rite-of-honors",
+      "title": "The Rite of Honors according to the Law",
+      "summary": "A modern Platonist liturgy following the order of honours in the Pythagorean Golden Verses: the Father of all, the immortal gods, heroes and daimons, the wise, ancestral gods, parents and the dead.",
+      "basis": "modern",
+      "basisNote": "A modern rite by Eric Claussen (2026). Its order follows the opening of the Pythagorean Golden Verses ('First honour the immortal gods as established by law, and respect the oath; then the glorious heroes...') and Hierocles' commentary. It uses Latin names for the twelve gods (the Dii Consentes listed by Ennius). Text included with credit for private use; the author must be consulted before public distribution.",
+      "materials": [
+        "Water for washing",
+        "Incense and/or grain for the offering",
+        "Candles",
+        "The day's reading (a Pythagorean verse or saying)"
+      ],
+      "steps": [],
+      "script": "## Before You Begin\n[Set out water for washing, incense and/or grain for the offering, and the day's reading. The day's reading should be simple, like a Pythagorean verse or sentence. Come to the ritual clean and in the clothes for the day: be presentable before the gods. Do not wear shoes; Pythagoras advises to worship \"unshod\". You may bring your hands together or keep them open and facing upwards while speaking. Speak the lines at an unhurried pace. After purification, Vesta may be invoked as candles are lit; this is a traditional Indo-European opening but not strictly required by the Platonic tradition. The order of the sections never changes.]\n[How to follow along: OFFICIANT lines are spoken by the officiant. ALL lines are spoken by everyone in response. Bracketed lines are directions and are not spoken. N. marks the place where a name is spoken.]\n## 1. Purification\n[Water is set at the entrance or beside the altar. All stand.]\nOFFICIANT: For the good, to honor the gods is the noblest and best of all things. For the impure, it is in vain. Let us purify ourselves before we honor the gods.\n[Water is poured over the hands of the officiant, then of each person present.]\nOFFICIANT: Where have I transgressed? What have I done? What duty have I left undone?\n[A brief silence.]\nOFFICIANT: Rebuke yourselves for what was mean, and rejoice in what was good.\nALL: May my soul be made pure, so that my honor may be received.\n## 2. Call to Reverent Silence\nOFFICIANT: Let no ill-omened word be spoken before the gods. I will speak with reverence. Prayers are requests made of the gods. Let me ask for nothing but what is good, and let my life agree with my prayers.\n[Light candles.]\nOFFICIANT: (Mother Vesta, please attend to this rite.)\n## 3. Honor to God, the Father\n[The officiant faces the altar. No offering is made.]\nOFFICIANT: Let us honor first the Father of all, the God of gods. He holds the beginning, the middle, and the end of all that is. He proceeds straight along his course according to nature, and Justice follows him. He is good, and in the good no envy ever arises. Therefore he willed that all things should be as like himself as they could be.\nALL: He is the measure of all things. Let us become like him, as far as we are able.\n[Silence is kept. Nothing is offered.]\nOFFICIANT: Father of all, you give nothing but good. Make our souls like you in wisdom and justice, and make our minds a fit dwelling for your light.\nALL: So be it.\n## 4. Honors to the Immortal Gods\nOFFICIANT: Next let us honor the immortal gods, whom the Father brought forth first and set in their ranks by his law.\nALL: Honor to the immortal gods, as established by law.\nOFFICIANT: Jupiter, king of the heavens, guardian of oaths and of justice.\nALL: We honor you.\nOFFICIANT: Juno, queen of heaven, guardian of marriage and the household.\nALL: We honor you.\nOFFICIANT: Minerva, giver of wisdom and the crafts, defender of the city.\nALL: We honor you.\nOFFICIANT: Vesta, keeper of the hearth of city and home.\nALL: We honor you.\nOFFICIANT: Apollo, lord of light and music, purifier of souls.\nALL: We honor you.\nOFFICIANT: Diana, guardian of the wild places, of the young, and of mothers in childbirth.\nALL: We honor you.\nOFFICIANT: Mars, guardian of our fields and defender of our people.\nALL: We honor you.\nOFFICIANT: Venus, giver of love and of concord.\nALL: We honor you.\nOFFICIANT: Mercury, messenger of the gods, patron of speech and honest trade.\nALL: We honor you.\nOFFICIANT: Neptune, ruler of the seas and waters.\nALL: We honor you.\nOFFICIANT: Vulcan, lord of fire and the forge.\nALL: We honor you.\nOFFICIANT: Ceres, giver of grain, of the fruits of the earth, and of ordered life.\nALL: We honor you.\n[Where the patron of this community is one of the gods:]\nOFFICIANT: N., who keeps this community, guard our common life and keep us in concord.\nALL: We honor you.\n[Make the offering: incense or grain with the right hand.]\nOFFICIANT: Immortal gods, you look always to the Father and never forget his goodness. Grant that we may follow you as you follow him. Give us what is good, whether or not we ask for it, and keep evil from us, even if we ask for it.\nALL: So be it.\n## 5. The Oath\nOFFICIANT: Honor first the immortal gods, as established by law, and respect the oath. Let us recall what we have affirmed.\nALL: I affirm that God, the One and the Good, is eternal and ineffable, the source of truth, beauty, and goodness, from whom mind, soul, and the order of the cosmos proceed.\nALL: I affirm that the immortal gods, deriving their being from God and sharing in His goodness, are wholly good and provident, governing the cosmos with wisdom and justice.\nALL: I affirm that reality is ordered and sustained by divine law.\nALL: I affirm that the human soul, akin to the divine, is immortal and capable of purification and ascent toward harmony with God and the gods.\nALL: I affirm that through virtue, right worship, and philosophical understanding, the soul may be restored to its proper order and share in the divine life.\nALL: May my life keep faith with what I have affirmed.\nOFFICIANT: An oath is kept by the life that follows it.\nALL: May our lives keep faith with what we have affirmed.\n## 6. Honors to the Angels, Daimons, and Heroes\n[Where the patron of this community is a hero or child of the gods:]\nOFFICIANT: N., guardian of this community, who stands with the heroes nearest to us: guard our common life and keep us in concord.\nALL: We revere you.\nOFFICIANT: Next let us revere the angels, the good daimons, and the glorious heroes, who stand between the immortal gods and us and join the last to the first.\nALL: Honor to them, each according to their rank.\nOFFICIANT: Angels, who bring to light the paths of happiness.\nALL: We revere you.\nOFFICIANT: Good daimons, knowing in the divine laws.\nALL: We revere you.\nOFFICIANT: Glorious heroes, lovers of the Father, who raise us from our life on earth to citizenship with the divine.\nALL: We revere you.\n[The lesser offering is made, such as a single measure of incense.]\nOFFICIANT: You look always to the Father and are lit by his goodness. Lead us upward, as far as we are able, and teach us his laws.\nALL: So be it.\nOFFICIANT: Let each now honor the daimon given to their own soul, the guardian of their life and the fulfiller of their choices.\n[Silence is kept. Each prays in private, or all say quietly:]\nALL: Guardians of our lives, help us to choose well, and to keep what we have chosen.\n## 7. The Lawful Offering to the Wise\n[No material offering is made.]\nOFFICIANT: Next let us revere the wise, who lived on earth and became like the gods, and who left us the path they walked as an inheritance. Honor to them as established by law.\nOFFICIANT: Orpheus, first singer of the gods, who taught that God holds the beginning, the middle, and the end of all things.\nALL: We will keep your teaching.\nOFFICIANT: Pythagoras, who gave our soul the tetractys and taught the life that leads to likeness with God.\nALL: We will keep your teaching.\nOFFICIANT: Socrates, who examined himself and others, and obeyed the god even unto death.\nALL: We will keep your teaching.\nOFFICIANT: Plato, who set down in writing the laws of the good life and the knowledge of the gods.\nALL: We will keep your teaching.\n[On days when another of the wise is commemorated:]\nOFFICIANT: And today we remember N., [epithet].\nALL: We will keep your teaching.\n[The reading is given, followed by the homily.]\nOFFICIANT: This is the lawful offering: to obey their precepts and walk the path they walked.\nALL: What we have heard, we will do. The path they walked, we will walk.\n## 8. Ancestral Gods, Parents, and the Dead\n[The gods of our households]\nOFFICIANT: Next let us honor the gods of our fathers, worshipped according to law, the gods of each of our households.\nALL: Guard our homes, our children, and our elders. We honor you.\n[The lesser offering is made.]\n[Parents and elders]\nOFFICIANT: Honor your parents also, and your nearest kin.\nOFFICIANT: We owe them the first and oldest of debts. We will repay it with our goods, our bodies, and our souls.\n[The eldest present stand. The younger stand or bow toward them.]\nOFFICIANT: May the gods give you what is good, and make you like them in wisdom and justice.\nALL: So be it.\n[If no elders are present, the officiant says instead:]\nOFFICIANT: Father of all, bless our fathers and mothers, and hear their prayers for us.\n[The dead. No offering is made to the dead in this rite.]\nOFFICIANT: Let us remember our dead, and keep their memory unfailing.\n[The names of the community's dead, and of members' kin on their anniversaries, may be read.]\nALL: We remember them.\n[On the anniversary of one whose life ended nobly:]\nOFFICIANT: N. lived well and ended well. We praise N.\nALL: May we live and end as N. did.\n## 9. Prayer for the Work\nOFFICIANT: Go to your work, having prayed to the gods to perfect it.\n[Members may name aloud, or in silence, the work they undertake in the coming days.]\nALL: Father of all, and all you immortal gods: what is ours to do, we will do; what is yours to perfect, perfect it. Let our prayer not be idle, nor our labor without God.\n## 10. Dismissal\n[A closing hymn is sung from the approved book. Where the community is able, it is accompanied by procession or choral dance.]\nOFFICIANT: Follow God.\nALL: And become like him, as far as we are able.",
+      "credit": "Eric Claussen, The Rite of Honors (pamphlet, 2026). Used with credit; not for redistribution without the author's permission."
+    }
+  ],
+  "festivals": [
+    {
+      "id": "lenaia",
+      "name": "Lenaia",
+      "month": 1,
+      "day": 20,
+      "dateText": "Month of Gamelion (mid-January to mid-February)",
+      "description": "Athenian winter festival of Dionysus with dramatic competitions.",
+      "basis": "historical"
+    },
+    {
+      "id": "anthesteria",
+      "name": "Anthesteria",
+      "month": 2,
+      "day": 20,
+      "dateText": "11–13 Anthesterion (February/March)",
+      "description": "Three-day festival of Dionysus: opening the new wine (Pithoigia), drinking contests (Choes) and the day of the dead (Chytroi) when spirits walked and pots of grain were offered to Hermes Chthonios.",
+      "basis": "historical"
+    },
+    {
+      "id": "dionysia",
+      "name": "City Dionysia",
+      "month": 3,
+      "day": 25,
+      "dateText": "Elaphebolion (March/April)",
+      "description": "Great festival of Dionysus Eleuthereus at which the tragedies and comedies were premiered.",
+      "basis": "historical"
+    },
+    {
+      "id": "thargelia",
+      "name": "Thargelia",
+      "month": 5,
+      "day": 25,
+      "dateText": "6–7 Thargelion (May/June)",
+      "description": "Festival of Apollo and Artemis: first fruits, purification of the city, and the birthdays of Artemis and Apollo. Also traditionally the birthday of Socrates (6th) and Plato (7th).",
+      "basis": "historical"
+    },
+    {
+      "id": "panathenaia",
+      "name": "Panathenaia",
+      "month": 8,
+      "day": 1,
+      "dateText": "28 Hekatombaion (July/August)",
+      "description": "Athena's birthday festival, with a procession bringing a new robe (peplos) to her statue, games and a great sacrifice. The Great Panathenaia came every four years.",
+      "basis": "historical"
+    },
+    {
+      "id": "eleusinia",
+      "name": "Eleusinian Mysteries",
+      "month": 9,
+      "day": 20,
+      "dateText": "15–23 Boedromion (September/October)",
+      "description": "The Greater Mysteries of Demeter and Persephone: purification in the sea, a procession along the Sacred Way and secret initiation at Eleusis. Their content was never revealed.",
+      "basis": "historical"
+    },
+    {
+      "id": "thesmophoria",
+      "name": "Thesmophoria",
+      "month": 10,
+      "day": 25,
+      "dateText": "11–13 Pyanepsion (October/November)",
+      "description": "Women-only festival of Demeter Thesmophoros for the fertility of the fields and of families.",
+      "basis": "historical"
+    },
+    {
+      "id": "haloa",
+      "name": "Haloa",
+      "month": 12,
+      "day": 26,
+      "dateText": "26 Poseideon (December/January)",
+      "description": "Festival of Demeter, Persephone and Dionysus at the threshing floors, largely celebrated by women.",
+      "basis": "historical"
+    },
+    {
+      "id": "noumenia",
+      "name": "Noumenia (every month)",
+      "month": 0,
+      "day": 0,
+      "dateText": "First visible crescent of each lunar month",
+      "description": "The holiest day of the month, honouring the household gods. Preceded by Hekate's Deipnon at the dark moon.",
+      "basis": "historical"
+    }
+  ],
+  "texts": [
+    {
+      "id": "hh-hestia-29",
+      "title": "Homeric Hymn 29: To Hestia",
+      "kind": "hymn",
+      "source": "Homeric Hymns XXIX",
+      "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
+      "license": "Public domain",
+      "body": "Hestia, in the high dwellings of all, both deathless gods and men who walk on earth, you have gained an everlasting abode and highest honour: glorious is your portion and your right. For without you mortals hold no banquet,—where one does not duly pour sweet wine in offering to Hestia both first and last.\n\nAnd you, Slayer of Argus, Son of Zeus and Maia, messenger of the blessed gods, bearer of the golden rod, giver of good, be favourable and help us, you and Hestia, the worshipful and dear. Come and dwell in this glorious house in friendship together; for you two, well knowing the noble actions of men, aid on their wisdom and their strength.\n\nHail, Daughter of Cronos, and you also, Hermes, bearer of the golden rod! Now I will remember you and another song also.",
+      "note": "A short hymn to the hearth and to Hermes, ideal for opening household rites."
+    },
+    {
+      "id": "hh-gaia-30",
+      "title": "Homeric Hymn 30: To Earth the Mother of All",
+      "kind": "hymn",
+      "source": "Homeric Hymns XXX",
+      "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
+      "license": "Public domain",
+      "body": "I will sing of well-founded Earth, mother of all, eldest of all beings. She feeds all creatures that are in the world, all that go upon the goodly land, and all that are in the paths of the seas, and all that fly: all these are fed of her store. Through you, O queen, men are blessed in their children and blessed in their harvests, and to you it belongs to give means of life to mortal men and to take it away. Happy is the man whom you delight to honour! He has all things abundantly: his fruitful land is laden with corn, his pastures are covered with cattle, and his house is filled with good things. Such men rule orderly in their cities of fair women: great riches and wealth follow them: their sons exult with ever-fresh delight, and their daughters in flower-laden bands play and skip merrily over the soft flowers of the field. Thus is it with those whom you honour O holy goddess, bountiful spirit.\n\nHail, Mother of the gods, wife of starry Heaven; freely bestow upon me for this my song substance that cheers the heart! And now I will remember you and another song also.",
+      "note": ""
+    },
+    {
+      "id": "hh-zeus-23",
+      "title": "Homeric Hymn 23: To the Son of Cronos, Most High",
+      "kind": "hymn",
+      "source": "Homeric Hymns XXIII",
+      "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
+      "license": "Public domain",
+      "body": "I will sing of Zeus, chiefest among the gods and greatest, all-seeing, the lord of all, the fulfiller who whispers words of wisdom to Themis as she sits leaning towards him.\n\nBe gracious, all-seeing Son of Cronos, most excellent and great!",
+      "note": "Themis is divine law and right order."
+    },
+    {
+      "id": "hh-apollo-21",
+      "title": "Homeric Hymn 21: To Apollo",
+      "kind": "hymn",
+      "source": "Homeric Hymns XXI",
+      "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
+      "license": "Public domain",
+      "body": "Phoebus, of you even the swan sings with clear voice to the beating of his wings, as he alights upon the bank by the eddying river Peneus; and of you the sweet-tongued minstrel, holding his high-pitched lyre, always sings both first and last.\n\nAnd so hail to you, lord! I seek your favour with my song.",
+      "note": ""
+    },
+    {
+      "id": "hh-athena-28",
+      "title": "Homeric Hymn 28: To Athena",
+      "kind": "hymn",
+      "source": "Homeric Hymns XXVIII",
+      "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
+      "license": "Public domain",
+      "body": "I begin to sing of Pallas Athene, the glorious goddess, bright-eyed, inventive, unbending of heart, pure virgin, saviour of cities, courageous, Tritogeneia. From his awful head wise Zeus himself bare her arrayed in warlike arms of flashing gold, and awe seized all the gods as they gazed. But Athena sprang quickly from the immortal head and stood before Zeus who holds the aegis, shaking a sharp spear: great Olympus began to reel horribly at the might of the bright-eyed goddess, and earth round about cried fearfully, and the sea was moved and tossed with dark waves, while foam burst forth suddenly: the bright Son of Hyperion stopped his swift-footed horses a long while, until the maiden Pallas Athene had stripped the heavenly armour from her immortal shoulders. And wise Zeus was glad.\n\nAnd so hail to you, daughter of Zeus who holds the aegis! Now I will remember you and another song as well.",
+      "note": ""
+    },
+    {
+      "id": "hh-dionysus-26",
+      "title": "Homeric Hymn 26: To Dionysus",
+      "kind": "hymn",
+      "source": "Homeric Hymns XXVI",
+      "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
+      "license": "Public domain",
+      "body": "I begin to sing of ivy-crowned Dionysus, the loud-crying god, splendid son of Zeus and glorious Semele. The rich-haired Nymphs received him in their bosoms from the lord his father and fostered and nurtured him carefully in the dells of Nysa, where by the will of his father he grew up in a sweet-smelling cave, being reckoned among the immortals. But when the goddesses had brought him up, a god oft hymned, then began he to wander continually through the woody coombes, thickly wreathed with ivy and laurel. And the Nymphs followed in his train with him for their leader; and the boundless forest was filled with their outcry.\n\nAnd so hail to you, Dionysus, god of abundant clusters! Grant that we may come again rejoicing to this season, and from that season onwards for many a year.",
+      "note": ""
+    },
+    {
+      "id": "hh-helios-31",
+      "title": "Homeric Hymn 31: To Helios",
+      "kind": "hymn",
+      "source": "Homeric Hymns XXXI",
+      "translator": "Hugh G. Evelyn-White (Loeb, 1914)",
+      "license": "Public domain",
+      "body": "And now, O Muse Calliope, daughter of Zeus, begin to sing of glowing Helios whom mild-eyed Euryphaëssa, the far-shining one, bare to the Son of Earth and starry Heaven. For Hyperion wedded glorious Euryphaëssa, his own sister, who bare him lovely children, rosy-armed Eos and rich-tressed Selene and tireless Helios who is like the deathless gods. As he rides in his chariot, he shines upon men and deathless gods, and piercingly he gazes with his eyes from his golden helmet. Bright rays beam dazzlingly from him, and his bright locks streaming from the temples of his head gracefully enclose his far-seen face: a rich, fine-spun garment glows upon his body and flutters in the wind: and stallions carry him. Then, when he has stayed his golden-yoked chariot and horses, he rests there upon the highest point of heaven, until he marvellously drives them down again through heaven to Ocean.\n\nHail to you, lord! Freely bestow on me substance that cheers the heart. And now that I have begun with you, I will celebrate the race of mortal men half-divine whose deeds the Muses have showed to mankind.",
+      "note": "Pythagoreans greeted the rising sun each morning."
+    },
+    {
+      "id": "orphic-hestia",
+      "title": "Orphic Hymn 84: To Hestia (rendering)",
+      "kind": "hymn",
+      "source": "Orphic Hymns 84 (2nd–3rd century CE)",
+      "translator": "Rendering prepared for Pagan Path from the Greek",
+      "license": "Free to use",
+      "body": "Hestia, daughter of mighty Kronos, queen,\nwho keep the centre of the house and its ever-burning fire:\nmake holy these initiates in your rites,\ngiving them youth that ever blooms, and wealth, and gladness, and purity.\nHouse of the blessed gods, strong support of mortals,\neverlasting, many-shaped, beloved, green as young shoots:\nsmile, blessed one, and receive these offerings kindly,\nbreathing out prosperity and gentle-handed health.",
+      "note": "Each Orphic Hymn was paired with an incense; for Hestia, aromatic herbs. The full collection of 87 hymns was translated by Thomas Taylor in 1792."
+    },
+    {
+      "id": "golden-verses",
+      "title": "The Golden Verses of Pythagoras (opening)",
+      "kind": "wisdom",
+      "source": "Carmen Aureum, lines 1–12 and 40–46 (compiled c. 4th century BCE – 4th century CE from Pythagorean teaching)",
+      "translator": "Rendering prepared for Pagan Path from the Greek",
+      "license": "Free to use",
+      "body": "First honour the immortal gods, as they are established by law,\nand revere the oath. Then honour the glorious heroes,\nand the spirits beneath the earth, performing the lawful rites.\nHonour your parents too, and your nearest kin.\nOf others, make him your friend who excels in virtue.\nYield to gentle words and to useful deeds,\nand do not hate your friend for a small fault, as far as you are able:\nfor ability dwells close beside necessity.\n\nKnow these things, and train yourself to master these:\nfirst the belly, then sleep, lust and anger.\nDo nothing shameful, neither with another nor alone;\nabove all, respect yourself.\n\n...\n\nLet not sleep fall upon your soft eyes\nbefore you have gone over each of the day's deeds three times:\nWhere have I transgressed? What have I done? What duty have I left undone?\nBegin from the first and go through them all; and then,\nfor what was mean, rebuke yourself, and in what was good, rejoice.\nWork at these things, practise them, love them:\nthey will set you in the footsteps of divine virtue.",
+      "note": "The order of honours here (gods, oath, heroes, spirits, parents) is the basis of the Rite of Honors. The evening self-examination ('Where have I transgressed?') was a daily Pythagorean discipline."
+    }
+  ],
+  "sources": [
+    "Hesiod, the Homeric Hymns and Homerica, trans. H. G. Evelyn-White (Loeb, 1914)",
+    "The Orphic Hymns, trans. Thomas Taylor (1792)",
+    "The Golden Verses of Pythagoras, with the commentary of Hierocles",
+    "Homer, Iliad and Odyssey",
+    "Plato, Theaetetus 176b; Laws IV 716–717",
+    "Pausanias, Description of Greece",
+    "Jon D. Mikalson, Ancient Greek Religion (2nd ed., 2010), for further reading"
+  ]
 }
