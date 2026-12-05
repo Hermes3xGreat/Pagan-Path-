@@ -20,7 +20,7 @@ fun stepBody(step: PathStep, repo: ContentRepository, traditionId: String?): Str
     return step.body.replace("{tradition}", name)
 }
 
-fun resolveStep(step: PathStep, repo: ContentRepository, traditionId: String?): StepTarget {
+fun resolveStep(step: PathStep, repo: ContentRepository, traditionId: String?, festivals: List<org.paganpath.app.data.CalendarEntry> = repo.allFestivals): StepTarget {
     val plan: TraditionPlan? = traditionId?.let { repo.onboarding.traditions[it] }
     val a = step.action
     return when {
@@ -34,7 +34,7 @@ fun resolveStep(step: PathStep, repo: ContentRepository, traditionId: String?): 
         a == "firstRite" -> plan?.firstRite?.takeIf { it.isNotBlank() }?.let { StepTarget("ritual/$it") } ?: StepTarget("plan/firstRites")
         a == "weeklyRite" -> plan?.weeklyRite?.takeIf { it.isNotBlank() }?.let { StepTarget("ritual/$it") } ?: StepTarget("plan/firstRites")
         a == "nextFestival" -> {
-            val pool = repo.allFestivals.filter { traditionId == null || it.tradition.id == traditionId }
+            val pool = festivals.filter { traditionId == null || it.tradition.id == traditionId }
             upcoming(pool, 1).firstOrNull()?.let { StepTarget("festival/${it.first.festival.id}") }
                 ?: StepTarget("calendar", isTab = true)
         }

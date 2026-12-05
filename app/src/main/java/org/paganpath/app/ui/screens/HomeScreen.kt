@@ -68,6 +68,7 @@ fun HomeScreen(
     onTogglePath: () -> Unit = {},
     onboardedAt: Long = 0L,
     onStep: (StepTarget) -> Unit = {},
+    festivals: List<org.paganpath.app.data.CalendarEntry> = repo.allFestivals,
 ) {
     val traditionId = ranking.firstOrNull()
     val level = repo.level(rank)
@@ -79,7 +80,7 @@ fun HomeScreen(
     val pathCoversStart = !pathHidden && steps.any { it.action == "intro" }
     val top = ranking.firstOrNull()?.let { repo.tradition(it) }
     val ordered = if (ranking.isEmpty()) repo.traditions else ranking.mapNotNull { repo.tradition(it) }
-    val next = upcoming(repo.allFestivals, 4)
+    val next = upcoming(festivals, 4)
     val fmt = DateTimeFormatter.ofPattern("d MMMM")
 
     LazyColumn(
@@ -93,7 +94,7 @@ fun HomeScreen(
                 rankName = level?.name,
                 onTradition = onTradition,
             )
-            val nextUp = (if (traditionId != null) upcoming(repo.allFestivals.filter { it.tradition.id == traditionId }, 1).firstOrNull() else null)
+            val nextUp = (if (traditionId != null) upcoming(festivals.filter { it.tradition.id == traditionId }, 1).firstOrNull() else null)
                 ?: next.firstOrNull()
             if (nextUp != null) {
                 val (entry, date) = nextUp
@@ -151,7 +152,7 @@ fun HomeScreen(
                         body = stepBody(step, repo, traditionId),
                         done = step.id in doneSteps,
                         onToggle = { onToggleStep(step.id) },
-                        onOpen = { onStep(resolveStep(step, repo, traditionId)) },
+                        onOpen = { onStep(resolveStep(step, repo, traditionId, festivals)) },
                     )
                 }
             }

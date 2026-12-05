@@ -33,6 +33,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import org.paganpath.app.data.ContentRepository
 import org.paganpath.app.data.Prefs
+import org.paganpath.app.data.CalendarEntry
+import org.paganpath.app.data.PERSONAL
 import org.paganpath.app.ui.theme.PaganPathTheme
 import org.paganpath.app.ui.screens.AboutScreen
 import org.paganpath.app.ui.screens.CalendarScreen
@@ -86,6 +88,13 @@ private fun AppBody(repo: ContentRepository, prefs: Prefs, ranking: List<String>
     var rank by remember { mutableStateOf(prefs.rank) }
     var doneSteps by remember { mutableStateOf(prefs.doneSteps) }
     var pathHidden by remember { mutableStateOf(prefs.pathHidden) }
+    var userEvents by remember { mutableStateOf(prefs.userEvents) }
+    var hiddenIds by remember { mutableStateOf(prefs.hiddenFestivals) }
+    // The user's calendar: built-in festivals they haven't hidden, plus their own events.
+    val calendar = remember(userEvents, hiddenIds) {
+        repo.allFestivals.filter { it.festival.id !in hiddenIds } + userEvents.map { CalendarEntry(it, PERSONAL) }
+    }
+    val hiddenEntries = remember(hiddenIds) { repo.allFestivals.filter { it.festival.id in hiddenIds } }
 
     if (!onboarded) {
         OnboardingScreen(repo) { newRanking, newRank ->
@@ -154,7 +163,7 @@ private fun AppBody(repo: ContentRepository, prefs: Prefs, ranking: List<String>
                         repo = repo,
                         ranking = ranking,
                         onTradition = { nav.navigate("tradition/$it") },
-                        onFestival = { nav.navigate("festival/$it") },
+                        onFestival = { id -> if (id.startsWith("user-")) nav.navigateTab("calendar") else nav.navigate("festival/$id") },
                         onRetakeQuiz = retake,
                         onTeachers = { nav.navigateTab("teachers") },
                         onTexts = { nav.navigateTab("texts") },
@@ -174,9 +183,32 @@ private fun AppBody(repo: ContentRepository, prefs: Prefs, ranking: List<String>
                         },
                         onboardedAt = prefs.onboardedAt,
                         onStep = go,
+                        festivals = calendar,
                     )
                 }
-                composable("calendar") { CalendarScreen(repo) { nav.navigate("festival/$it") } }
+                composable("calendar") {
+                    CalendarScreen(
+                        repo = repo,
+                        onFestival = { nav.navigate("festival/$it") },
+                        allEntries = calendar,
+                        hiddenEntries = hiddenEntries,
+                        onSaveEvent = { ev ->
+                            val next = userEvents.filter { it.id != ev.id } + ev
+                            prefs.userEvents = next
+                            userEvents = next
+                        },
+                        onDeleteEvent = { id ->
+                            val next = userEvents.filter { it.id != id }
+                            prefs.userEvents = next
+                            userEvents = next
+                        },
+                        onRestore = { id ->
+                            val next = hiddenIds - id
+                            prefs.hiddenFestivals = next
+                            hiddenIds = next
+                        },
+                    )
+                }
                 composable("texts") { TextsScreen(repo) { nav.navigate("text/$it") } }
                 composable("teachers") { TeachersScreen(repo) { nav.navigate("teacher/$it") } }
                 composable("about") {
@@ -240,7 +272,17 @@ private fun AppBody(repo: ContentRepository, prefs: Prefs, ranking: List<String>
                 composable("festival/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { entry ->
                     val id = entry.arguments?.getString("id").orEmpty()
                     repo.allFestivals.firstOrNull { it.festival.id == id }?.let {
-                        FestivalScreen(it, onBack = { nav.popBackStack() }, onTradition = { tid -> nav.navigate("tradition/$tid") })
+                        FestivalScreen(
+                            it,
+                            onBack = { nav.popBackStack() },
+                            onTradition = { tid -> nav.navigate("tradition/$tid") },
+                            onHide = {
+                                val next = hiddenIds + id
+                                prefs.hiddenFestivals = next
+                                hiddenIds = next
+                                nav.popBackStack()
+                            },
+                        )
                     }
                 }
                 composable("teacher/{id}", arguments = listOf(navArgument("id") { type = NavType.StringType })) { entry ->

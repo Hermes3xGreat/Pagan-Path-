@@ -1,5 +1,9 @@
 package org.paganpath.app.ui.screens
 
+import org.paganpath.app.data.isPersonal
+import org.paganpath.app.data.PERSONAL
+import org.paganpath.app.data.Festival
+import androidx.compose.material3.Button
 import org.paganpath.app.data.CalendarEntry
 import androidx.compose.runtime.remember
 import java.time.YearMonth
@@ -70,14 +74,27 @@ private fun ScreenTitle(title: String, subtitle: String) {
 }
 
 @Composable
-fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
+fun CalendarScreen(
+    repo: ContentRepository,
+    onFestival: (String) -> Unit,
+    allEntries: List<CalendarEntry> = repo.allFestivals,
+    hiddenEntries: List<CalendarEntry> = emptyList(),
+    onSaveEvent: (Festival) -> Unit = {},
+    onDeleteEvent: (String) -> Unit = {},
+    onRestore: (String) -> Unit = {},
+) {
+    // null = closed; an id of "" = new event, otherwise the event being edited.
+    var editing by remember { mutableStateOf<String?>(null) }
+    var showHidden by rememberSaveable { mutableStateOf(false) }
     var filter by rememberSaveable { mutableStateOf<String?>(null) }
     val today = remember { LocalDate.now() }
     var monthKey by rememberSaveable { mutableStateOf(YearMonth.from(today).toString()) }
     var selectedKey by rememberSaveable { mutableStateOf<String?>(null) }
     val month = YearMonth.parse(monthKey)
     val selected = selectedKey?.let { LocalDate.parse(it) }?.takeIf { YearMonth.from(it) == month }
-    val entries = repo.allFestivals.filter { filter == null || it.tradition.id == filter }
+    val entries = allEntries.filter { filter == null || it.tradition.id == filter }
+    val filterTraditions = if (allEntries.any { it.festival.isPersonal() }) listOf(PERSONAL) + repo.traditions else repo.traditions
+    val open: (CalendarEntry) -> Unit = { e -> if (e.festival.isPersonal()) editing = e.festival.id else onFestival(e.festival.id) }
     val byDay = festivalsByDay(entries, month)
     val undated = festivalsInMonthUndated(entries, month)
     val monthly = entries.filter { it.festival.month !in 1..12 }
@@ -90,7 +107,7 @@ fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp)) {
         item {
             ScreenTitle("Festival calendar", "The wheel of the year across six traditions")
-            TraditionFilter(repo.traditions, filter) { filter = it }
+            TraditionFilter(filterTraditions, filter) { filter = it }
             Spacer(Modifier.height(8.dp))
             MonthGrid(
                 month = month,
@@ -102,6 +119,9 @@ fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
                 onToday = { monthKey = YearMonth.from(today).toString(); selectedKey = null },
                 today = today,
             )
+            Button(onClick = { editing = "" }, modifier = Modifier.fillMaxWidth().padding(top = 12.dp)) {
+                Text(if (selected != null) "Add an event on ${selected.dayOfMonth} ${monthName(month.monthValue)}" else "Add to my calendar")
+            }
             SectionHeader(
                 if (selected != null) "${selected.dayOfMonth} ${monthName(month.monthValue)}"
                 else "In ${monthName(month.monthValue)}",
@@ -117,7 +137,7 @@ fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
                 subtitle = "${date.format(DateTimeFormatter.ofPattern("EEE d MMM"))} · ${e.tradition.name}" +
                     if (!date.isBefore(today)) " · ${daysUntilText(date, today)}" else "",
                 accent = parseHex(e.tradition.accent),
-                onClick = { onFestival(e.festival.id) },
+                onClick = { open(e) },
             )
         }
         if (selected == null && undated.isNotEmpty()) {
@@ -126,7 +146,7 @@ fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
                     title = e.festival.name,
                     subtitle = "${e.festival.dateText} · ${e.tradition.name}",
                     accent = parseHex(e.tradition.accent),
-                    onClick = { onFestival(e.festival.id) },
+                    onClick = { open(e) },
                 )
             }
         }
@@ -137,14 +157,41 @@ fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
                     title = e.festival.name,
                     subtitle = "${e.festival.dateText} · ${e.tradition.name}",
                     accent = parseHex(e.tradition.accent),
-                    onClick = { onFestival(e.festival.id) },
+                    onClick = { open(e) },
                 )
+            }
+        }
+        if (hiddenEntries.isNotEmpty()) {
+            item {
+                TextButton(onClick = { showHidden = !showHidden }) {
+                    Text(if (showHidden) "Hide the list of hidden festivals" else "Hidden festivals (${hiddenEntries.size})")
+                }
+            }
+            if (showHidden) {
+                items(hiddenEntries, key = { "h-" + it.festival.id }) { e ->
+                    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
+                        Column(Modifier.weight(1f)) {
+                            InfoCard(title = e.festival.name, subtitle = "${e.festival.dateText} · ${e.tradition.name}", accent = parseHex(e.tradition.accent))
+                        }
+                        TextButton(onClick = { onRestore(e.festival.id) }) { Text("Restore") }
+                    }
+                }
             }
         }
         item {
             NoteText("Ancient Greek, Celtic and Norse festivals followed lunar or local calendars; the dates shown are the usual modern equivalents.")
             Spacer(Modifier.height(24.dp))
         }
+    }
+    editing?.let { id ->
+        val existing = allEntries.firstOrNull { it.festival.id == id }?.festival
+        EventEditor(
+            initial = existing,
+            defaultDate = selected ?: if (month == YearMonth.from(today)) today else month.atDay(1),
+            onSave = { onSaveEvent(it); editing = null },
+            onDelete = existing?.let { { onDeleteEvent(it.id); editing = null } },
+            onDismiss = { editing = null },
+        )
     }
 }
 

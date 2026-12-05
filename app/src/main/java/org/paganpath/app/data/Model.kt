@@ -39,7 +39,14 @@ data class Festival(
     val dateText: String = "",
     val description: String = "",
     val basis: String = "historical",
+    /** For a one-off personal event: the year it happens in. 0 = every year. */
+    val year: Int = 0,
 )
+
+/** The pseudo-tradition that holds the user's own calendar events. */
+val PERSONAL = Tradition(id = "personal", name = "My calendar", subtitle = "Events you added", accent = "#E8C66A")
+
+fun Festival.isPersonal(): Boolean = id.startsWith("user-")
 
 @Serializable
 data class SacredText(

@@ -40,12 +40,15 @@ import org.paganpath.app.ui.theme.parseHex
 
 /** Festivals with a fixed day in this month, keyed by day of month. */
 fun festivalsByDay(entries: List<CalendarEntry>, month: YearMonth): Map<Int, List<CalendarEntry>> =
-    entries.filter { it.festival.month == month.monthValue && it.festival.day in 1..31 }
+    entries.filter {
+        val f = it.festival
+        f.day in 1..31 && (f.month == month.monthValue || f.month == 0) && (f.year == 0 || f.year == month.year)
+    }
         .groupBy { minOf(it.festival.day, month.lengthOfMonth()) }
 
 /** Festivals that belong to this month but have no single fixed day. */
 fun festivalsInMonthUndated(entries: List<CalendarEntry>, month: YearMonth): List<CalendarEntry> =
-    entries.filter { it.festival.month == month.monthValue && it.festival.day !in 1..31 }
+    entries.filter { it.festival.month == month.monthValue && it.festival.day !in 1..31 && (it.festival.year == 0 || it.festival.year == month.year) }
 
 @Composable
 fun MonthGrid(

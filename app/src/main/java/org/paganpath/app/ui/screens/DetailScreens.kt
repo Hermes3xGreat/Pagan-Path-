@@ -134,7 +134,7 @@ fun TextScreen(entry: TextEntry, links: Links, onBack: () -> Unit) {
 }
 
 @Composable
-fun FestivalScreen(entry: CalendarEntry, onBack: () -> Unit, onTradition: (String) -> Unit) {
+fun FestivalScreen(entry: CalendarEntry, onBack: () -> Unit, onTradition: (String) -> Unit, onHide: (() -> Unit)? = null) {
     val f = entry.festival
     val next = nextOccurrence(entry)
     DetailScaffold(f.name, onBack) {
@@ -154,6 +154,10 @@ fun FestivalScreen(entry: CalendarEntry, onBack: () -> Unit, onTradition: (Strin
         SectionHeader("About")
         Paragraph(f.description)
         TextButton(onClick = { onTradition(entry.tradition.id) }) { Text("More about the ${entry.tradition.name} tradition") }
+        if (onHide != null) {
+            TextButton(onClick = onHide) { Text("Hide from my calendar") }
+            NoteText("Hidden festivals disappear from your calendar and home screen. You can restore them at the bottom of the Calendar.")
+        }
     }
 }
 

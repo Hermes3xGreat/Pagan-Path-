@@ -1,6 +1,8 @@
 package org.paganpath.app.data
 
 import android.content.Context
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.json.Json
 
 /** Small wrapper around SharedPreferences for onboarding results. */
 class Prefs(context: Context) {
@@ -35,6 +37,18 @@ class Prefs(context: Context) {
     var onboardedAt: Long
         get() = sp.getLong("onboardedAt", 0L)
         set(v) = sp.edit().putLong("onboardedAt", v).apply()
+
+    /** Calendar events the user added themselves. */
+    var userEvents: List<Festival>
+        get() = runCatching {
+            Json { ignoreUnknownKeys = true }.decodeFromString(ListSerializer(Festival.serializer()), sp.getString("userEvents", "[]")!!)
+        }.getOrDefault(emptyList())
+        set(v) = sp.edit().putString("userEvents", Json.encodeToString(ListSerializer(Festival.serializer()), v)).apply()
+
+    /** Ids of built-in festivals the user has hidden from their calendar. */
+    var hiddenFestivals: Set<String>
+        get() = sp.getStringSet("hiddenFestivals", emptySet())!!.toSet()
+        set(v) = sp.edit().putStringSet("hiddenFestivals", v).apply()
 
     var experience: Int
         get() = sp.getInt("experience", -1)
