@@ -1,5 +1,9 @@
 package org.paganpath.app.ui.screens
 
+import org.paganpath.app.data.CalendarEntry
+import androidx.compose.runtime.remember
+import java.time.YearMonth
+import java.time.LocalDate
 import androidx.compose.ui.Alignment
 import androidx.compose.material3.RadioButton
 import androidx.compose.foundation.clickable
@@ -42,7 +46,7 @@ import org.paganpath.app.ui.SectionHeader
 import org.paganpath.app.ui.theme.parseHex
 
 @Composable
-private fun TraditionFilter(traditions: List<Tradition>, selected: String?, onSelect: (String?) -> Unit) {
+private fun TraditionFilter(traditions: List<Tradition>, selected: String?, allLabel: String = "All", onSelect: (String?) -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
@@ -50,7 +54,7 @@ private fun TraditionFilter(traditions: List<Tradition>, selected: String?, onSe
             .padding(vertical = 4.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        FilterChip(selected = selected == null, onClick = { onSelect(null) }, label = { Text("All") })
+        FilterChip(selected = selected == null, onClick = { onSelect(null) }, label = { Text(allLabel) })
         traditions.forEach { t ->
             FilterChip(selected = selected == t.id, onClick = { onSelect(if (selected == t.id) null else t.id) },
                 label = { Text(t.name) })
@@ -68,27 +72,59 @@ private fun ScreenTitle(title: String, subtitle: String) {
 @Composable
 fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
     var filter by rememberSaveable { mutableStateOf<String?>(null) }
+    val today = remember { LocalDate.now() }
+    var monthKey by rememberSaveable { mutableStateOf(YearMonth.from(today).toString()) }
+    var selectedKey by rememberSaveable { mutableStateOf<String?>(null) }
+    val month = YearMonth.parse(monthKey)
+    val selected = selectedKey?.let { LocalDate.parse(it) }?.takeIf { YearMonth.from(it) == month }
     val entries = repo.allFestivals.filter { filter == null || it.tradition.id == filter }
-    val dated = upcoming(entries, entries.size)
-    val monthly = entries.filter { nextOccurrence(it) == null }
-    val fmt = DateTimeFormatter.ofPattern("d MMM")
+    val byDay = festivalsByDay(entries, month)
+    val undated = festivalsInMonthUndated(entries, month)
+    val monthly = entries.filter { it.festival.month !in 1..12 }
+    val shown: List<Pair<CalendarEntry, Int>> = if (selected != null) {
+        byDay[selected.dayOfMonth].orEmpty().map { it to selected.dayOfMonth }
+    } else {
+        byDay.toSortedMap().flatMap { (d, list) -> list.map { it to d } }
+    }
 
-    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp)) {
         item {
-            ScreenTitle("Festival calendar", "The wheel of the year across five traditions, starting from today")
+            ScreenTitle("Festival calendar", "The wheel of the year across five traditions")
             TraditionFilter(repo.traditions, filter) { filter = it }
-        }
-        var lastHeader = ""
-        dated.forEach { (e, date) ->
-            val header = "${monthName(date.monthValue)} ${date.year}"
-            if (header != lastHeader) {
-                lastHeader = header
-                item(key = "h-$header") { SectionHeader(header) }
+            Spacer(Modifier.height(8.dp))
+            MonthGrid(
+                month = month,
+                entries = entries,
+                selected = selected,
+                onSelect = { d -> selectedKey = if (d == selected) null else d.toString() },
+                onPrev = { monthKey = month.minusMonths(1).toString(); selectedKey = null },
+                onNext = { monthKey = month.plusMonths(1).toString(); selectedKey = null },
+                onToday = { monthKey = YearMonth.from(today).toString(); selectedKey = null },
+                today = today,
+            )
+            SectionHeader(
+                if (selected != null) "${selected.dayOfMonth} ${monthName(month.monthValue)}"
+                else "In ${monthName(month.monthValue)}",
+            )
+            if (shown.isEmpty() && (selected != null || undated.isEmpty())) {
+                NoteText(if (selected != null) "No festivals on this day. Tap another day, or tap it again to see the whole month." else "No fixed festivals this month.")
             }
-            item(key = "f-${e.festival.id}") {
+        }
+        items(shown, key = { "f-" + it.first.festival.id }) { (e, d) ->
+            val date = month.atDay(d)
+            InfoCard(
+                title = e.festival.name,
+                subtitle = "${date.format(DateTimeFormatter.ofPattern("EEE d MMM"))} · ${e.tradition.name}" +
+                    if (!date.isBefore(today)) " · ${daysUntilText(date, today)}" else "",
+                accent = parseHex(e.tradition.accent),
+                onClick = { onFestival(e.festival.id) },
+            )
+        }
+        if (selected == null && undated.isNotEmpty()) {
+            items(undated, key = { "u-" + it.festival.id }) { e ->
                 InfoCard(
                     title = e.festival.name,
-                    subtitle = "${date.format(fmt)} · ${e.tradition.name} · ${daysUntilText(date)}",
+                    subtitle = "${e.festival.dateText} · ${e.tradition.name}",
                     accent = parseHex(e.tradition.accent),
                     onClick = { onFestival(e.festival.id) },
                 )
@@ -180,6 +216,9 @@ fun TeachersScreen(repo: ContentRepository, onTeacher: (String) -> Unit) {
 @Composable
 fun AboutScreen(
     levels: List<org.paganpath.app.data.Level>,
+    traditions: List<Tradition>,
+    traditionId: String?,
+    onTradition: (String?) -> Unit,
     rank: String,
     onRank: (String) -> Unit,
     onRetakeQuiz: () -> Unit,
@@ -207,6 +246,9 @@ fun AboutScreen(
             SectionHeader("Texts and translations")
             Paragraph("Hymns and prayers come from public-domain translations (Evelyn-White 1914, Bellows 1923, Carmichael 1900, Long 1862) or are new renderings made for this app from the original languages. Quotations marked 'rendering' are close modern translations. Modern prayers are labelled as such.")
             Paragraph("The Rite of Honors is the work of Eric Claussen and is included with credit.")
+            SectionHeader("Your tradition")
+            NoteText("Your tradition is featured on the home screen and sets the colours of the app.")
+            TraditionFilter(traditions, traditionId, allLabel = "None") { onTradition(it) }
             SectionHeader("Your rank")
             NoteText("Your rank sets how much guidance appears on the home screen. Everything stays open whichever you choose.")
             levels.forEach { lvl ->

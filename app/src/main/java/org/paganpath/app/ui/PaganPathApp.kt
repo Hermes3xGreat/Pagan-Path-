@@ -14,6 +14,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -32,6 +33,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import org.paganpath.app.data.ContentRepository
 import org.paganpath.app.data.Prefs
+import org.paganpath.app.ui.theme.PaganPathTheme
 import org.paganpath.app.ui.screens.AboutScreen
 import org.paganpath.app.ui.screens.CalendarScreen
 import org.paganpath.app.ui.screens.FestivalScreen
@@ -65,8 +67,21 @@ private val TABS = listOf(
 
 @Composable
 fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
-    var onboarded by remember { mutableStateOf(prefs.onboarded) }
     var ranking by remember { mutableStateOf(prefs.ranking) }
+    // The chosen tradition sets the colours of the whole app.
+    PaganPathTheme(traditionId = ranking.firstOrNull()) {
+        Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            AppBody(repo, prefs, ranking) { newRanking ->
+                prefs.ranking = newRanking
+                ranking = newRanking
+            }
+        }
+    }
+}
+
+@Composable
+private fun AppBody(repo: ContentRepository, prefs: Prefs, ranking: List<String>, setRanking: (List<String>) -> Unit) {
+    var onboarded by remember { mutableStateOf(prefs.onboarded) }
     var introSeen by remember { mutableStateOf(prefs.introSeen) }
     var rank by remember { mutableStateOf(prefs.rank) }
     var doneSteps by remember { mutableStateOf(prefs.doneSteps) }
@@ -75,11 +90,10 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
     if (!onboarded) {
         OnboardingScreen(repo) { newRanking, newRank ->
             // A skipped quiz stores no ranking, so Home shows every tradition equally.
-            prefs.ranking = newRanking
+            setRanking(newRanking)
             prefs.rank = newRank
             if (prefs.onboardedAt == 0L) prefs.onboardedAt = System.currentTimeMillis()
             prefs.onboarded = true
-            ranking = newRanking
             rank = newRank
             onboarded = true
         }
@@ -168,6 +182,11 @@ fun PaganPathApp(repo: ContentRepository, prefs: Prefs) {
                 composable("about") {
                     AboutScreen(
                         levels = repo.quiz.levels,
+                        traditions = repo.traditions,
+                        traditionId = traditionId,
+                        onTradition = { id ->
+                            setRanking(if (id == null) emptyList() else listOf(id) + ranking.filter { it != id })
+                        },
                         rank = rank,
                         onRank = {
                             prefs.rank = it
