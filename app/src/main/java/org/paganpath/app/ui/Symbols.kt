@@ -22,7 +22,7 @@ import kotlin.math.sin
 /**
  * Vector symbols for each tradition, drawn on a 100 x 100 grid:
  * norse = valknut, celtic = triskele, hellenic = tetractys, slavic = kolovrat,
- * roman = laurel wreath, "emblem" (and anything else) = thunderbolt.
+ * roman = laurel wreath, egyptian = ankh, "emblem" (and anything else) = thunderbolt.
  */
 @Composable
 fun TraditionSymbol(id: String?, color: Color, modifier: Modifier = Modifier, size: Dp = 40.dp, glow: Boolean = true) {
@@ -135,6 +135,12 @@ private fun DrawScope.drawSymbol(id: String, c: Color, u: Float, extra: Float) {
                 path.quadraticBezierTo((50f + 20f * cos(mid)) * u, (54f + 20f * sin(mid)) * u, 50f * u, 54f * u)
                 drawPath(path, c, style = s)
             }
+        }
+        "egyptian" -> { // Ankh: the sign of life
+            val s = stroke(6.5f)
+            drawOval(c, topLeft = p(37f, 6f), size = Size(26f * u, 32f * u), style = s)
+            drawLine(c, p(50f, 38f), p(50f, 94f), s.width, StrokeCap.Round)
+            drawLine(c, p(24f, 46f), p(76f, 46f), s.width, StrokeCap.Round)
         }
         "emblem" -> { // Thunderbolt: a spindle with forked lightning to each side
             val s = stroke(3f)

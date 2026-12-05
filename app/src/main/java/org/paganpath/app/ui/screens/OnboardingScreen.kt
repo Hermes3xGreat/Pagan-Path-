@@ -77,7 +77,7 @@ fun OnboardingScreen(repo: ContentRepository, onFinished: (ranking: List<String>
                     modifier = Modifier.align(Alignment.CenterHorizontally))
                 Spacer(Modifier.height(8.dp))
                 Text(
-                    "The ancestral religions of Europe: Norse and Germanic, Celtic, Hellenic, Slavic and Roman. Rituals, festivals, history, hymns, prayers and the wisdom of the ancient teachers.",
+                    "The ancestral religions of Europe and Egypt: Norse and Germanic, Celtic, Hellenic, Slavic, Roman and Egyptian. Rituals, festivals, history, hymns, prayers and the wisdom of the ancient teachers.",
                     style = MaterialTheme.typography.bodyLarge, textAlign = TextAlign.Center,
                 )
                 Spacer(Modifier.height(24.dp))

@@ -1,0 +1,350 @@
+{
+  "id": "egyptian",
+  "name": "Egyptian",
+  "subtitle": "Kemetic religion · the religion of the Two Lands",
+  "region": "The Nile valley, and across the Greek and Roman world",
+  "accent": "#3CCFE0",
+  "summary": "The religion of ancient Egypt, practised for over three thousand years: keeping maat (truth, balance and right order) against chaos, daily care of the gods in their temples, and a rich hope for life after death through Osiris. In Greek and Roman times the cults of Isis and Serapis spread across Europe, and Egypt became, for the philosophers, the homeland of ancient wisdom.",
+  "evidence": "Egyptian religion is one of the best documented religions of the ancient world: the Pyramid Texts (c. 2400 BCE), Coffin Texts and Book of the Dead, temple inscriptions such as those at Edfu and Dendera that record the daily ritual, festival calendars, hymns, wisdom books and thousands of letters, stelae and offering tables. Greek writers add outside views: Herodotus (Histories II), Plutarch (On Isis and Osiris) and the Neoplatonist Iamblichus (On the Mysteries). Household religion is less recorded than temple religion, so home rites today are partly reconstructed.",
+  "history": [
+    {
+      "title": "The Two Lands",
+      "body": "Egyptian religion took shape before the first kings united Upper and Lower Egypt around 3100 BCE. Each town had its own gods, and over time they were linked into families and great creation stories: at Heliopolis the sun god Atum-Ra made the world from the waters of Nun; at Memphis Ptah created it by thought and word. The king stood between gods and people, responsible for keeping maat in the land."
+    },
+    {
+      "title": "Temples and the daily ritual",
+      "body": "A temple was a house of the god, not a meeting place for worshippers. Each dawn a priest broke the seal of the shrine, woke the god's image with hymns, washed, clothed and anointed it, and offered food, which was later 'reverted' and shared among the temple staff. Ordinary people met the gods at festivals, when the images left the temple in their barques, and at small household shrines to gods such as Bes, Taweret and the family ancestors."
+    },
+    {
+      "title": "Osiris and the afterlife",
+      "body": "Osiris, murdered by his brother Set and restored by Isis, became king of the dead and the model of every soul's resurrection. The dead were judged in the Hall of the Two Truths, where the heart was weighed against the feather of Maat. Funerary texts, first for kings, later for anyone who could afford them, guided the soul through the underworld (the Duat) to become an akh, a 'transfigured spirit'."
+    },
+    {
+      "title": "Isis and Serapis in Europe",
+      "body": "After Alexander the Great, the Ptolemies promoted Serapis, a Greek-Egyptian god of healing and the underworld, alongside Isis. Their cults spread across the Mediterranean: Isis had temples at Pompeii, Rome, London and on the Danube, and Apuleius' Golden Ass (2nd c. CE) ends with a moving account of initiation into her mysteries. The Navigium Isidis, the blessing of the sea on 5 March, was celebrated in Roman ports."
+    },
+    {
+      "title": "Thoth, Hermes and the philosophers",
+      "body": "Greeks identified Thoth, god of writing and wisdom, with Hermes, and from this came Hermes Trismegistus, 'thrice-greatest', the teacher of the Hermetic writings composed in Roman Egypt. Plato tells stories set in Egyptian Sais; Plotinus was born in Egypt; and Iamblichus, writing as the Egyptian priest Abammon, defended temple ritual in On the Mysteries. For the Renaissance, Egypt was the source of the 'ancient theology'."
+    },
+    {
+      "title": "The end and the revival",
+      "body": "Christianity spread through Egypt from the 2nd century. Temples were closed under Theodosius (391 CE), and the last known hieroglyphic inscription was carved at Philae in 394. The Isis temple at Philae was finally closed around 537 under Justinian. Since the 1970s, Kemetic groups have revived the worship of the Egyptian gods, some as reconstructionists working from the sources and others in freer, modern forms."
+    }
+  ],
+  "deities": [
+    {
+      "name": "Ra",
+      "altNames": "Re, Atum-Ra, Ra-Horakhty",
+      "domain": "The sun, creation, kingship",
+      "description": "The sun god who sails the sky by day and the underworld by night, renewing creation each dawn by defeating the serpent Apep. Heliopolis was his great cult centre, and every king was called 'Son of Ra'.",
+      "art": "art/ra.webp"
+    },
+    {
+      "name": "Osiris",
+      "altNames": "Wsir, Wennefer",
+      "domain": "The dead, resurrection, the Nile's flood",
+      "description": "King of the dead and judge of souls. Killed by Set and restored by Isis, he stands for the life that returns each year with the flood and the grain. His mysteries were celebrated at Abydos in the month of Khoiak.",
+      "art": "art/osiris.webp"
+    },
+    {
+      "name": "Isis",
+      "altNames": "Aset",
+      "domain": "Magic, motherhood, kingship, protection",
+      "description": "Wife of Osiris and mother of Horus, the most powerful of magicians, who gathered her husband's body and protected her son in the marshes. Her worship spread across the Roman Empire, and she was hailed as 'Isis of ten thousand names'.",
+      "art": "art/isis.webp"
+    },
+    {
+      "name": "Horus",
+      "altNames": "Heru",
+      "domain": "Kingship, the sky, protection",
+      "description": "The falcon god, son of Isis and Osiris, who won the throne of Egypt from Set. The living king was Horus on earth. His eyes are the sun and moon, and the healed Eye of Horus (wedjat) became a powerful protective amulet.",
+      "art": "art/horus.webp"
+    },
+    {
+      "name": "Thoth",
+      "altNames": "Djehuty; Hermes (Greek)",
+      "domain": "Writing, wisdom, the moon, measurement",
+      "description": "Ibis-headed scribe of the gods, inventor of writing, keeper of time and recorder at the judgement of the dead. Greeks saw him as Hermes, and from him came Hermes Trismegistus of the Hermetic writings.",
+      "art": "art/thoth.webp"
+    },
+    {
+      "name": "Anubis",
+      "altNames": "Anpu, Inpu",
+      "domain": "Embalming, cemeteries, guide of souls",
+      "description": "Jackal-headed god of the necropolis who presided over embalming and led the dead to judgement, where he tended the scales that weighed the heart.",
+      "art": "art/anubis.webp"
+    },
+    {
+      "name": "Ptah",
+      "altNames": "",
+      "domain": "Craftsmen, creation by word",
+      "description": "Creator god of Memphis, patron of craftsmen and builders. The Memphite Theology says he made the world by conceiving it in his heart and speaking it with his tongue.",
+      "art": "art/ptah.webp"
+    },
+    {
+      "name": "Hathor",
+      "altNames": "Hwt-Hor",
+      "domain": "Love, music, joy, the sky, the West",
+      "description": "Cow-horned goddess of love, music, dance and drunkenness, the 'Golden One', and the lady of the West who welcomed the dead. Her great temple is at Dendera.",
+      "art": "art/hathor.webp"
+    },
+    {
+      "name": "Sekhmet",
+      "altNames": "",
+      "domain": "War, plague, healing",
+      "description": "The lioness, 'the Powerful One', the fiery Eye of Ra sent to punish humankind and calmed with beer dyed red. Her priests were also physicians, for the goddess who brought plague could take it away.",
+      "art": "art/sekhmet.webp"
+    },
+    {
+      "name": "Bastet",
+      "altNames": "Bast",
+      "domain": "Home, cats, joy, protection",
+      "description": "Cat goddess of Bubastis, protector of the home and of women. Herodotus describes her festival as the largest in Egypt, with crowds sailing to Bubastis singing and drinking.",
+      "art": "art/bastet.webp"
+    },
+    {
+      "name": "Nephthys",
+      "altNames": "Nebet-Het",
+      "domain": "Mourning, protection of the dead",
+      "description": "Sister of Isis and Osiris, 'Lady of the House', who mourned Osiris with Isis. The two sisters appear as kites guarding the coffin and protecting the dead.",
+      "art": "art/nephthys.webp"
+    },
+    {
+      "name": "Sobek",
+      "altNames": "Sebek",
+      "domain": "The Nile, crocodiles, fertility",
+      "description": "Crocodile god of the river and its strength, worshipped in the Fayum and at Kom Ombo, where sacred crocodiles were kept and mummified.",
+      "art": "art/sobek.webp"
+    },
+    {
+      "name": "Khnum",
+      "altNames": "",
+      "domain": "Creation, the source of the Nile",
+      "description": "Ram-headed god of Elephantine who shaped each child and its ka on his potter's wheel, and guarded the caverns where the flood was believed to rise.",
+      "art": "art/khnum.webp"
+    },
+    {
+      "name": "Amun",
+      "altNames": "Amun-Ra",
+      "domain": "The hidden one, kingship, Thebes",
+      "description": "'The Hidden One', god of Thebes, joined with Ra as king of the gods in the New Kingdom. His temple at Karnak was the largest religious building of the ancient world."
+    },
+    {
+      "name": "Maat",
+      "altNames": "Ma'at",
+      "domain": "Truth, justice, cosmic order",
+      "description": "Goddess and principle of truth, balance and right order, shown with an ostrich feather. Kings 'offered maat' to the gods, and the heart of every person was weighed against her feather."
+    }
+  ],
+  "rituals": [
+    {
+      "id": "egyptian-shrine",
+      "title": "Daily shrine offering",
+      "summary": "A short household version of the temple's morning ritual: purify, wake the god, offer, and share the offering.",
+      "basis": "reconstructed",
+      "basisNote": "The temple daily ritual is recorded in detail (e.g. the Abydos temple of Seti I and Papyrus Berlin 3055). Household shrines and offerings are attested at Deir el-Medina and Amarna. This simplified home form is a modern adaptation used by Kemetic practitioners.",
+      "materials": [
+        "A small shrine, shelf or box with an image or symbol of the god",
+        "Water with a little natron or salt for purification",
+        "Incense",
+        "A candle or lamp",
+        "A small offering: bread, beer or water, fruit or flowers"
+      ],
+      "steps": [
+        "Wash your hands and face with the natron water, and rinse your mouth.",
+        "Light the lamp and incense.",
+        "Open the shrine and greet the god: 'Awake in peace, (name), awake in peace! Your face is lit by the dawn.'",
+        "Present the offering, raising it before the image: 'An offering which the king gives: bread and beer, every good and pure thing, for you, (name).'",
+        "Speak a hymn or your own words of praise, and any request.",
+        "Let the god receive the offering for a few minutes; then say 'The god is satisfied with this offering' and withdraw it.",
+        "Close the shrine. Eat or drink the offering yourself (the 'reversion of offerings'), or return it to the earth.",
+        "Walk backwards from the shrine, symbolically sweeping away your footprints."
+      ],
+      "why": [
+        "Purity (wab) was required before approaching a god; priests washed with natron water and chewed natron to purify the mouth.",
+        "Light and incense (senetjer, 'divine-making') made the space holy and the god present.",
+        "Each dawn the temple priests sang 'Awake in peace' to wake the god, echoing the sunrise.",
+        "The hetep-di-nesu, 'an offering which the king gives', is the classic Egyptian offering formula; in theory every offering came through the king.",
+        "Hymns were the heart of worship; Egyptians also prayed in their own words, as many votive stelae show.",
+        "The god receives the essence of the offering, not the food itself.",
+        "In temples, food offered to the gods was 'reverted' and then eaten by the priests: nothing was wasted.",
+        "At the end of the temple rite the priest swept away his footprints as he left the sanctuary."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "egyptian-akh",
+      "title": "Offering to the ancestors (akhu)",
+      "summary": "Honouring the family dead with an offering, their names, and if you wish a letter.",
+      "basis": "historical",
+      "basisNote": "Offerings to the dead at tomb chapels and household busts of ancestors ('excellent spirits of Ra') are well attested, as are 'Letters to the Dead' written on bowls and left at tombs. Speaking the name of the dead was believed to keep them alive.",
+      "materials": [
+        "A photograph or the written names of your ancestors",
+        "Water and a little bread or cake",
+        "A candle"
+      ],
+      "steps": [
+        "Light the candle before the names or photographs.",
+        "Pour water: 'Water for you, (name), cool water for your ka.'",
+        "Offer the bread: 'Bread for you, (name), that you may live.'",
+        "Speak each name aloud, and say something good about them.",
+        "If you wish, write a letter to an ancestor, telling them your news or asking their help, and leave it on the shrine.",
+        "Thank them, and share the offering afterwards or return it to the earth."
+      ],
+      "why": [
+        "Light was offered to the dead and guided them in the underworld.",
+        "Cool water and libations refreshed the dead; tomb inscriptions ask passers-by to pour water.",
+        "Bread and beer were the basic offerings 'for the ka', the life-force of the person.",
+        "'To speak the name of the dead is to make them live again' was a central Egyptian belief.",
+        "Letters to the Dead show that families asked their ancestors to help in disputes, illness and childbirth.",
+        "As in the temple, offerings were shared afterwards, not wasted."
+      ],
+      "script": "",
+      "credit": ""
+    },
+    {
+      "id": "egyptian-maat",
+      "title": "Evening reflection on maat",
+      "summary": "A short nightly practice: examine the day against the declarations of the Hall of Judgement.",
+      "basis": "modern",
+      "basisNote": "A modern practice built on Book of the Dead chapter 125, the 'Negative Confession'. The ancient text was spoken by the dead before the gods; here it is used as a guide for living rightly.",
+      "materials": [
+        "A quiet place",
+        "Optional: a feather or image of Maat, and a candle"
+      ],
+      "steps": [
+        "Sit quietly and light the candle if you have one.",
+        "Read a few declarations from the Negative Confession (in Texts).",
+        "Think over your day: where you kept maat, and where you fell short.",
+        "Resolve one thing to set right tomorrow.",
+        "End: 'I have done maat. I live by maat.'"
+      ],
+      "why": [
+        "Quiet and light mark a sacred time.",
+        "The declarations name concrete wrongs: harming others, cheating, oppression, causing pain.",
+        "Egyptian wisdom books stress honest self-examination and the weighing of the heart.",
+        "Maat was something done, not only believed: setting things right restores order.",
+        "Kings and ordinary people alike claimed to have 'done maat'."
+      ],
+      "script": "",
+      "credit": ""
+    }
+  ],
+  "festivals": [
+    {
+      "id": "wep-ronpet",
+      "name": "Wep Ronpet (New Year)",
+      "month": 8,
+      "day": 29,
+      "dateText": "29 August (Alexandrian calendar); many modern Kemetics keep it at the rising of Sirius in July or August",
+      "description": "'The Opening of the Year', celebrated with the return of the star Sopdet (Sirius) and the coming of the Nile flood. Lamps were lit and gifts exchanged.",
+      "basis": "historical"
+    },
+    {
+      "id": "wag-thoth",
+      "name": "Wag Festival and Feast of Thoth",
+      "month": 9,
+      "day": 15,
+      "dateText": "15–16 September (18–19 Thoth)",
+      "description": "A festival for the dead, when offerings were brought to tombs and little paper boats floated on water, followed by the feast of Thoth.",
+      "basis": "historical"
+    },
+    {
+      "id": "tekh",
+      "name": "Feast of Drunkenness (Tekh)",
+      "month": 9,
+      "day": 17,
+      "dateText": "17 September (20 Thoth)",
+      "description": "Hathor's festival of music, beer and celebration, recalling how Sekhmet's rage was calmed with red-dyed beer and she became the gentle Hathor.",
+      "basis": "historical"
+    },
+    {
+      "id": "opet",
+      "name": "Opet Festival",
+      "month": 10,
+      "day": 12,
+      "dateText": "Mid-October (month of Paophi)",
+      "description": "At Thebes the images of Amun, Mut and Khonsu sailed from Karnak to Luxor temple, renewing the god's union with the king. Up to 27 days of celebration in the New Kingdom.",
+      "basis": "historical"
+    },
+    {
+      "id": "khoiak",
+      "name": "Mysteries of Osiris (Khoiak)",
+      "month": 12,
+      "day": 16,
+      "dateText": "16–26 December (Khoiak 20–30)",
+      "description": "Osiris' death and resurrection were re-enacted: 'Osiris gardens' of grain sprouted from earth in the shape of the god, and the raising of the djed pillar on the last day marked his restoration.",
+      "basis": "historical"
+    },
+    {
+      "id": "navigium-isidis",
+      "name": "Navigium Isidis",
+      "month": 3,
+      "day": 5,
+      "dateText": "5 March",
+      "description": "The Roman festival of Isis, protector of sailors, opening the sailing season with a procession to the sea and the launch of a ship laden with offerings. Described by Apuleius.",
+      "basis": "historical"
+    },
+    {
+      "id": "valley-feast",
+      "name": "Beautiful Feast of the Valley",
+      "month": 6,
+      "day": 0,
+      "dateText": "New moon of Payni (late May or June)",
+      "description": "Amun crossed the Nile to visit the temples of western Thebes, and families feasted at the tombs of their ancestors through the night.",
+      "basis": "historical"
+    },
+    {
+      "id": "lunar-days",
+      "name": "New moon and full moon days",
+      "month": 0,
+      "day": 0,
+      "dateText": "Every month",
+      "description": "The days of the lunar month each had their own festivals; the new moon (pesdjentyu) and full moon were especially holy, and temple feasts were often set by them.",
+      "basis": "historical"
+    }
+  ],
+  "texts": [
+    {
+      "id": "aten-hymn",
+      "title": "Hymn to the Aten (excerpt)",
+      "kind": "hymn",
+      "source": "Tomb of Ay, Amarna, c. 1340 BCE",
+      "translator": "Alfred Wiedemann, Religion of the Ancient Egyptians (1897), pp. 40–41",
+      "license": "Public domain",
+      "body": "Beauteous is thy resplendent appearing on the horizon of heaven,\nO Aten, who livest and art the beginning of life!\nWhen thou risest on the horizon of the east thou fillest every land with thy beauties;\nFair shining art thou, great and radiant, high above the earth,\nThy beams encompass the lands to the measure of all that thou hast made.\n\nLight is the earth when thou risest on the horizon and shinest as Aten by day; darkness flees;\nThou sendest forth thy rays and the world is full of joy day by day.\nThey (men) awake, standing on their feet;\nThey purify their limbs, they take their garments\nAnd uplift their hands in adoration, because thou illuminatest the whole earth.\n\nThe birds fly out of their nests, their outspread wings praise thee.\nAll flocks leap on their feet, birds and all fowl live; thou risest for them.\nBarks go up and down stream, thy road (the Nile) is opened at thy rising;\nThe fish in the river rise to the surface towards thy face, and thy rays penetrate the great waters.",
+      "note": "The great hymn of Akhenaten's reign to the sun disc, one of the masterpieces of Egyptian poetry. Its praise of the sun as giver of all life has often been compared with Psalm 104."
+    },
+    {
+      "id": "negative-confession",
+      "title": "The Declarations of Innocence (Negative Confession, excerpt)",
+      "kind": "prayer",
+      "source": "Book of the Dead, chapter 125, Papyrus of Nu",
+      "translator": "E. A. Wallis Budge, The Book of the Dead (1898), p. 191",
+      "license": "Public domain",
+      "body": "In truth I have come to thee, and I have brought Maāt (i. e., right and truth) to thee, and I have destroyed wickedness for thee.\n\nI have not oppressed the members of my family, I have not wrought evil in the place of right and truth. I have had no knowledge of worthless men. I have not wrought evil.\n\nI have not ill-treated servants. I have not defrauded the oppressed one of his property. I have not done that which is an abomination unto the gods. I have not caused pain. I have made no man to suffer hunger. I have made no one to weep. I have done no murder.\n\nI have not defrauded the temples of their oblations. I have neither added to nor filched away land. I have not encroached upon the fields [of others]. I have not added to the weights of the scales [to cheat the seller].\n\nI am pure. I am pure. I am pure. I am pure.",
+      "note": "Spoken by the dead in the Hall of Double Maāti before Osiris and the forty-two judges. It is one of the clearest statements of ancient Egyptian ethics."
+    },
+    {
+      "id": "hetep-di-nesu",
+      "title": "The Offering Formula (hetep-di-nesu)",
+      "kind": "prayer",
+      "source": "Standard formula on offering tables, stelae and tomb walls, from the Old Kingdom onward",
+      "translator": "Rendering prepared for Pagan Path from the Egyptian",
+      "license": "Free to use",
+      "body": "An offering which the king gives,\nand Osiris, lord of Busiris, great god, lord of Abydos,\nand Anubis upon his mountain:\nan invocation offering of bread and beer, oxen and fowl,\nalabaster and linen, incense and oil,\nand every good and pure thing on which a god lives,\nfor the ka of (name).",
+      "note": "The most common prayer in ancient Egypt. Reciting it, the 'coming forth at the voice', was believed to provide the offerings even when no food was present."
+    }
+  ],
+  "sources": [
+    "The Pyramid Texts, Coffin Texts and Book of the Dead",
+    "Temple inscriptions of Edfu, Dendera and Abydos",
+    "Herodotus, Histories, Book II",
+    "Plutarch, On Isis and Osiris",
+    "Apuleius, The Golden Ass, Book XI",
+    "Iamblichus, On the Mysteries",
+    "E. A. Wallis Budge, The Book of the Dead (1898); Alfred Wiedemann, Religion of the Ancient Egyptians (1897)"
+  ]
+}

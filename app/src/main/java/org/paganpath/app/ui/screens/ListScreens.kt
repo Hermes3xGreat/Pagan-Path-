@@ -89,7 +89,7 @@ fun CalendarScreen(repo: ContentRepository, onFestival: (String) -> Unit) {
 
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp)) {
         item {
-            ScreenTitle("Festival calendar", "The wheel of the year across five traditions")
+            ScreenTitle("Festival calendar", "The wheel of the year across six traditions")
             TraditionFilter(repo.traditions, filter) { filter = it }
             Spacer(Modifier.height(8.dp))
             MonthGrid(
@@ -228,7 +228,7 @@ fun AboutScreen(
     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp)) {
         item {
             ScreenTitle("About Pagan Path", "Version 0.1")
-            Paragraph("Pagan Path is a guide to the pre-Christian religions of Europe for anyone who honours, or wants to learn about, the old gods: Norse and Germanic, Celtic, Hellenic, Slavic and Roman.")
+            Paragraph("Pagan Path is a guide to the pre-Christian religions of Europe and ancient Egypt for anyone who honours, or wants to learn about, the old gods: Norse and Germanic, Celtic, Hellenic, Slavic, Roman and Egyptian.")
             TextButton(onClick = onIntro) { Text("Read the introduction to paganism") }
             TextButton(onClick = onMisconceptions) { Text("Common misconceptions") }
             SectionHeader("History and reconstruction")

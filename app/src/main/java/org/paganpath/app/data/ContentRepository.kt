@@ -55,6 +55,6 @@ class ContentRepository(context: Context) {
     }
 
     companion object {
-        val TRADITION_FILES = listOf("norse", "celtic", "hellenic", "slavic", "roman")
+        val TRADITION_FILES = listOf("norse", "celtic", "hellenic", "slavic", "roman", "egyptian")
     }
 }

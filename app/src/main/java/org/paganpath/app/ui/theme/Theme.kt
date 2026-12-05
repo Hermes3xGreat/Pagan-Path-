@@ -42,6 +42,8 @@ val Palettes: Map<String, TraditionPalette> = mapOf(
     "slavic" to TraditionPalette(Color(0xFF110C0B), Color(0xFF1D1513), Color(0xFF2A1E1B), Color(0xFFEE6046), Color(0xFFE8C66A), Color(0xFFD6C2B8), Color(0xFF684840), "✶"),
     // Laurel green.
     "roman" to TraditionPalette(Color(0xFF0C100C), Color(0xFF151C16), Color(0xFF1F2920), Color(0xFF74C77C), Color(0xFFE8C66A), Color(0xFFC2CFBF), Color(0xFF4A604B), "SPQR"),
+    // Ankh turquoise, the colour of Egyptian faience.
+    "egyptian" to TraditionPalette(Color(0xFF0A1012), Color(0xFF131C1F), Color(0xFF1C292D), Color(0xFF3CCFE0), Color(0xFFE8C66A), Color(0xFFB8CDD1), Color(0xFF41606A), "☥"),
 )
 
 private fun schemeFor(p: TraditionPalette) = darkColorScheme(

@@ -1,455 +1,515 @@
 {
- "paths": {
-  "seeker": {
-   "title": "First steps",
-   "intro": "Work through these at your own pace. Tap a step to open it, and tick it off when you're done.",
-   "steps": [
-    {
-     "id": "intro",
-     "title": "Read the introduction to paganism",
-     "body": "What the old religions were, and how they came to be called evil.",
-     "action": "intro"
+  "paths": {
+    "seeker": {
+      "title": "First steps",
+      "intro": "Work through these at your own pace. Tap a step to open it, and tick it off when you're done.",
+      "steps": [
+        {
+          "id": "intro",
+          "title": "Read the introduction to paganism",
+          "body": "What the old religions were, and how they came to be called evil.",
+          "action": "intro"
+        },
+        {
+          "id": "myths",
+          "title": "Clear up common misconceptions",
+          "body": "Devil worship, the Burning Times, Stonehenge and more.",
+          "action": "myths"
+        },
+        {
+          "id": "glossary",
+          "title": "Learn the key words",
+          "body": "Offering, libation, blót, khernips, lararium and other terms you'll meet.",
+          "action": "glossary"
+        },
+        {
+          "id": "primer",
+          "title": "Meet {tradition}",
+          "body": "Who the people were, their gods, and what worship looked like.",
+          "action": "tradition"
+        },
+        {
+          "id": "respect",
+          "title": "Respect and safety",
+          "body": "Fire safety, caring for natural places, and approaching the gods without fear.",
+          "action": "page:respect"
+        },
+        {
+          "id": "shrine",
+          "title": "Set up a simple shrine",
+          "body": "A shelf, a candle and a bowl are enough to begin.",
+          "action": "page:shrine"
+        },
+        {
+          "id": "firstrite",
+          "title": "Your first rite",
+          "body": "The simplest offering, with a note on why each step is done.",
+          "action": "firstRite"
+        },
+        {
+          "id": "festival",
+          "title": "Your first festival",
+          "body": "The next festival on the calendar and what to do on the day.",
+          "action": "nextFestival"
+        },
+        {
+          "id": "reading",
+          "title": "Beginner reading",
+          "body": "A few accessible books and texts to start with.",
+          "action": "list:beginnerReading"
+        }
+      ]
     },
-    {
-     "id": "myths",
-     "title": "Clear up common misconceptions",
-     "body": "Devil worship, the Burning Times, Stonehenge and more.",
-     "action": "myths"
+    "student": {
+      "title": "Study & practice",
+      "intro": "A path to deepen your knowledge and build a regular practice.",
+      "steps": [
+        {
+          "id": "history",
+          "title": "History in depth",
+          "body": "The full history of {tradition} and what the evidence says.",
+          "action": "tradition"
+        },
+        {
+          "id": "readingplan",
+          "title": "Primary sources reading plan",
+          "body": "The core texts in a suggested order.",
+          "action": "list:readingPlan"
+        },
+        {
+          "id": "weekly",
+          "title": "A weekly practice",
+          "body": "One household rite each week, and the monthly holy days where your tradition has them.",
+          "action": "weeklyRite"
+        },
+        {
+          "id": "wheel",
+          "title": "The wheel of the year",
+          "body": "Every festival, starting from today.",
+          "action": "calendar"
+        },
+        {
+          "id": "intermediate",
+          "title": "Intermediate rites",
+          "body": "Rites to try once the household offering feels natural.",
+          "action": "list:intermediateRites"
+        },
+        {
+          "id": "teachers",
+          "title": "Teachers to study",
+          "body": "Thinkers and seers whose teachings shaped the tradition.",
+          "action": "list:teachers"
+        }
+      ]
     },
-    {
-     "id": "glossary",
-     "title": "Learn the key words",
-     "body": "Offering, libation, blót, khernips, lararium and other terms you'll meet.",
-     "action": "glossary"
-    },
-    {
-     "id": "primer",
-     "title": "Meet {tradition}",
-     "body": "Who the people were, their gods, and what worship looked like.",
-     "action": "tradition"
-    },
-    {
-     "id": "respect",
-     "title": "Respect and safety",
-     "body": "Fire safety, caring for natural places, and approaching the gods without fear.",
-     "action": "page:respect"
-    },
-    {
-     "id": "shrine",
-     "title": "Set up a simple shrine",
-     "body": "A shelf, a candle and a bowl are enough to begin.",
-     "action": "page:shrine"
-    },
-    {
-     "id": "firstrite",
-     "title": "Your first rite",
-     "body": "The simplest offering, with a note on why each step is done.",
-     "action": "firstRite"
-    },
-    {
-     "id": "festival",
-     "title": "Your first festival",
-     "body": "The next festival on the calendar and what to do on the day.",
-     "action": "nextFestival"
-    },
-    {
-     "id": "reading",
-     "title": "Beginner reading",
-     "body": "A few accessible books and texts to start with.",
-     "action": "list:beginnerReading"
+    "practitioner": {
+      "title": "For practitioners",
+      "intro": "Everything is open; here are the deeper resources.",
+      "steps": [
+        {
+          "id": "liturgies",
+          "title": "Full liturgies",
+          "body": "Complete rites with evidence notes and sources.",
+          "action": "list:liturgies"
+        },
+        {
+          "id": "leading",
+          "title": "Leading group rites",
+          "body": "Roles, preparation and holding a community rite.",
+          "action": "page:leading"
+        },
+        {
+          "id": "sources",
+          "title": "Sources and evidence",
+          "body": "Each tradition's evidence note and source list.",
+          "action": "tradition"
+        },
+        {
+          "id": "calendar",
+          "title": "Festival calendar",
+          "body": "All festivals across the six traditions.",
+          "action": "calendar"
+        }
+      ]
     }
-   ]
   },
-  "student": {
-   "title": "Study & practice",
-   "intro": "A path to deepen your knowledge and build a regular practice.",
-   "steps": [
-    {
-     "id": "history",
-     "title": "History in depth",
-     "body": "The full history of {tradition} and what the evidence says.",
-     "action": "tradition"
+  "tips": [
+    "Begin small. A single candle lit with intention is a real offering.",
+    "Greet the sun in the morning, as the Pythagoreans did, or the land-spirits as you leave your door.",
+    "Before sleep, ask the three questions of the Golden Verses: Where have I transgressed? What have I done? What duty have I left undone?",
+    "Learn the names of a few gods of your tradition and what they are honoured for.",
+    "Pour a little of your drink out for the gods or ancestors before your evening meal.",
+    "Look up which festival is coming next and plan something simple for it.",
+    "Remember your ancestors by name. Remembering the dead is one of the oldest acts of piety."
+  ],
+  "traditions": {
+    "norse": {
+      "firstRite": "norse-landspirits",
+      "weeklyRite": "norse-blot",
+      "intermediateRites": [
+        "norse-blot",
+        "norse-sumbel"
+      ],
+      "liturgies": [
+        "norse-sumbel",
+        "norse-blot"
+      ],
+      "teachers": [
+        "volva"
+      ],
+      "beginnerReading": [
+        {
+          "title": "The Norse Myths",
+          "detail": "Kevin Crossley-Holland (1980). Clear, faithful retellings of the main myths."
+        },
+        {
+          "title": "The Poetic Edda",
+          "detail": "Translated by Jackson Crawford (2015), plain modern English; or Bellows (1923), free online."
+        },
+        {
+          "title": "Hávamál",
+          "detail": "The sayings of Odin: start with the selections in the Texts tab.",
+          "textId": "havamal-fame"
+        }
+      ],
+      "readingPlan": [
+        {
+          "title": "Hávamál",
+          "detail": "Odin's wisdom on hospitality, friendship and fame.",
+          "textId": "havamal-fame"
+        },
+        {
+          "title": "Völuspá",
+          "detail": "The seeress's prophecy of creation and Ragnarök (Poetic Edda)."
+        },
+        {
+          "title": "Prose Edda: Gylfaginning",
+          "detail": "Snorri Sturluson's guide to the gods and the cosmos (c. 1220)."
+        },
+        {
+          "title": "Saga of Hákon the Good, ch. 14",
+          "detail": "Snorri's description of a blót feast (Heimskringla)."
+        },
+        {
+          "title": "Tacitus, Germania",
+          "detail": "The earliest account of Germanic religion (98 CE)."
+        }
+      ]
     },
-    {
-     "id": "readingplan",
-     "title": "Primary sources reading plan",
-     "body": "The core texts in a suggested order.",
-     "action": "list:readingPlan"
+    "celtic": {
+      "firstRite": "celtic-holywell",
+      "weeklyRite": "celtic-holywell",
+      "intermediateRites": [
+        "celtic-samhain-supper",
+        "celtic-beltane-fire"
+      ],
+      "liturgies": [
+        "celtic-beltane-fire",
+        "celtic-samhain-supper"
+      ],
+      "teachers": [
+        "druids"
+      ],
+      "beginnerReading": [
+        {
+          "title": "Celtic Mythology",
+          "detail": "Proinsias Mac Cana (1970). A respected illustrated introduction."
+        },
+        {
+          "title": "Pagan Portals: Irish Paganism",
+          "detail": "Morgan Daimler (2015). A short practical guide grounded in Irish sources."
+        },
+        {
+          "title": "Carmina Gadelica",
+          "detail": "Alexander Carmichael (1900): Hebridean prayers and charms. Start with the new moon greeting.",
+          "textId": "new-moon"
+        }
+      ],
+      "readingPlan": [
+        {
+          "title": "Caesar, Gallic War VI.13–18",
+          "detail": "The classical account of the druids and Gaulish gods."
+        },
+        {
+          "title": "Cath Maige Tuired",
+          "detail": "The Second Battle of Mag Tuired: the Tuatha Dé Danann and Lugh."
+        },
+        {
+          "title": "The Four Branches of the Mabinogi",
+          "detail": "Welsh tales of Rhiannon, Brân and Lleu."
+        },
+        {
+          "title": "Lebor Gabála Érenn",
+          "detail": "The Book of Invasions, including the Song of Amergin.",
+          "textId": "amergin"
+        },
+        {
+          "title": "Carmina Gadelica",
+          "detail": "Folk prayers carrying older reverence for sun, moon and fire.",
+          "textId": "new-moon"
+        }
+      ]
     },
-    {
-     "id": "weekly",
-     "title": "A weekly practice",
-     "body": "One household rite each week, and the monthly holy days where your tradition has them.",
-     "action": "weeklyRite"
+    "hellenic": {
+      "firstRite": "hellenic-household",
+      "weeklyRite": "hellenic-household",
+      "intermediateRites": [
+        "hellenic-noumenia",
+        "rite-of-honors"
+      ],
+      "liturgies": [
+        "rite-of-honors",
+        "hellenic-noumenia"
+      ],
+      "teachers": [
+        "orpheus",
+        "pythagoras",
+        "socrates",
+        "plato",
+        "plotinus"
+      ],
+      "beginnerReading": [
+        {
+          "title": "The Homeric Hymns",
+          "detail": "Short hymns to the gods; begin with Hestia and Earth in the Texts tab.",
+          "textId": "hh-hestia-29",
+          "url": "https://plato-scroll.com/s/homer-hymns/"
+        },
+        {
+          "title": "The Golden Verses of Pythagoras",
+          "detail": "A short guide to piety and self-discipline.",
+          "textId": "golden-verses",
+          "url": "https://plato-scroll.com/s/iamb-fragments/"
+        },
+        {
+          "title": "Plato, Apology",
+          "detail": "Socrates' defence of the examined life.",
+          "url": "https://plato-scroll.com/s/apol/"
+        },
+        {
+          "title": "Ancient Greek Religion",
+          "detail": "Jon D. Mikalson (2nd ed., 2010). A clear scholarly introduction."
+        }
+      ],
+      "readingPlan": [
+        {
+          "title": "Homeric Hymns",
+          "detail": "The hymns to the gods.",
+          "url": "https://plato-scroll.com/s/homer-hymns/"
+        },
+        {
+          "title": "Hesiod, Theogony and Works and Days",
+          "detail": "The birth of the gods, and the farmer's sacred year.",
+          "url": "https://plato-scroll.com/s/hesiod-theogony/"
+        },
+        {
+          "title": "The Golden Verses",
+          "detail": "With Hierocles' commentary for depth.",
+          "url": "https://plato-scroll.com/s/iamb-fragments/"
+        },
+        {
+          "title": "Plato: Apology, Phaedo, Symposium, Timaeus",
+          "detail": "The examined life, the immortal soul, divine love and the making of the cosmos.",
+          "url": "https://plato-scroll.com/authors/plato"
+        },
+        {
+          "title": "The Orphic Hymns",
+          "detail": "Hymns for each god with their incense.",
+          "url": "https://plato-scroll.com/s/orphic-hymns/"
+        },
+        {
+          "title": "Sallustius, On the Gods and the World",
+          "detail": "A short handbook of late pagan theology.",
+          "url": "https://plato-scroll.com/s/sallustius-on-the-gods/"
+        }
+      ]
     },
-    {
-     "id": "wheel",
-     "title": "The wheel of the year",
-     "body": "Every festival, starting from today.",
-     "action": "calendar"
+    "roman": {
+      "firstRite": "roman-lararium",
+      "weeklyRite": "roman-lararium",
+      "intermediateRites": [
+        "roman-parentalia",
+        "roman-lustratio"
+      ],
+      "liturgies": [
+        "roman-lustratio",
+        "roman-parentalia",
+        "rite-of-honors"
+      ],
+      "teachers": [
+        "numa",
+        "cicero",
+        "seneca",
+        "epictetus",
+        "marcus-aurelius"
+      ],
+      "beginnerReading": [
+        {
+          "title": "Ovid, Fasti",
+          "detail": "A poem on the Roman festivals, January to June.",
+          "url": "https://plato-scroll.com/s/ovid-fasti/"
+        },
+        {
+          "title": "Roman Religion",
+          "detail": "Valerie M. Warrior (2006). A short, readable introduction."
+        },
+        {
+          "title": "Marcus Aurelius, Meditations",
+          "detail": "An emperor's private notes on living well.",
+          "url": "https://plato-scroll.com/s/meditations/"
+        }
+      ],
+      "readingPlan": [
+        {
+          "title": "Cato, On Agriculture 132–141",
+          "detail": "Genuine Roman prayer formulas.",
+          "textId": "cato-mars"
+        },
+        {
+          "title": "Ovid, Fasti",
+          "detail": "The festival calendar in verse.",
+          "url": "https://plato-scroll.com/s/ovid-fasti/"
+        },
+        {
+          "title": "Cicero, On the Nature of the Gods",
+          "detail": "The great Roman debate about the gods.",
+          "url": "https://plato-scroll.com/s/cic-natdeorum/"
+        },
+        {
+          "title": "Cicero, On the Laws II",
+          "detail": "Rules for Roman worship.",
+          "url": "https://plato-scroll.com/s/cic-legibus/"
+        },
+        {
+          "title": "Beard, North & Price, Religions of Rome",
+          "detail": "The standard scholarly history (1998)."
+        }
+      ]
     },
-    {
-     "id": "intermediate",
-     "title": "Intermediate rites",
-     "body": "Rites to try once the household offering feels natural.",
-     "action": "list:intermediateRites"
+    "slavic": {
+      "firstRite": "slavic-domovoi",
+      "weeklyRite": "slavic-domovoi",
+      "intermediateRites": [
+        "slavic-dziady",
+        "slavic-kupala"
+      ],
+      "liturgies": [
+        "slavic-kupala",
+        "slavic-dziady"
+      ],
+      "teachers": [],
+      "beginnerReading": [
+        {
+          "title": "Russian Folk Belief",
+          "detail": "Linda J. Ivanits (1989). The best introduction to Slavic folk religion in English."
+        },
+        {
+          "title": "Procopius on the Slavs",
+          "detail": "The earliest description, in the Texts tab.",
+          "textId": "procopius-slavs"
+        }
+      ],
+      "readingPlan": [
+        {
+          "title": "Procopius, Wars VII.14",
+          "detail": "The first account of Slavic religion.",
+          "textId": "procopius-slavs"
+        },
+        {
+          "title": "The Russian Primary Chronicle, 980–988",
+          "detail": "Vladimir's pantheon and the conversion of Kyiv."
+        },
+        {
+          "title": "Helmold, Chronicle of the Slavs",
+          "detail": "The Baltic Slavs and their temples."
+        },
+        {
+          "title": "Saxo Grammaticus, Gesta Danorum XIV",
+          "detail": "The temple of Svantevit at Arkona.",
+          "textId": "svantevit-arkona"
+        },
+        {
+          "title": "Afanasyev, Poetic Views of the Slavs on Nature",
+          "detail": "The great 19th-century folklore collection."
+        }
+      ]
     },
-    {
-     "id": "teachers",
-     "title": "Teachers to study",
-     "body": "Thinkers and seers whose teachings shaped the tradition.",
-     "action": "list:teachers"
+    "egyptian": {
+      "firstRite": "egyptian-shrine",
+      "weeklyRite": "egyptian-shrine",
+      "intermediateRites": [
+        "egyptian-akh",
+        "egyptian-maat"
+      ],
+      "liturgies": [
+        "egyptian-shrine",
+        "egyptian-akh"
+      ],
+      "teachers": [
+        "ptahhotep",
+        "amenemope",
+        "hermes-trismegistus",
+        "imhotep",
+        "iamblichus",
+        "plotinus"
+      ],
+      "beginnerReading": [
+        {
+          "title": "The Hymn to the Aten",
+          "detail": "The great sun hymn of Amarna.",
+          "textId": "aten-hymn"
+        },
+        {
+          "title": "Plutarch, On Isis and Osiris",
+          "detail": "The myth of Osiris told by a Greek priest of Delphi."
+        },
+        {
+          "title": "The Egyptian Book of the Dead",
+          "detail": "Spells to guide the soul; start with chapter 125.",
+          "textId": "negative-confession"
+        }
+      ],
+      "readingPlan": [
+        {
+          "title": "The Offering Formula",
+          "detail": "The everyday prayer of Egypt.",
+          "textId": "hetep-di-nesu"
+        },
+        {
+          "title": "The Instruction of Ptahhotep",
+          "detail": "The oldest wisdom book."
+        },
+        {
+          "title": "Apuleius, The Golden Ass, Book XI",
+          "detail": "Initiation into the mysteries of Isis."
+        },
+        {
+          "title": "Iamblichus, On the Mysteries",
+          "detail": "A Neoplatonist's defence of Egyptian ritual.",
+          "url": "https://plato-scroll.com/authors/iamblichus"
+        },
+        {
+          "title": "The Corpus Hermeticum",
+          "detail": "The teachings of Hermes Trismegistus."
+        }
+      ]
     }
-   ]
   },
-  "practitioner": {
-   "title": "For practitioners",
-   "intro": "Everything is open; here are the deeper resources.",
-   "steps": [
+  "pages": [
     {
-     "id": "liturgies",
-     "title": "Full liturgies",
-     "body": "Complete rites with evidence notes and sources.",
-     "action": "list:liturgies"
+      "id": "respect",
+      "title": "Respect and safety",
+      "body": "Approach the gods as you would honoured guests or wise elders: with courtesy and sincerity, not fear. You don't need to be perfect; a mistake made in good faith is not an offence.\n\nFire: never leave a candle or incense burning unattended, keep flames away from curtains and pets, and check local rules before an outdoor fire. Keep water nearby.\n\nNatural places: leave springs, groves and stones as you found them. Offer only biodegradable gifts (bread, milk, grain, flowers, a little wine) in small amounts, and never plastic, glitter or anything that harms wildlife.\n\nLiving beings: no animals are harmed in any rite in this app. Ancient sacrifices are replaced by food, drink, incense and song.\n\nOther people: be respectful of other paths, including the Christian neighbours and family around you. Never use these traditions to promote hatred."
     },
     {
-     "id": "leading",
-     "title": "Leading group rites",
-     "body": "Roles, preparation and holding a community rite.",
-     "action": "page:leading"
+      "id": "shrine",
+      "title": "Set up a simple shrine",
+      "body": "A shrine is simply a place set aside for the gods and ancestors. It can be a shelf, a windowsill or the corner of a table.\n\nYou will need:\n• A clean surface or small cloth\n• A candle or oil lamp, the hearth-fire of your shrine\n• A small bowl or cup for offerings\n• An image or symbol: a statue, a picture, a stone, a hammer, a triskele, or simply a written name\n• Optional: incense, fresh flowers, photos of ancestors\n\nKeep it clean. Romans tended their lararium daily and decorated it on the Kalends, Nones and Ides; Greeks set aside the hearth for Hestia; Slavic homes kept a 'beautiful corner'. Remove old offerings before they spoil, returning them to the earth.\n\nIf you share a home or need privacy, a small box you open for rites works just as well."
     },
     {
-     "id": "sources",
-     "title": "Sources and evidence",
-     "body": "Each tradition's evidence note and source list.",
-     "action": "tradition"
-    },
-    {
-     "id": "calendar",
-     "title": "Festival calendar",
-     "body": "All festivals across the five traditions.",
-     "action": "calendar"
+      "id": "leading",
+      "title": "Leading group rites",
+      "body": "Before: agree on the purpose and the god or festival being honoured. Choose roles: an officiant who leads, a cupbearer or server for offerings, readers for hymns. Send everyone the words in advance, especially the responses.\n\nSpace: choose a place where the group can stand in a circle or before an altar. Prepare water for purification, fire, and the offerings.\n\nDuring: explain briefly what will happen for newcomers. Keep a steady, unhurried pace. Give everyone something to say or do, even if only a response or a pour of the horn. In sumbel, remind people that words over the horn carry weight.\n\nAfter: dispose of offerings respectfully, share food together, and welcome feedback. Keep a simple record of rites held and of members' anniversaries and commemorations.\n\nCommunity: be welcoming to beginners and clear about what is historical and what is your group's own custom. Mainstream pagan communities reject racism and exclusion; make that explicit."
     }
-   ]
-  }
- },
- "tips": [
-  "Begin small. A single candle lit with intention is a real offering.",
-  "Greet the sun in the morning, as the Pythagoreans did, or the land-spirits as you leave your door.",
-  "Before sleep, ask the three questions of the Golden Verses: Where have I transgressed? What have I done? What duty have I left undone?",
-  "Learn the names of a few gods of your tradition and what they are honoured for.",
-  "Pour a little of your drink out for the gods or ancestors before your evening meal.",
-  "Look up which festival is coming next and plan something simple for it.",
-  "Remember your ancestors by name. Remembering the dead is one of the oldest acts of piety."
- ],
- "traditions": {
-  "norse": {
-   "firstRite": "norse-landspirits",
-   "weeklyRite": "norse-blot",
-   "intermediateRites": [
-    "norse-blot",
-    "norse-sumbel"
-   ],
-   "liturgies": [
-    "norse-sumbel",
-    "norse-blot"
-   ],
-   "teachers": [
-    "volva"
-   ],
-   "beginnerReading": [
-    {
-     "title": "The Norse Myths",
-     "detail": "Kevin Crossley-Holland (1980). Clear, faithful retellings of the main myths."
-    },
-    {
-     "title": "The Poetic Edda",
-     "detail": "Translated by Jackson Crawford (2015), plain modern English; or Bellows (1923), free online."
-    },
-    {
-     "title": "Hávamál",
-     "detail": "The sayings of Odin: start with the selections in the Texts tab.",
-     "textId": "havamal-fame"
-    }
-   ],
-   "readingPlan": [
-    {
-     "title": "Hávamál",
-     "detail": "Odin's wisdom on hospitality, friendship and fame.",
-     "textId": "havamal-fame"
-    },
-    {
-     "title": "Völuspá",
-     "detail": "The seeress's prophecy of creation and Ragnarök (Poetic Edda)."
-    },
-    {
-     "title": "Prose Edda: Gylfaginning",
-     "detail": "Snorri Sturluson's guide to the gods and the cosmos (c. 1220)."
-    },
-    {
-     "title": "Saga of Hákon the Good, ch. 14",
-     "detail": "Snorri's description of a blót feast (Heimskringla)."
-    },
-    {
-     "title": "Tacitus, Germania",
-     "detail": "The earliest account of Germanic religion (98 CE)."
-    }
-   ]
-  },
-  "celtic": {
-   "firstRite": "celtic-holywell",
-   "weeklyRite": "celtic-holywell",
-   "intermediateRites": [
-    "celtic-samhain-supper",
-    "celtic-beltane-fire"
-   ],
-   "liturgies": [
-    "celtic-beltane-fire",
-    "celtic-samhain-supper"
-   ],
-   "teachers": [
-    "druids"
-   ],
-   "beginnerReading": [
-    {
-     "title": "Celtic Mythology",
-     "detail": "Proinsias Mac Cana (1970). A respected illustrated introduction."
-    },
-    {
-     "title": "Pagan Portals: Irish Paganism",
-     "detail": "Morgan Daimler (2015). A short practical guide grounded in Irish sources."
-    },
-    {
-     "title": "Carmina Gadelica",
-     "detail": "Alexander Carmichael (1900): Hebridean prayers and charms. Start with the new moon greeting.",
-     "textId": "new-moon"
-    }
-   ],
-   "readingPlan": [
-    {
-     "title": "Caesar, Gallic War VI.13–18",
-     "detail": "The classical account of the druids and Gaulish gods."
-    },
-    {
-     "title": "Cath Maige Tuired",
-     "detail": "The Second Battle of Mag Tuired: the Tuatha Dé Danann and Lugh."
-    },
-    {
-     "title": "The Four Branches of the Mabinogi",
-     "detail": "Welsh tales of Rhiannon, Brân and Lleu."
-    },
-    {
-     "title": "Lebor Gabála Érenn",
-     "detail": "The Book of Invasions, including the Song of Amergin.",
-     "textId": "amergin"
-    },
-    {
-     "title": "Carmina Gadelica",
-     "detail": "Folk prayers carrying older reverence for sun, moon and fire.",
-     "textId": "new-moon"
-    }
-   ]
-  },
-  "hellenic": {
-   "firstRite": "hellenic-household",
-   "weeklyRite": "hellenic-household",
-   "intermediateRites": [
-    "hellenic-noumenia",
-    "rite-of-honors"
-   ],
-   "liturgies": [
-    "rite-of-honors",
-    "hellenic-noumenia"
-   ],
-   "teachers": [
-    "orpheus",
-    "pythagoras",
-    "socrates",
-    "plato",
-    "plotinus"
-   ],
-   "beginnerReading": [
-    {
-     "title": "The Homeric Hymns",
-     "detail": "Short hymns to the gods; begin with Hestia and Earth in the Texts tab.",
-     "textId": "hh-hestia-29",
-     "url": "https://plato-scroll.com/s/homer-hymns/"
-    },
-    {
-     "title": "The Golden Verses of Pythagoras",
-     "detail": "A short guide to piety and self-discipline.",
-     "textId": "golden-verses",
-     "url": "https://plato-scroll.com/s/iamb-fragments/"
-    },
-    {
-     "title": "Plato, Apology",
-     "detail": "Socrates' defence of the examined life.",
-     "url": "https://plato-scroll.com/s/apol/"
-    },
-    {
-     "title": "Ancient Greek Religion",
-     "detail": "Jon D. Mikalson (2nd ed., 2010). A clear scholarly introduction."
-    }
-   ],
-   "readingPlan": [
-    {
-     "title": "Homeric Hymns",
-     "detail": "The hymns to the gods.",
-     "url": "https://plato-scroll.com/s/homer-hymns/"
-    },
-    {
-     "title": "Hesiod, Theogony and Works and Days",
-     "detail": "The birth of the gods, and the farmer's sacred year.",
-     "url": "https://plato-scroll.com/s/hesiod-theogony/"
-    },
-    {
-     "title": "The Golden Verses",
-     "detail": "With Hierocles' commentary for depth.",
-     "url": "https://plato-scroll.com/s/iamb-fragments/"
-    },
-    {
-     "title": "Plato: Apology, Phaedo, Symposium, Timaeus",
-     "detail": "The examined life, the immortal soul, divine love and the making of the cosmos.",
-     "url": "https://plato-scroll.com/authors/plato"
-    },
-    {
-     "title": "The Orphic Hymns",
-     "detail": "Hymns for each god with their incense.",
-     "url": "https://plato-scroll.com/s/orphic-hymns/"
-    },
-    {
-     "title": "Sallustius, On the Gods and the World",
-     "detail": "A short handbook of late pagan theology.",
-     "url": "https://plato-scroll.com/s/sallustius-on-the-gods/"
-    }
-   ]
-  },
-  "roman": {
-   "firstRite": "roman-lararium",
-   "weeklyRite": "roman-lararium",
-   "intermediateRites": [
-    "roman-parentalia",
-    "roman-lustratio"
-   ],
-   "liturgies": [
-    "roman-lustratio",
-    "roman-parentalia",
-    "rite-of-honors"
-   ],
-   "teachers": [
-    "numa",
-    "cicero",
-    "seneca",
-    "epictetus",
-    "marcus-aurelius"
-   ],
-   "beginnerReading": [
-    {
-     "title": "Ovid, Fasti",
-     "detail": "A poem on the Roman festivals, January to June.",
-     "url": "https://plato-scroll.com/s/ovid-fasti/"
-    },
-    {
-     "title": "Roman Religion",
-     "detail": "Valerie M. Warrior (2006). A short, readable introduction."
-    },
-    {
-     "title": "Marcus Aurelius, Meditations",
-     "detail": "An emperor's private notes on living well.",
-     "url": "https://plato-scroll.com/s/meditations/"
-    }
-   ],
-   "readingPlan": [
-    {
-     "title": "Cato, On Agriculture 132–141",
-     "detail": "Genuine Roman prayer formulas.",
-     "textId": "cato-mars"
-    },
-    {
-     "title": "Ovid, Fasti",
-     "detail": "The festival calendar in verse.",
-     "url": "https://plato-scroll.com/s/ovid-fasti/"
-    },
-    {
-     "title": "Cicero, On the Nature of the Gods",
-     "detail": "The great Roman debate about the gods.",
-     "url": "https://plato-scroll.com/s/cic-natdeorum/"
-    },
-    {
-     "title": "Cicero, On the Laws II",
-     "detail": "Rules for Roman worship.",
-     "url": "https://plato-scroll.com/s/cic-legibus/"
-    },
-    {
-     "title": "Beard, North & Price, Religions of Rome",
-     "detail": "The standard scholarly history (1998)."
-    }
-   ]
-  },
-  "slavic": {
-   "firstRite": "slavic-domovoi",
-   "weeklyRite": "slavic-domovoi",
-   "intermediateRites": [
-    "slavic-dziady",
-    "slavic-kupala"
-   ],
-   "liturgies": [
-    "slavic-kupala",
-    "slavic-dziady"
-   ],
-   "teachers": [],
-   "beginnerReading": [
-    {
-     "title": "Russian Folk Belief",
-     "detail": "Linda J. Ivanits (1989). The best introduction to Slavic folk religion in English."
-    },
-    {
-     "title": "Procopius on the Slavs",
-     "detail": "The earliest description, in the Texts tab.",
-     "textId": "procopius-slavs"
-    }
-   ],
-   "readingPlan": [
-    {
-     "title": "Procopius, Wars VII.14",
-     "detail": "The first account of Slavic religion.",
-     "textId": "procopius-slavs"
-    },
-    {
-     "title": "The Russian Primary Chronicle, 980–988",
-     "detail": "Vladimir's pantheon and the conversion of Kyiv."
-    },
-    {
-     "title": "Helmold, Chronicle of the Slavs",
-     "detail": "The Baltic Slavs and their temples."
-    },
-    {
-     "title": "Saxo Grammaticus, Gesta Danorum XIV",
-     "detail": "The temple of Svantevit at Arkona.",
-     "textId": "svantevit-arkona"
-    },
-    {
-     "title": "Afanasyev, Poetic Views of the Slavs on Nature",
-     "detail": "The great 19th-century folklore collection."
-    }
-   ]
-  }
- },
- "pages": [
-  {
-   "id": "respect",
-   "title": "Respect and safety",
-   "body": "Approach the gods as you would honoured guests or wise elders: with courtesy and sincerity, not fear. You don't need to be perfect; a mistake made in good faith is not an offence.\n\nFire: never leave a candle or incense burning unattended, keep flames away from curtains and pets, and check local rules before an outdoor fire. Keep water nearby.\n\nNatural places: leave springs, groves and stones as you found them. Offer only biodegradable gifts (bread, milk, grain, flowers, a little wine) in small amounts, and never plastic, glitter or anything that harms wildlife.\n\nLiving beings: no animals are harmed in any rite in this app. Ancient sacrifices are replaced by food, drink, incense and song.\n\nOther people: be respectful of other paths, including the Christian neighbours and family around you. Never use these traditions to promote hatred."
-  },
-  {
-   "id": "shrine",
-   "title": "Set up a simple shrine",
-   "body": "A shrine is simply a place set aside for the gods and ancestors. It can be a shelf, a windowsill or the corner of a table.\n\nYou will need:\n• A clean surface or small cloth\n• A candle or oil lamp, the hearth-fire of your shrine\n• A small bowl or cup for offerings\n• An image or symbol: a statue, a picture, a stone, a hammer, a triskele, or simply a written name\n• Optional: incense, fresh flowers, photos of ancestors\n\nKeep it clean. Romans tended their lararium daily and decorated it on the Kalends, Nones and Ides; Greeks set aside the hearth for Hestia; Slavic homes kept a 'beautiful corner'. Remove old offerings before they spoil, returning them to the earth.\n\nIf you share a home or need privacy, a small box you open for rites works just as well."
-  },
-  {
-   "id": "leading",
-   "title": "Leading group rites",
-   "body": "Before: agree on the purpose and the god or festival being honoured. Choose roles: an officiant who leads, a cupbearer or server for offerings, readers for hymns. Send everyone the words in advance, especially the responses.\n\nSpace: choose a place where the group can stand in a circle or before an altar. Prepare water for purification, fire, and the offerings.\n\nDuring: explain briefly what will happen for newcomers. Keep a steady, unhurried pace. Give everyone something to say or do, even if only a response or a pour of the horn. In sumbel, remind people that words over the horn carry weight.\n\nAfter: dispose of offerings respectfully, share food together, and welcome feedback. Keep a simple record of rites held and of members' anniversaries and commemorations.\n\nCommunity: be welcoming to beginners and clear about what is historical and what is your group's own custom. Mainstream pagan communities reject racism and exclusion; make that explicit."
-  }
- ]
+  ]
 }

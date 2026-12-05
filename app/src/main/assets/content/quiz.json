@@ -1,178 +1,185 @@
 {
- "intro": "A few questions so Pagan Path can meet you where you are, whether you're brand new or have practised for years. There are no wrong answers, and heritage is never a requirement.",
- "questions": [
-  {
-   "id": "years",
-   "text": "How long have you been on a pagan path?",
-   "options": [
+  "intro": "A few questions so Pagan Path can meet you where you are, whether you're brand new or have practised for years. There are no wrong answers, and heritage is never a requirement.",
+  "questions": [
     {
-     "label": "I'm just curious or starting out",
-     "points": 0,
-     "weights": {}
+      "id": "years",
+      "text": "How long have you been on a pagan path?",
+      "options": [
+        {
+          "label": "I'm just curious or starting out",
+          "points": 0,
+          "weights": {}
+        },
+        {
+          "label": "Less than a year",
+          "points": 1,
+          "weights": {}
+        },
+        {
+          "label": "One to five years",
+          "points": 2,
+          "weights": {}
+        },
+        {
+          "label": "More than five years",
+          "points": 3,
+          "weights": {}
+        }
+      ]
     },
     {
-     "label": "Less than a year",
-     "points": 1,
-     "weights": {}
+      "id": "ritual",
+      "text": "Have you ever made an offering or performed a ritual?",
+      "options": [
+        {
+          "label": "Never",
+          "points": 0,
+          "weights": {}
+        },
+        {
+          "label": "Once or twice",
+          "points": 1,
+          "weights": {}
+        },
+        {
+          "label": "Yes, regularly",
+          "points": 2,
+          "weights": {}
+        },
+        {
+          "label": "Yes, and I lead rituals for others",
+          "points": 3,
+          "weights": {}
+        }
+      ]
     },
     {
-     "label": "One to five years",
-     "points": 2,
-     "weights": {}
+      "id": "sources",
+      "text": "How well do you know the old sources (the Eddas, Homer, Ovid, the Irish sagas, Plato and the ancient philosophers, the Orphic Hymns)?",
+      "options": [
+        {
+          "label": "Not at all yet",
+          "points": 0,
+          "weights": {}
+        },
+        {
+          "label": "I've read retellings or modern books",
+          "points": 1,
+          "weights": {}
+        },
+        {
+          "label": "I've read some of the original texts in translation",
+          "points": 2,
+          "weights": {}
+        },
+        {
+          "label": "I study them closely",
+          "points": 3,
+          "weights": {}
+        }
+      ]
     },
     {
-     "label": "More than five years",
-     "points": 3,
-     "weights": {}
+      "id": "community",
+      "text": "Do you practise alone or with others?",
+      "options": [
+        {
+          "label": "I haven't started practising",
+          "points": 0,
+          "weights": {}
+        },
+        {
+          "label": "Alone",
+          "points": 1,
+          "weights": {}
+        },
+        {
+          "label": "With a group, kindred, grove or community",
+          "points": 2,
+          "weights": {}
+        },
+        {
+          "label": "I lead or organise a group",
+          "points": 3,
+          "weights": {}
+        }
+      ]
+    },
+    {
+      "id": "heritage",
+      "text": "Is there an ancestral heritage you feel connected to?",
+      "options": [
+        {
+          "label": "Scandinavian, German, Dutch or English",
+          "points": 0,
+          "weights": {
+            "norse": 3
+          }
+        },
+        {
+          "label": "Irish, Scottish, Welsh, Cornish or Breton",
+          "points": 0,
+          "weights": {
+            "celtic": 3
+          }
+        },
+        {
+          "label": "Greek",
+          "points": 0,
+          "weights": {
+            "hellenic": 3
+          }
+        },
+        {
+          "label": "Italian or Latin",
+          "points": 0,
+          "weights": {
+            "roman": 3
+          }
+        },
+        {
+          "label": "Polish, Russian, Ukrainian, Czech, Balkan or other Slavic",
+          "points": 0,
+          "weights": {
+            "slavic": 3
+          }
+        },
+        {
+          "label": "Egyptian or North African",
+          "points": 0,
+          "weights": {
+            "egyptian": 3
+          }
+        },
+        {
+          "label": "Mixed, none, or it doesn't matter to me",
+          "points": 0,
+          "weights": {}
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "ritual",
-   "text": "Have you ever made an offering or performed a ritual?",
-   "options": [
+  ],
+  "levels": [
     {
-     "label": "Never",
-     "points": 0,
-     "weights": {}
+      "id": "seeker",
+      "name": "Seeker",
+      "min": 0,
+      "max": 3,
+      "tip": "Welcome. Start with the introduction to paganism, then meet your tradition. When you're ready, try the simplest household rite. Nothing needs to be perfect: sincerity and respect matter most."
     },
     {
-     "label": "Once or twice",
-     "points": 1,
-     "weights": {}
+      "id": "student",
+      "name": "Student",
+      "min": 4,
+      "max": 8,
+      "tip": "You've begun. A good next step is a regular practice: one rite at home each week, and the next festival marked on your calendar. The Texts and Teachers sections will deepen your study."
     },
     {
-     "label": "Yes, regularly",
-     "points": 2,
-     "weights": {}
-    },
-    {
-     "label": "Yes, and I lead rituals for others",
-     "points": 3,
-     "weights": {}
+      "id": "practitioner",
+      "name": "Practitioner",
+      "min": 9,
+      "max": 12,
+      "tip": "Welcome, friend. Each rite and festival notes its sources and what is historical or reconstructed, so you can compare it with your own practice. The full liturgies, such as the Rite of Honors, are in the Rituals tabs."
     }
-   ]
-  },
-  {
-   "id": "sources",
-   "text": "How well do you know the old sources (the Eddas, Homer, Ovid, the Irish sagas, Plato and the ancient philosophers, the Orphic Hymns)?",
-   "options": [
-    {
-     "label": "Not at all yet",
-     "points": 0,
-     "weights": {}
-    },
-    {
-     "label": "I've read retellings or modern books",
-     "points": 1,
-     "weights": {}
-    },
-    {
-     "label": "I've read some of the original texts in translation",
-     "points": 2,
-     "weights": {}
-    },
-    {
-     "label": "I study them closely",
-     "points": 3,
-     "weights": {}
-    }
-   ]
-  },
-  {
-   "id": "community",
-   "text": "Do you practise alone or with others?",
-   "options": [
-    {
-     "label": "I haven't started practising",
-     "points": 0,
-     "weights": {}
-    },
-    {
-     "label": "Alone",
-     "points": 1,
-     "weights": {}
-    },
-    {
-     "label": "With a group, kindred, grove or community",
-     "points": 2,
-     "weights": {}
-    },
-    {
-     "label": "I lead or organise a group",
-     "points": 3,
-     "weights": {}
-    }
-   ]
-  },
-  {
-   "id": "heritage",
-   "text": "Is there an ancestral heritage you feel connected to?",
-   "options": [
-    {
-     "label": "Scandinavian, German, Dutch or English",
-     "points": 0,
-     "weights": {
-      "norse": 3
-     }
-    },
-    {
-     "label": "Irish, Scottish, Welsh, Cornish or Breton",
-     "points": 0,
-     "weights": {
-      "celtic": 3
-     }
-    },
-    {
-     "label": "Greek",
-     "points": 0,
-     "weights": {
-      "hellenic": 3
-     }
-    },
-    {
-     "label": "Italian or Latin",
-     "points": 0,
-     "weights": {
-      "roman": 3
-     }
-    },
-    {
-     "label": "Polish, Russian, Ukrainian, Czech, Balkan or other Slavic",
-     "points": 0,
-     "weights": {
-      "slavic": 3
-     }
-    },
-    {
-     "label": "Mixed, none, or it doesn't matter to me",
-     "points": 0,
-     "weights": {}
-    }
-   ]
-  }
- ],
- "levels": [
-  {
-   "id": "seeker",
-   "name": "Seeker",
-   "min": 0,
-   "max": 3,
-   "tip": "Welcome. Start with the introduction to paganism, then meet your tradition. When you're ready, try the simplest household rite. Nothing needs to be perfect: sincerity and respect matter most."
-  },
-  {
-   "id": "student",
-   "name": "Student",
-   "min": 4,
-   "max": 8,
-   "tip": "You've begun. A good next step is a regular practice: one rite at home each week, and the next festival marked on your calendar. The Texts and Teachers sections will deepen your study."
-  },
-  {
-   "id": "practitioner",
-   "name": "Practitioner",
-   "min": 9,
-   "max": 12,
-   "tip": "Welcome, friend. Each rite and festival notes its sources and what is historical or reconstructed, so you can compare it with your own practice. The full liturgies, such as the Rite of Honors, are in the Rituals tabs."
-  }
- ]
+  ]
 }

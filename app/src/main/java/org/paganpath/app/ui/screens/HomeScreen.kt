@@ -277,7 +277,7 @@ private fun HomeHero(repo: ContentRepository, selected: String?, rankName: Strin
             Spacer(Modifier.height(10.dp))
             Text("Pagan Path", style = MaterialTheme.typography.headlineLarge, color = MaterialTheme.colorScheme.onSurface)
             Text(
-                selected?.let { repo.tradition(it)?.name }?.let { "Walking the $it path" } ?: "The ancestral religions of Europe",
+                selected?.let { repo.tradition(it)?.name }?.let { "Walking the $it path" } ?: "The ancestral religions of Europe and Egypt",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -289,17 +289,17 @@ private fun HomeHero(repo: ContentRepository, selected: String?, rankName: Strin
                 }
             }
             Spacer(Modifier.height(16.dp))
-            Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
+            Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
                 repo.traditions.forEach { t ->
                     val on = selected == null || selected == t.id
                     Column(
-                        Modifier.clip(RoundedCornerShape(12.dp)).clickable { onTradition(t.id) }.padding(6.dp),
+                        Modifier.clip(RoundedCornerShape(12.dp)).clickable { onTradition(t.id) }.padding(horizontal = 2.dp, vertical = 6.dp),
                         horizontalAlignment = Alignment.CenterHorizontally,
                     ) {
                         TraditionSymbol(t.id, parseHex(t.accent).copy(alpha = if (on) 1f else 0.45f), size = 40.dp, glow = on)
                         Spacer(Modifier.height(4.dp))
                         Text(t.name.substringBefore('/').substringBefore(' '), style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, softWrap = false)
                     }
                 }
             }
