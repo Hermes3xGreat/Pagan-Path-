@@ -25,7 +25,7 @@
     },
     {
       "title": "Revival",
-      "body": "Interest revived in Renaissance Italy. Since the 1980s groups such as Nova Roma (1998) and the Italian Associazione Tradizionale Pietas have reconstructed public and household rites, celebrating the festivals on their traditional calendar dates."
+      "body": "Interest revived in Renaissance Italy. Since the 1980s groups such as Nova Roma (1998) and the Italian Associazione Tradizionale Pietas have reconstructed public and household rites, celebrating the festivals on their traditional calendar dates. The Romanist Society, founded by Eric Claussen, practises Roman religion together with Platonist and Orphic philosophy: daily prayer to the gods, the monthly holy days with fasting and reflection, and modern liturgies such as the Rite of Honors."
     }
   ],
   "deities": [
@@ -316,6 +316,66 @@
       ],
       "script": "",
       "credit": ""
+    },
+    {
+      "id": "roman-romanist-prayer",
+      "title": "Simple prayer to the gods (Romanist)",
+      "summary": "A short, everyday way to pray: choose the right god, ask plainly, give thanks, and then sit in silence.",
+      "basis": "modern",
+      "basisNote": "A modern form taught by the Romanist Society (Eric Claussen, 'On Romanist Prayer', 2024). It keeps the Roman habit of addressing the god whose sphere fits the request, and adds a period of contemplative silence from the Platonist tradition. Summarised here in our own words.",
+      "materials": [
+        "Nothing is required",
+        "Optional: incense, or a little food or drink as an offering"
+      ],
+      "steps": [
+        "Choose the god whose care fits what you need: Jove for order, justice and peace; Juno for marriage and family; Apollo for healing, truth and learning; Vesta for the home; Minerva for wisdom and skill; Venus for love; Mars for struggles; Hercules for strength; Diana for children and the moon; Pluto for wealth; Bacchus (Dionysus) for liberation and renewal.",
+        "If you are unsure whom to ask, pray to Mercury, messenger of the gods, and ask him to carry your words to the right god.",
+        "Begin by calling the god by name and asking to be heard.",
+        "Say what you ask for, simply and honestly, as you would to a respected elder.",
+        "If you wish, make an offering of incense or food, with a few words of thanks.",
+        "Close with a blessing: '(Name), be blessed. Fiat.' (Fiat, said 'fee-aht', is Latin for 'let it be done'.)",
+        "Rest in silence for as long as you can, leaving room for the gods to answer."
+      ],
+      "why": [
+        "Roman gods each had their own sphere, and Romans took care to address the right one.",
+        "Mercury carries messages between gods and people, which makes him a natural first patron for beginners.",
+        "Naming the god you address was essential in Roman prayer.",
+        "Prayer is a relationship, not a formula; honesty matters more than fine words.",
+        "An offering is a sign of gratitude and respect, never a bribe; a prayer alone is enough.",
+        "A short blessing seals the prayer and returns honour to the god.",
+        "In the Platonist tradition the soul hears the divine best in stillness."
+      ],
+      "script": "",
+      "credit": "Summarised from 'On Romanist Prayer' by Eric Claussen, the Romanist Society (romanistsociety.org)."
+    },
+    {
+      "id": "roman-holy-days",
+      "title": "Keeping the Kalends, Nones and Ides",
+      "summary": "A monthly rhythm of three holy days, with fasting, prayer and self-examination.",
+      "basis": "modern",
+      "basisNote": "The Kalends were sacred to Juno and the Ides to Jupiter in ancient Rome (Macrobius, Saturnalia I.15), and households honoured the Lares on these days. The fasting and the Nones observance for Dionysus are modern Romanist practice (Romanist Society, 'Understanding the Romanist Calendar').",
+      "materials": [
+        "A calendar marked with the Kalends (1st), Nones (5th or 7th) and Ides (13th or 15th)",
+        "Your household shrine, if you have one"
+      ],
+      "steps": [
+        "On the Kalends, honour Juno and ask her to guide you in following the gods for the month ahead.",
+        "On the Nones, Romanists with an Orphic practice honour Dionysus as liberator of the soul.",
+        "On the Ides, honour Jove with a hymn, and look honestly at where you have fallen short of divine law; ask forgiveness and resolve to do better.",
+        "Fast on these days if you can: from sundown the evening before to sundown on the day.",
+        "If a full fast is too much, go without food until the afternoon, or simply eat less.",
+        "Give the Lares a small offering on each of the three days."
+      ],
+      "why": [
+        "Juno, queen of the gods, was honoured at the start of every Roman month.",
+        "Dionysus (Bacchus, Liber) frees the soul in the Orphic tradition.",
+        "The Ides, the day of the full moon in the old lunar month, belonged to Jupiter.",
+        "Romans reckoned holy days from sundown; a fast is a short rest from bodily appetites so reason can lead.",
+        "The point is self-mastery, not suffering.",
+        "Cato records offerings to the Lares on the Kalends, Nones and Ides (On Agriculture 143)."
+      ],
+      "script": "",
+      "credit": "Summarised from the Romanist Society's calendar guide (blog.romanistsociety.org)."
     }
   ],
   "festivals": [
@@ -451,7 +511,7 @@
       "month": 0,
       "day": 0,
       "dateText": "1st; 5th or 7th; 13th or 15th of each month",
-      "description": "Monthly holy days. The Kalends were sacred to Juno, the Ides to Jupiter; households gave special offerings to the Lares.",
+      "description": "Monthly holy days. The Kalends were sacred to Juno, the Ides to Jupiter; households gave special offerings to the Lares. Modern Romanists keep them with fasting, prayer and, on the Ides, reflection and penance (see the ritual 'Keeping the Kalends, Nones and Ides').",
       "basis": "historical"
     }
   ],
@@ -504,6 +564,7 @@
     "Lucretius, De Rerum Natura I",
     "Acta Fratrum Arvalium (CIL VI 2104)",
     "Symmachus, Relatio III",
-    "Mary Beard, John North & Simon Price, Religions of Rome (1998), for further reading"
+    "Mary Beard, John North & Simon Price, Religions of Rome (1998), for further reading",
+    "The Romanist Society (romanistsociety.org): 'On Romanist Prayer' and 'Understanding the Romanist Calendar', by Eric Claussen"
   ]
 }
