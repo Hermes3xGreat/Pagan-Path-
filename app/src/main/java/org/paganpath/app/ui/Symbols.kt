@@ -6,7 +6,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.FilterQuality
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
@@ -26,6 +30,28 @@ import kotlin.math.sin
  */
 @Composable
 fun TraditionSymbol(id: String?, color: Color, modifier: Modifier = Modifier, size: Dp = 40.dp, glow: Boolean = true) {
+    // Prefer the artist's own symbol artwork where it exists (assets/symbols/<id>.png).
+    val art = if (id != null && id in SYMBOL_ART) rememberAssetImage("symbols/$id.png") else null
+    if (art != null) {
+        Canvas(modifier.size(size)) {
+            if (glow) {
+                drawCircle(
+                    Brush.radialGradient(listOf(color.copy(alpha = 0.28f * color.alpha), Color.Transparent)),
+                    radius = this.size.minDimension * 0.62f,
+                )
+            }
+            val inset = this.size.minDimension * 0.06f
+            val side = (this.size.minDimension - 2 * inset).toInt()
+            drawImage(
+                art,
+                dstOffset = IntOffset(inset.toInt(), inset.toInt()),
+                dstSize = IntSize(side, side),
+                alpha = color.alpha,
+                filterQuality = FilterQuality.High,
+            )
+        }
+        return
+    }
     Canvas(modifier.size(size)) {
         val u = this.size.minDimension / 100f
         if (glow) {
@@ -163,6 +189,9 @@ private fun DrawScope.drawSymbol(id: String, c: Color, u: Float, extra: Float) {
         else -> drawSymbol("emblem", c, u, extra)
     }
 }
+
+/** Traditions with a bundled symbol image. */
+private val SYMBOL_ART = setOf("norse", "celtic", "hellenic", "slavic", "roman")
 
 /** Radiating rays behind a hero area, as in the reference art. */
 fun DrawScope.drawRays(color: Color, rays: Int = 36, center: Offset = Offset(size.width / 2f, size.height * 0.45f)) {

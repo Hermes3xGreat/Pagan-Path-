@@ -34,8 +34,8 @@ data class TraditionPalette(
 val Palettes: Map<String, TraditionPalette> = mapOf(
     // Valknut blue.
     "norse" to TraditionPalette(Color(0xFF0C0F14), Color(0xFF151B24), Color(0xFF1F2834), Color(0xFF6FAEF0), Color(0xFFE8C66A), Color(0xFFB7C4D2), Color(0xFF465568), "ᛟ"),
-    // Triskele teal.
-    "celtic" to TraditionPalette(Color(0xFF0B110F), Color(0xFF131D19), Color(0xFF1C2A25), Color(0xFF3FC2A0), Color(0xFFE8C66A), Color(0xFFB8CCC4), Color(0xFF42605A), "☘"),
+    // Triskele violet.
+    "celtic" to TraditionPalette(Color(0xFF0F0C14), Color(0xFF1A1522), Color(0xFF251E31), Color(0xFFB080F0), Color(0xFFE8C66A), Color(0xFFCBC0DA), Color(0xFF54466A), "☘"),
     // Tetractys gold.
     "hellenic" to TraditionPalette(Color(0xFF0E0D10), Color(0xFF19171C), Color(0xFF242129), Color(0xFFF3C54A), Color(0xFF86AEE6), Color(0xFFCFC6B6), Color(0xFF5E5646), "Ω"),
     // Kolovrat red.

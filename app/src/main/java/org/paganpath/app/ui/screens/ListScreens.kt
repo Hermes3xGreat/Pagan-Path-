@@ -246,6 +246,8 @@ fun AboutScreen(
             SectionHeader("Texts and translations")
             Paragraph("Hymns and prayers come from public-domain translations (Evelyn-White 1914, Bellows 1923, Carmichael 1900, Long 1862) or are new renderings made for this app from the original languages. Quotations marked 'rendering' are close modern translations. Modern prayers are labelled as such.")
             Paragraph("The Rite of Honors is the work of Eric Claussen and is included with credit.")
+            SectionHeader("Art")
+            Paragraph("The emblem, symbols and god cards were made for Pagan Path. The line art on the Egyptian god cards is adapted from drawings by Jeff Dahl (Wikimedia Commons) and is shared under the Creative Commons Attribution-ShareAlike 4.0 licence.")
             SectionHeader("Your tradition")
             NoteText("Your tradition is featured on the home screen and sets the colours of the app.")
             TraditionFilter(traditions, traditionId, allLabel = "None") { onTradition(it) }

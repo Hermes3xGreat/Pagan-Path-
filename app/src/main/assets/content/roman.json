@@ -75,7 +75,8 @@
       "name": "Ceres",
       "altNames": "Demeter",
       "domain": "Grain, fertility, plebeian rights",
-      "description": "Goddess of growing crops, honoured at the Cerealia."
+      "description": "Goddess of growing crops, honoured at the Cerealia.",
+      "art": "art/ceres.webp"
     },
     {
       "name": "The Lares",
@@ -208,6 +209,34 @@
       "domain": "Death",
       "description": "Death personified, twin brother of Sleep and child of Night. In art he is often a calm winged youth leaning on a lowered torch, the flame put out, rather than a figure of terror.",
       "art": "art/mors.webp"
+    },
+    {
+      "name": "Aurora",
+      "altNames": "Eos",
+      "domain": "The dawn",
+      "description": "Goddess of the dawn, who opens the gates of heaven each morning for the sun. Roman poets describe her rosy fingers and saffron robe; her Roman cult was small, but she was honoured by women at the Matralia as Mater Matuta, the 'Mother of Morning', on 11 June.",
+      "art": "art/aurora.webp"
+    },
+    {
+      "name": "Luna",
+      "altNames": "Selene",
+      "domain": "The moon",
+      "description": "The moon goddess, who drives her chariot across the night sky. She had a temple on the Aventine and was honoured with the Sun (Sol) in the Circus Maximus; the Romans also linked her with Diana.",
+      "art": "art/luna.webp"
+    },
+    {
+      "name": "Magna Mater",
+      "altNames": "Cybele, Mater Deum",
+      "domain": "The Great Mother, the earth, protection of cities",
+      "description": "The Great Mother of the Gods from Phrygia, brought to Rome in 204 BC on the advice of the Sibylline Books during the war with Hannibal. Her sacred stone was installed on the Palatine, and her festival, the Megalesia (4–10 April), was celebrated with games and plays. She wears a city-wall crown and rides with lions.",
+      "art": "art/magna-mater.webp"
+    },
+    {
+      "name": "Victoria",
+      "altNames": "Nike",
+      "domain": "Victory",
+      "description": "Goddess of victory, shown winged and holding a laurel wreath or palm. Her temple stood on the Palatine, and her altar in the Senate house was the focus of a famous dispute in 384 CE, when the senator Symmachus pleaded for its return after Christian emperors had removed it.",
+      "art": "art/victoria.webp"
     }
   ],
   "rituals": [

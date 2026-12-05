@@ -106,7 +106,8 @@
       "name": "Hekate",
       "altNames": "",
       "domain": "Crossroads, magic, the moon, thresholds",
-      "description": "Honoured by Hesiod above all, later goddess of crossroads to whom suppers were left at the dark moon."
+      "description": "Honoured by Hesiod above all, later goddess of crossroads to whom suppers were left at the dark moon.",
+      "art": "art/hekate.webp"
     },
     {
       "name": "Gaia",
@@ -120,6 +121,20 @@
       "domain": "Shepherds, flocks, wild places",
       "description": "God of shepherds and flocks and of wild Arcadia, goat-legged and playing the reed pipes. His cult spread to Athens after he was said to have helped the Athenians at Marathon (490 BC), and he was honoured in a cave on the slopes of the Acropolis. The word 'panic' comes from the sudden terror he could send.",
       "art": "art/pan.webp"
+    },
+    {
+      "name": "Themis",
+      "altNames": "Iustitia (Roman)",
+      "domain": "Divine law, order, prophecy",
+      "description": "Titan goddess of divine law and the right order of things, who sat beside Zeus and gave counsel. She held the oracle at Delphi before Apollo, and her scales and calm gaze became the image of Justice.",
+      "art": "art/themis.webp"
+    },
+    {
+      "name": "Ouranos",
+      "altNames": "Uranus, Caelus (Roman)",
+      "domain": "The starry sky",
+      "description": "The Sky, first husband of Gaia (Earth) and father of the Titans in Hesiod's Theogony. He was overthrown by his son Kronos. He had little cult, but stands at the start of the Greek story of the gods.",
+      "art": "art/uranus.webp"
     }
   ],
   "rituals": [
